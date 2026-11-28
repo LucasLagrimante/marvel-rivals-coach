@@ -23,7 +23,7 @@ export const ironFist: HeroGuide = {
   roles: ['duelist'],
   lastVerified: '2026-11-09',
   confidenceSummary:
-    'Vida (300) e nomes de habilidade conferidos na página oficial e na wiki.gg; a wiki.gg está stale em mecânicas, com Yat Jee Chung Kuen 10 + 2,1% e Jeet Kune Do 30/50 pré-patch. Os números atuais vêm da página oficial de habilidades pós-balance de 11/09/2026. Duas divergências permanecem: bases como rivalsmeta/rivalsheroes dizem que o último Jeet Kune Do lança o alvo, detalhe ausente no texto oficial; e fontes de terceiros divergem sobre redução de cooldown por acerto (1,2s oficial contra 1s em IGN/marvelrivals.net). Rivalsheroes ainda traz custo 3400 para Living Chi, pré-patch; o atual é 3100. A consulta Diamond+ de 09/11/2026 favorece Kumiho Palm (54,34% contra 50,98% para Iron & Stone). White Fox é Estrategista no ranking atual do projeto.',
+    'Vida (300) e nomes de habilidade conferidos na página oficial e na wiki.gg; a wiki.gg está stale em mecânicas, com Yat Jee Chung Kuen 10 + 2,1% e Jeet Kune Do 30/50 pré-patch. Os números atuais vêm da página oficial de habilidades pós-balance de 11/09/2026. Duas divergências permanecem: bases como rivalsmeta/rivalsheroes dizem que o último Jeet Kune Do lança o alvo, detalhe ausente no texto oficial; e fontes de terceiros divergem sobre redução de cooldown por acerto (1,2s oficial contra 1s em IGN/marvelrivals.net). Rivalsheroes ainda traz custo 3400 para Living Chi, pré-patch; o atual é 3100. A consulta Diamond+ de 09/11/2026 favorece Kumiho Palm (54,34% contra 50,98% para Iron & Stone). White Fox é Estrategista no ranking atual do projeto. Revisão de 28/11/2026: a ficha reescreveu o Iron & Stone e agora declara o sweeping kick já no efeito base, reservando ao aprimorado com o Thing o aumento de dano.',
   coreRead: [
     'Jeet Kune Do recarrega o Dragon\'s Defense: cada um dos 5 acertos tira 1,2s do cooldown de 15s. Encher a combo inteira zera quase metade da recarga — é assim que a defesa volta a estar disponível em segundos dentro da mesma briga.',
     'Yat Jee Chung Kuen escala com a vida máxima do alvo (8 + 3,1% por soco, 7 socos/s). Contra Vanguard de 750 de vida isso é ~31 por soco: o mesmo botão que é fraco contra um Strategist de 250 vira o maior dano do kit contra tanque.',
@@ -42,9 +42,9 @@ export const ironFist: HeroGuide = {
         partnerRole: 'Vanguard',
         input: 'C',
         baseEffect:
-          'Solta um uppercut poderoso que lança para cima os inimigos atingidos.',
+          'Solta um uppercut poderoso que lança para cima os inimigos atingidos; depois de soltar, o golpe pode ser seguido por um sweeping kick, mesmo sem o Thing no time (texto da ficha de 28/11/2026).',
         enhancedEffect:
-          'Com o Thing no time, o uppercut pode ser encadeado diretamente em uma sweeping leg sweep de follow-up.',
+          'Com o Thing no time, o uppercut continua encadeando direto na sweeping leg kick de follow-up e o dano do encadeamento aumenta — o efeito aprimorado é dano extra, não a permissão para encadear (ficha de 28/11/2026).',
         bestFor:
           'Controle aéreo e abertura de kill. Lança o alvo para cima, quebra a linha de visão e ainda vira burst quando o Thing entra no encadeamento. Também é a única das duas que funciona bem em solo.',
         easySetup:
@@ -287,6 +287,21 @@ export const ironFist: HeroGuide = {
       ],
     },
     {
+      id: 'official-iron-fist-sheet',
+      kind: 'official',
+      title: 'Iron Fist — ficha oficial vigente (window.__HERO_DATA__ de /heroes/3qm0npe20wgl7/)',
+      url: 'https://www.marvelrivals.com/heroes/3qm0npe20wgl7/index.html',
+      author: 'Marvel Rivals / NetEase',
+      published: '2026-11-28 (leitura)',
+      confidence: 'alta',
+      takeaways: [
+        'Ficha vigente lida por HTTP direto em 28/11/2026: 300 de vida, 6 m/s e jobType Duelist.',
+        'Confere os números que o guia usa: Jeet Kune Do 38 nos quatro primeiros socos e 60 no quinto, 3m, intervalo de 0,45s/0,67s e 1,2s de redução do Dragon\'s Defense por acerto; Yat Jee Chung Kuen 5s, 7 socos/s, 8 + 3,1% da vida máxima, pull-in de 11m; Living Chi 12s, +30% de dano, +20% de movimento, +100% de alcance, -80% de cooldown e 3100 de energia; K\'un-Lun Kick 40 m/s, 12m, 40 no primeiro chute e 35-70 no segundo com o alvo a 50% de vida; Harmony Recovery 3s a 100/s e Dragon\'s Defense com 1,2s de bloqueio, 30% de redução e teto de 175.',
+        'Revisão de 28/11/2026 no Team-Up Iron & Stone: o efeito base passou a declarar o sweeping kick depois do uppercut (Launch Up), e o aprimorado com o Thing mantém o encadeamento e aumenta o dano. Antes, o texto dava a entender que o encadeamento só existia com o Thing.',
+        'Lunar Chi (com a Luna Snow): 12s de recarga, campo cilíndrico de 10m de raio por 10m de altura, 55/s de cura por 3s e queda da vida bônus a 15/s depois de 2s.',
+      ],
+    },
+    {
       id: 'wiki-iron-fist',
       kind: 'database',
       title: 'Iron Fist — Marvel Rivals Wiki (wiki.gg)',
@@ -339,7 +354,7 @@ export const ironFist: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'A página oficial expõe window.__TEAMUP_DATA__ como fonte dos registros; confirma Iron & Stone com The Thing e Kumiho Palm com White Fox.',
-        'IRON & STONE — base: Unleash a powerful uppercut to Launch Up enemies. Com The Thing, o uppercut encadeia diretamente em sweeping leg sweep para um follow-up. Key C.',
+        'IRON & STONE — base: Unleash a powerful uppercut to Launch Up enemies; can be followed up with a sweeping kick after release. Com The Thing, o uppercut ainda encadeia na sweeping leg kick e o dano do encadeamento aumenta (texto reverificado em 28/11/2026). Key C.',
         'KUMIHO PALM — base: acertar um inimigo com Yat Jee Chung Kuen cura aliados próximos; com White Fox, aumenta significativamente a distância de lock-on. Key_en Left Click, então o input do ataque substituído é LMB.',
         'A página atual contém dois registros de Team-Up para Iron Fist; as traduções do guia correspondem aos campos base e enhanced do JSON.',
         'O arquivo JS carregado pela página hoje cuida da interação e não contém os registros dos heróis; os dados inline da página são a referência verificada nesta data.',
@@ -482,9 +497,9 @@ export const ironFist: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 5,
+      count: 6,
       status:
-        'Página de habilidades oficial lida integralmente (todos os números do kit vêm dela, já pós-balance de 11/09/2026), bundle de Team-Up atual lido campo a campo e três balance posts (20260515, 20260813 e o da Temporada 10 via transcrição). A ficha resumida do herói foi evitada como fonte de número.',
+        'Página de habilidades oficial lida integralmente (todos os números do kit vêm dela, já pós-balance de 11/09/2026), ficha vigente do herói (__HERO_DATA__) relida em 28/11/2026 para cruzar vida, teclas e números de habilidade, bundle de Team-Up atual lido campo a campo e três balance posts (20260515, 20260813 e o da Temporada 10 via transcrição).',
     },
     {
       kind: 'database',

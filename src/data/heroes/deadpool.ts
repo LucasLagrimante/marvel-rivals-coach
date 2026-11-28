@@ -23,7 +23,7 @@ export const deadpool: HeroGuide = {
   upgradeBook: true,
   lastVerified: '2026-11-17',
   confidenceSummary:
-    'Números conferidos na ficha oficial atual do herói (window.__HERO_DATA__, lida em 17/11/2026) e no balance post da Temporada 11 (Version 20261113, publicado em 10/11/2026), que é a fonte das mudanças do The Big Test: o bônus de vida próprio subiu de 300 para 400, os 50 de vida dados a aliados foram removidos e a conversão de dano em vida bônus do The Big Test - Upgraded subiu de 1 para 1,5. A ficha também corrige o que a wiki.gg e os guias antigos carregavam: pistolas do Vanguard com falloff de 75% (não 50%) em 30m, pistolas do Duelist com 42 por tiro (não 38), The Ban Hammer com 300 de vida bônus na ativação e 35/s de cura (não 200 e 50/s), Pop Quiz com 25/s→50/s de cura na base (35/s→70/s só no aprimorado), Bobblehead do Strategist curando 50/s (não 40/s) e vida de 500 no Vanguard e 275 no Strategist — 450 e 250 eram valores de stance/versão antiga. Prioridades de upgrade cruzam guias e discussão recente de mains, então algumas escolhas aparecem como meta situacional.',
+    'Números conferidos na ficha oficial atual do herói (window.__HERO_DATA__, lida em 17/11/2026) e no balance post da Temporada 11 (Version 20261113, publicado em 10/11/2026), que é a fonte das mudanças do The Big Test: o bônus de vida próprio subiu de 300 para 400, os 50 de vida dados a aliados foram removidos e a conversão de dano em vida bônus do The Big Test - Upgraded subiu de 1 para 1,5. A ficha também corrige o que a wiki.gg e os guias antigos carregavam: pistolas do Vanguard com falloff de 75% (não 50%) em 30m, pistolas do Duelist com 42 por tiro (não 38), The Ban Hammer com 300 de vida bônus na ativação e 35/s de cura (não 200 e 50/s), Pop Quiz com 25/s→50/s de cura na base (35/s→70/s só no aprimorado), Bobblehead do Strategist curando 50/s (não 40/s) e vida de 500 no Vanguard e 275 no Strategist — 450 e 250 eram valores de stance/versão antiga. Revisão de 28/11/2026: a ficha passou a imprimir o combo de katana aprimorado golpe a golpe (35/32/35 no Vanguard e no Strategist, 45/44/45 no Duelist, com o segundo golpe em quatro acertos), número que os guias antigos resumiam como “por hit”. Prioridades de upgrade cruzam guias e discussão recente de mains, então algumas escolhas aparecem como meta situacional.',
   coreRead: [
     'O macete central não é decorar uma ordem: é usar o primeiro upgrade para resolver a próxima luta. Mains recentes trocam a rota se há dive na backline, brawl em choke ou poke contra voadores; seguir lista fixa faz Deadpool escalar tarde.',
     'A selfie de finalização dá XP extra e invulnerabilidade durante a pose. Use a selfie à distância como janela defensiva curta depois de pick, não como provocação colada no corpo inimigo.',
@@ -208,7 +208,7 @@ export const deadpool: HeroGuide = {
           baseEffect:
             '[key:LMB] de katana: combo corpo a corpo de 30 por hit em alcance de 4m.',
           upgradeEffect:
-            'Sobe para 35 por hit, acelera o combo e permite stab crítico depois de acertar Bad Bunny/Bunny Bounce.',
+            'Sobe para 35 no primeiro golpe, 32 no segundo (quatro acertos de 8) e 35 no terceiro, com intervalo de 0,5s/0,43s/0,5s; também permite stab crítico depois de acertar Bad Bunny/Bunny Bounce.',
           fightNote:
             'Só vale cedo se sua luta já está virando corpo a corpo; caso contrário, utilidade de time resolve mais.',
           why:
@@ -338,7 +338,7 @@ export const deadpool: HeroGuide = {
           baseEffect:
             '[key:LMB] de katana: 40 por hit em melee, alcance de 4m.',
           upgradeEffect:
-            'Sobe para 45 por hit, acelera o combo e transforma Bunny Hop em preparação de stab crítico.',
+            'Sobe para 45 no primeiro golpe, 44 no segundo (quatro acertos de 11) e 45 no terceiro, com intervalo de 0,5s/0,43s/0,5s, e transforma Bunny Hop em preparação de stab crítico.',
           fightNote:
             'Depois do dash, é isso que fecha kill em alvo de 250-275 HP antes da cura inimiga estabilizar.',
           why:
@@ -598,7 +598,7 @@ export const deadpool: HeroGuide = {
           baseEffect:
             '[key:LMB] de katana: 30 por hit, e cada acerto cura aliados próximos em 5m por 32.',
           upgradeEffect:
-            'Sobe para 35 por hit, cura 35, amplia cura para 8m e prepara stab crítico com Healing Hop.',
+            'Sobe para 35 no primeiro golpe, 32 no segundo (quatro acertos de 8) e 35 no terceiro, cura 35 por acerto, amplia a cura para 8m e prepara stab crítico com Healing Hop.',
           fightNote:
             'Boa em brawl colado, ruim se seu time joga aberto. Não force melee só para justificar o upgrade.',
           why:
@@ -712,7 +712,7 @@ export const deadpool: HeroGuide = {
       title: 'Deadpool - Ficha Oficial (window.__HERO_DATA__)',
       url: 'https://www.marvelrivals.com/heroes/3fwwmrinftem5/index.html',
       confidence: 'alta',
-      published: '2026-11',
+      published: '2026-11-28 (releitura)',
       takeaways: [
         'Vida por role: Vanguard 500 (450 em katanas), Duelist 275 e Strategist 275.',
         'The Ban Hammer: 300 de vida bônus na ativação, 35/s de cura, 35 de dano e 60 de vida por habilidade errada do alvo, 60s de recarga.',
@@ -721,6 +721,7 @@ export const deadpool: HeroGuide = {
         'Pop Quiz!: 25/s → 50/s de cura e 15% → 30% de velocidade; aprimorado 35/s → 70/s e +15%/+30% de dano.',
         'Magical Unicorn Shield: 300 de vida na invocação (400 aprimorado), 4s de duração e 12s de recarga.',
         'Healing Factor: 25/s passivo, 50/s quando ativado por mais de 200 de dano em 2s; 45s no Vanguard/Duelist e 30s no Strategist.',
+        'Kick@$$ Katana (releitura de 28/11/2026): base com 30 no primeiro golpe (Vanguard/Strategist) e 40 (Duelist), três golpes por combo em 4m; a versão aprimorada imprime o combo golpe a golpe — 35/32/35 no Vanguard e no Strategist e 45/44/45 no Duelist, com o segundo golpe em quatro acertos (8 ou 11 cada) e intervalo de 0,5s/0,43s/0,5s.',
       ],
     },
     {

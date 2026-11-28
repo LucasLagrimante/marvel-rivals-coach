@@ -1396,7 +1396,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     },
     "lastVerified": "2026-11-09",
     "hook": "Jeet Kune Do recarrega o Dragon's Defense: cada um dos 5 acertos tira 1,2s do cooldown de 15s. Encher a combo inteira zera quase metade da recarga — é assim que a defesa volta a estar disponível em segundos dentro da mesma briga.",
-    "sourceCount": 15,
+    "sourceCount": 16,
     "nicknames": {
       "duelist": "O Punho Imortal"
     },
@@ -2018,7 +2018,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
         "partner": "Rogue"
       },
       {
-        "name": "Demon Magic",
+        "name": "Hope & Soul",
         "partner": "Magik"
       }
     ]

@@ -23,7 +23,7 @@ export const nightcrawler: HeroGuide = {
   roles: ['strategist'],
   lastVerified: '2026-11-13',
   confidenceSummary:
-    'Nightcrawler estreou em 13/11/2026 como o Strategist da Temporada 11 (Version 20261113) e todos os números deste guia vêm da ficha oficial do herói no marvelrivals.com, lida no dia do lançamento: 275 de vida, LMB com 3 granadas, RMB com 60 de energia, três botões de teleporte e a ultimate que move o time inteiro. Não existe balance post específico do herói ainda, e a wiki.gg não tem página dele. Divergência registrada: a página de Team-Up e o manifesto de assets usam TIME CRYSTAL (Rogue) e DEMON MAGIC (Magik), enquanto a ficha do herói e o guia do marvelrivals.gg chamam os mesmos efeitos de PROTECTIVE SIBLINGS e DEMON DISCIPLE; o guia segue o nome do bundle oficial e registra o outro. Nenhuma taxa de vitória ou de escolha foi medida neste lançamento.',
+    'Nightcrawler estreou em 13/11/2026 como o Strategist da Temporada 11 (Version 20261113) e todos os números deste guia vêm da ficha oficial do herói no marvelrivals.com, lida no dia do lançamento: 275 de vida, LMB com 3 granadas, RMB com 60 de energia, três botões de teleporte e a ultimate que move o time inteiro. Não existe balance post específico do herói ainda, e a wiki.gg não tem página dele. Divergência de nomenclatura registrada e revisada em 28/11/2026: o bundle vivo da página de Team-Up e a ficha do herói listam TIME CRYSTAL (Rogue, [key:C]) e HOPE & SOUL (Magik, passivo); a ficha ainda chama a dupla com a Rogue de PROTECTIVE SIBLINGS, e DEMON MAGIC e DEMON DISCIPLE são nomes legados do lançamento. O guia segue o nome do bundle vivo. Nenhuma taxa de vitória ou de escolha foi medida neste lançamento.',
   coreRead: [
     'Nightcrawler é um Strategist de 275 de vida cujos três teleportes produzem cura e não são só mobilidade: Swift Intervention ([key:Shift]) leva você até um aliado, Smoke Shift ([key:E]) marca o ponto e volta para ele no terceiro estágio, e Tandem Teleport ([key:F]) leva você até o aliado e traz o aliado de volta para o seu ponto original.',
     'O [key:E] (Smoke Shift) tem três estágios e o terceiro devolve você ao ponto marcado. Marcar atrás de cobertura transforma o botão em entrada e saída no mesmo comando.',
@@ -33,10 +33,10 @@ export const nightcrawler: HeroGuide = {
   ],
   teamUps: {
     summary:
-      'As duas opções giram em torno de teleporte. Time Crystal, com a Rogue, dá um botão extra ([key:C]) que explode no ponto de partida, cura aliados e cai com três espadas causando dano e Lentidão; com a Rogue o efeito é recuperado na descida. Demon Magic, com a Magik, é passivo: cada salto espacial (os três estágios do [key:E], os dois do [key:F] e o único do Shift) deixa um campo que fere inimigos e cura aliados, e com a Magik cada salto também gera 25 de vida bônus.',
-    recommended: 'Demon Magic',
+      'As duas opções giram em torno de teleporte. Time Crystal, com a Rogue, dá um botão extra ([key:C]) que explode no ponto de partida, cura aliados e cai com três espadas causando dano e Lentidão; com a Rogue o efeito é recuperado na descida. Hope & Soul, com a Magik, é passivo: cada salto espacial (os três estágios do [key:E], os dois do [key:F] e o único do Shift) deixa um campo que fere inimigos e cura aliados, e com a Magik cada salto também gera 25 de vida bônus.',
+    recommended: 'Hope & Soul',
     recommendedReason:
-      'Demon Magic não adiciona botão nem cooldown: ele transforma o que você já faz (teleportar) em cura e dano em área de 8 metros, e o Nightcrawler teleporta em toda fight. Com a Magik no time, cada salto ainda devolve 25 de vida bônus, que compensa os 275 de vida base. Time Crystal é mais dano e controle em um botão só, com 15 segundos de recarga, mas compete com os outros três teleportes pelo tempo de execução. Nenhuma taxa de vitória por dupla foi medida neste lançamento.',
+      'Hope & Soul não adiciona botão nem cooldown: ele transforma o que você já faz (teleportar) em cura e dano em área de 8 metros, e o Nightcrawler teleporta em toda fight. Com a Magik no time, cada salto ainda devolve 25 de vida bônus, que compensa os 275 de vida base. Time Crystal é mais dano e controle em um botão só, com 15 segundos de recarga, mas compete com os outros três teleportes pelo tempo de execução. Nenhuma taxa de vitória por dupla foi medida neste lançamento.',
     options: [
       {
         name: 'Time Crystal',
@@ -55,7 +55,7 @@ export const nightcrawler: HeroGuide = {
         partnerPortraitUrl: publicAsset('teamups/nightcrawler-time-crystal-partner.png'),
       },
       {
-        name: 'Demon Magic',
+        name: 'Hope & Soul',
         partner: 'Magik',
         partnerRole: 'Duelista',
         input: 'Passivo',
@@ -158,7 +158,7 @@ export const nightcrawler: HeroGuide = {
           input: 'Q',
           label: 'Ultimate que reposiciona o time',
           baseEffect:
-            'Seleciona um ponto a até 30 metros e teleporta os aliados próximos um a um, com 20% de Damage Boost por 10 segundos, 200 de vida bônus mais 200 ao pousar e 50 por segundo de cura por 10 segundos; o segundo uso puxa os inimigos em 15 metros e causa 60 de dano.',
+            'Seleciona um ponto a até 30 metros e teleporta os aliados próximos um a um, com 20% de Damage Boost por 10 segundos, 200 de vida bônus mais 200 ao pousar, 50 por segundo de cura por 10 segundos nos aliados teleportados e 70 por segundo de cura em área no Smoke Domain criado no destino; o segundo uso puxa os inimigos em 15 metros e causa 60 de dano.',
           why: 'O valor está no reposicionamento e na vida bônus, não no dano: quem recebe 400 de vida bônus sobrevive à ultimate que ia matar. O segundo uso é o que segura o inimigo no lugar para o seu time acertar.',
           swapWhen: 'Troque quando o time já tiver engage próprio e precisar de cura contínua.',
           sourceIds: ['official-hero'],
@@ -179,7 +179,7 @@ export const nightcrawler: HeroGuide = {
         'Com dois Strategists, o Nightcrawler vira o curandeiro de resgate: o [key:F] e o Shift cobrem o que o outro suporte não alcança, e o [key:E] deixa de ser usado como engage.',
         'Em mapa aberto e sem cobertura, o Smoke Shift perde valor porque não há ponto seguro para marcar. Nesse caso, fique perto do Vanguard e cure com o LMB de longe.',
         'Se o inimigo tiver CC de área, teleportar dentro dele é morte: espere o CC sair, porque a invulnerabilidade de 0,5 segundo do Shift não cobre uma ultimate.',
-        'Com Demon Magic ativo, teleportar cura: entre no campo dos aliados com o Shift mesmo quando ninguém estiver ferido, para deixar o campo pronto para o burst seguinte.',
+        'Com Hope & Soul ativo, teleportar cura: entre no campo dos aliados com o Shift mesmo quando ninguém estiver ferido, para deixar o campo pronto para o burst seguinte.',
       ],
       ultimates: [
         {
@@ -188,9 +188,9 @@ export const nightcrawler: HeroGuide = {
           bestUse:
             'Depois que um aliado já usou a ultimate dele, nunca como abertura. A ultimate junta o time em um ponto, dá 400 de vida bônus no total e 20% de dano por 10 segundos; o segundo uso puxa os inimigos para o seu lado e é aí que o combo fecha.',
           execution:
-            'Selecione um ponto a até 30 metros, de preferência alto ou atrás do inimigo, e deixe os aliados irem um a um: Vanguards pousam espalhados em 4 metros, Duelistas em 2,5 e Strategists em 0,75, então os suportes caem praticamente no mesmo ponto. Depois do pouso, use o segundo uso para puxar os inimigos em 15 metros, causando 60 de dano e segurando todos no domínio.',
+            'Selecione um ponto a até 30 metros, de preferência alto ou atrás do inimigo, e deixe os aliados irem um a um: Vanguards pousam espalhados em 4 metros, Duelistas em 2,5 e Strategists em 0,75, então os suportes caem praticamente no mesmo ponto. Depois do pouso, o Smoke Domain no destino cura 70 por segundo em área — é a cura que sustenta o grupo enquanto ele se reorganiza. Use o segundo uso para puxar os inimigos em 15 metros, causando 60 de dano e segurando todos no domínio.',
           upgradeValue:
-            'A ultimate não cura por número alto, ela reposiciona e engorda o time: 200 de vida bônus na seleção, mais 200 ao pousar, mais 50 por segundo de cura por 10 segundos e 20% de dano. Usada sem follow-up, ela só entrega o time ao inimigo no lugar errado.',
+            'A ultimate não cura por número alto, ela reposiciona e engorda o time: 200 de vida bônus na seleção, mais 200 ao pousar, mais 50 por segundo de cura por 10 segundos nos teleportados, mais 70 por segundo de cura em área no domínio e 20% de dano. Usada sem follow-up, ela só entrega o time ao inimigo no lugar errado.',
         },
       ],
       dashGuide: {
@@ -222,7 +222,7 @@ export const nightcrawler: HeroGuide = {
             'Fique em posição segura: o aliado será puxado para o SEU ponto de origem.',
             'Selecione o aliado em perigo a até 20 metros e confirme.',
             'Aproveite o segundo de invulnerabilidade para curar com o LMB enquanto os dois estão imunes.',
-                        'Deixe o campo de cura do Demon Magic (se ativo) cobrir a chegada.',
+                        'Deixe o campo de cura do Hope & Soul (se ativo) cobrir a chegada.',
           ],
         },
         {
@@ -244,8 +244,8 @@ export const nightcrawler: HeroGuide = {
       ],
       evidence: [
         'Ficha oficial do herói no marvelrivals.com (lida em 13/11/2026, dia do lançamento): 275 de vida, 600 de velocidade, jobType Strategist; Forged Brimstone com 10 de dano no impacto e 15 no campo, 10 de cura no impacto e 30 no campo, 0,9s por conjunto de três granadas; Three-Sword Style com 60 de energia, 20/s de custo, 10/s de recuperação, 11 de dano por golpe, 9 golpes por segundo, 150% em crítico e 7 metros; Swift Intervention com 2 cargas de 12s, 2s entre usos, 20 metros, 50 de cura imediata, 25/s por 4s, 20% de Healing Boost e 0,5s de invulnerabilidade; Smoke Shift com 15s de recarga, 10 metros, 45 de dano no corte, 15 no avanço, 15 na explosão, 50 de cura, raio de 6 metros e janela de 4s; Tandem Teleport com 15s, 20 metros de seleção, 25 metros de deslocamento, 50 de cura, 25/s por 4s, 20% de velocidade e 1s de invulnerabilidade; Crawler Cling permite escalar paredes com o botão de pulo.',
-        'Ficha oficial — Phasing Finale: 4500 de energia, seleção de 30 metros, raio de 20 metros, dispersão de pouso de 4 metros para Vanguards, 2,5 para Duelistas e 0,75 para Strategists, 20% de Damage Boost por 10s, 200 de vida bônus mais 200 ao pousar, 50/s de cura por 10s, raio de 15 metros para puxar inimigos e 60 de dano no segundo estágio.',
-                'Página oficial de Team-Up (teamup.html, dados embutidos na página em 13/11/2026): TIME CRYSTAL para a dupla com a Rogue e DEMON MAGIC para a dupla com a Magik. A ficha do herói e o guia do marvelrivals.gg descrevem os mesmos efeitos como PROTECTIVE SIBLINGS e DEMON DISCIPLE. Os números de cada opção vêm da ficha: 15s de recarga, 15 de dano, 50 de cura e 5 metros de raio, mais 40 de dano no slam em 3 metros; aprimorado com a Rogue, 30 de dano e 30 de cura em 8 metros. Demon Magic: 10 de dano, 40 de cura e 8 metros de raio por salto, mais 25 de vida bônus por salto com a Magik.',
+        'Ficha oficial — Phasing Finale: 4500 de energia, seleção de 30 metros, raio de 20 metros, dispersão de pouso de 4 metros para Vanguards, 2,5 para Duelistas e 0,75 para Strategists, 20% de Damage Boost por 10s, 200 de vida bônus mais 200 ao pousar, 50/s de cura por 10s, 70/s de cura em área no Smoke Domain do destino (leitura de 28/11/2026), raio de 15 metros para puxar inimigos e 60 de dano no segundo estágio.',
+                'Página oficial de Team-Up (teamup.html, dados embutidos na página em 13/11/2026 e relidos em 28/11/2026): TIME CRYSTAL para a dupla com a Rogue e HOPE & SOUL para a dupla com a Magik. A ficha do herói descreve os mesmos efeitos como PROTECTIVE SIBLINGS (Rogue) e HOPE & SOUL (Magik); em 28/11/2026 a página de Team-Up também passou a usar HOPE & SOUL, e DEMON MAGIC/DEMON DISCIPLE ficaram como nomes legados do lançamento. Os números de cada opção vêm da ficha: 15s de recarga, 15 de dano, 50 de cura e 5 metros de raio, mais 40 de dano no slam em 3 metros; aprimorado com a Rogue, 30 de dano e 30 de cura em 8 metros. Hope & Soul: 10 de dano, 40 de cura e 8 metros de raio por salto, mais 25 de vida bônus por salto com a Magik.',
         'marvelrivals.gg (guia atualizado em 12/11/2026): o [key:E] deve ser marcado atrás de cobertura ou em high ground antes do dive; o [key:F] pode ser combinado com o [key:E] para levar um Duelista ou Vanguard de engage para dentro do time inimigo; a ultimate deve ser follow-up de outra ultimate, não abertura; Blade, Daredevil, Doutor Estranho e Groot são os iniciadores que combinam com o reposicionamento.',
       ],
     },
@@ -262,7 +262,7 @@ export const nightcrawler: HeroGuide = {
       takeaways: [
         'Fonte canônica de vida, teclas, habilidades, escalas e dos números das duas opções de Team-Up do herói.',
         'Vida 275 e velocidade 600; jobType Strategist, confirmado também em jobs: [strategist].',
-        'As duas opções de Team-Up aparecem como PROTECTIVE SIBLINGS (Rogue, ([key:C])) e DEMON DISCIPLE (Magik, passivo).',
+        'As duas opções de Team-Up aparecem como PROTECTIVE SIBLINGS (Rogue, [key:C]) e HOPE & SOUL (Magik, passivo), reverificados na ficha de 28/11/2026.',
       ],
     },
     {
@@ -273,9 +273,9 @@ export const nightcrawler: HeroGuide = {
       published: '2026-11-13',
       confidence: 'alta',
       takeaways: [
-        'Dados vivos da página em 13/11/2026: as opções do Nightcrawler aparecem como TIME CRYSTAL (Rogue, ([key:C])) e DEMON MAGIC (Magik, passivo).',
+        'Dados vivos da página em 13/11/2026: as opções do Nightcrawler aparecem como TIME CRYSTAL (Rogue, [key:C]) e HOPE & SOUL (Magik, passivo) em 28/11/2026.',
         'Os efeitos são os mesmos da ficha do herói; a divergência é só de rótulo, registrada no confidenceSummary.',
-                'A página descreve o [key:E] como três conjurações, o [key:F] como duas e o Shift como uma, que é a base do passivo Demon Magic.',
+                'A página descreve o [key:E] como três conjurações, o [key:F] como duas e o Shift como uma, que é a base do passivo Hope & Soul.',
       ],
     },
     {
