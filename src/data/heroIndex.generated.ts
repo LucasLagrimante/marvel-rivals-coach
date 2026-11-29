@@ -624,9 +624,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     "bannerUrl": "heroes/banners/cyclops.png",
     "selectionPortraitUrl": "heroes/select/cyclops.png",
     "selectionHoverUrl": "heroes/select/cyclops_champion.gif",
-    "lastVerified": "2026-10-21",
+    "lastVerified": "2026-11-29",
     "hook": "Ricochet Force ([key:E]) é o finalizador: auto-rastreia inimigos atrás de cobertura e devolve Bonus Health. Carregue-o disparando os primários — quem usa [key:E] no engage está jogando o kit ao contrário.",
-    "sourceCount": 17,
+    "sourceCount": 18,
     "nicknames": {
       "duelist": "Hitscan de Ricochet"
     },
@@ -798,7 +798,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -18
     },
-    "lastVerified": "2026-11-12",
+    "lastVerified": "2026-11-29",
     "hook": "Carga não se perde no whiff: a Attack Charge só entra em conta quando o golpe ACERTA, então arremessar lança sem alvo na frente não custa nada. E o escudo ([key:RMB]) converte 35% do dano absorvido em carga — os 350 de escudo valem até ~120 de carga, então segurar [key:RMB] no fogo inimigo é a forma mais rápida de ficar com a lança carregada sem sair da luta.",
     "sourceCount": 18,
     "nicknames": {
@@ -2166,7 +2166,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 22
     },
-    "lastVerified": "2026-11-20",
+    "lastVerified": "2026-11-29",
     "hook": "Acumule Sparks no alvo prioritário; detone quando inimigos se aproximarem.",
     "sourceCount": 10,
     "nicknames": {

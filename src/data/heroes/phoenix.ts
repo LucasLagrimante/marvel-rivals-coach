@@ -21,9 +21,9 @@ export const phoenix: HeroGuide = {
     surfaceRgb: '20, 10, 8',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-20',
+  lastVerified: '2026-11-29',
   confidenceSummary:
-    'Revisão em 20/11/2026: a página oficial confirma habilidades e Team-Ups e o bundle confirma opções e textos. O balance post 20261113 reverteu parte do ganho de 20261009 na detonação de Sparks: o dano direto voltou de 45 para 40 e o dano de área de 20 para 15; a onda de Endsong Inferno passou a aplicar 1 Spark em vez de 2, então campo + onda somam 3 Sparks. O nome RMB atual é Telekinesis Burst, mas o texto do Circle of Life ainda chama a habilidade de Psionic Detonation. Telepathic Illusion não tem invulnerabilidade indicada na página. Dados Fandom/Batru de 05/10 são snapshots pré-10.5; a recomendação de Team-Up é tática e não uma conclusão estatística.',
+    'Revisão em 29/11/2026: a página oficial confirma habilidades e Team-Ups e o bundle confirma opções e textos. O balance post 20261113 reverteu parte do ganho de 20261009 na detonação de Sparks: o dano direto voltou de 45 para 40 e o dano de área de 20 para 15; a onda de Endsong Inferno passou a aplicar 1 Spark em vez de 2, então campo + onda somam 3 Sparks. O nome RMB atual é Telekinesis Burst, mas o texto do Circle of Life ainda chama a habilidade de Psionic Detonation. Telepathic Illusion não tem invulnerabilidade indicada na página. Dados Fandom/Batru de 05/10 são snapshots pré-10.5; a recomendação de Team-Up é tática e não uma conclusão estatística. A leitura de 29/11/2026 acrescentou o SUMMONS\' HEALTH 500 que a ficha imprime na Endsong Inferno (vida da Fênix invocada) e o registro de que a ficha ainda carrega a passiva legada MIND\'S GRACE.',
   coreRead: [
     'Acumule Sparks no alvo prioritário; detone quando inimigos se aproximarem.',
     'Headshot vale 2 Sparks. Com 1 Spark por acerto, o acerto na cabeça dobra a pilha e a explosão chega na metade do tempo.',
@@ -180,7 +180,7 @@ export const phoenix: HeroGuide = {
           ability: 'Endsong Inferno',
           label: 'Ultimate de dano e remoção de defesas',
           baseEffect:
-            'Sobe aos céus e mergulha na área escolhida: 150 de dano no impacto central num raio de 10m e 50 na onda de choque. A onda destrói invocações, barreiras e escudos inimigos e remove toda a vida bônus. Quando campo e onda acertam o mesmo inimigo, aplicam 3 Sparks no total: 2 do campo e 1 da onda (o patch 20261113 reduziu a onda de 2 para 1). Custo de 3100 de energia; voo de até 20s no snapshot pré-patch.',
+            'Sobe aos céus e mergulha na área escolhida: 150 de dano no impacto central num raio de 10m e 50 na onda de choque. A onda destrói invocações, barreiras e escudos inimigos e remove toda a vida bônus. Quando campo e onda acertam o mesmo inimigo, aplicam 3 Sparks no total: 2 do campo e 1 da onda (o patch 20261113 reduziu a onda de 2 para 1). Custo de 3100 de energia; a ficha lista a Fênix invocada com 500 de vida (SUMMONS\' HEALTH) e o voo é de até 20s no snapshot pré-patch, já que a ficha não publica a duração.',
           fightNote:
             'Durante a seleção da zona, a invulnerabilidade não foi confirmada nesta revisão. Aqueça os tiros no caminho e nunca escolha a área colada em você: o que mata é o tempo de voo, não o impacto.',
           why: 'Use contra alvos cuja vida bônus, escudos ou invocações sustentam a defesa. A remoção reduz essas camadas, mas não transforma necessariamente um alvo com vida base alta em um alvo de 250.',
@@ -202,7 +202,7 @@ export const phoenix: HeroGuide = {
           bestUse:
             'Contra herói que só morre com a vida bônus intacta: 150 no impacto central em 10m, 50 na onda, e a onda derruba invocação, barreira e escudo e zera toda a vida bônus do inimigo pego.',
           execution:
-            'Espere o inimigo entrar no centro de um choke com o time dele junto. Escolha a área longe de você, voe e atire nos adversários durante o voo para já fechar 1 Spark no impacto. O perfil oficial lista 150 de dano de impacto; a página não detalha falloff.',
+            'Espere o inimigo entrar no centro de um choke com o time dele junto. Escolha a área longe de você, voe e atire nos adversários durante o voo para já fechar 1 Spark no impacto. O perfil oficial lista 150 de dano de impacto; a página não detalha falloff. A Fênix invocada aparece na ficha com 500 de vida, mas a página não diz se o corpo pode ser derrubado durante o voo: não conte com invulnerabilidade.',
           upgradeValue:
             'Não há aprimoramento de Endsong Inferno descrito nas fontes desta revisão; priorize alinhar impacto e onda com os alvos relevantes.',
         },
@@ -322,7 +322,8 @@ export const phoenix: HeroGuide = {
         'A habilidade RMB base atual é Telekinesis Burst: três golpes de 20; o primeiro atordoa por 0,3s e os outros aplicam 30% de lentidão por 2s; volumes cilíndricos de 2m×4m e 3m×6m; recarga de 10s.',
         'Telepathic Illusion: alcance de 8m, 50 de dano em raio de 3m, 1 Spark, recarga de 12s. A página não indica invulnerabilidade.',
         'Dark Ascent: recarga de 1s, aumento de movimento de 50%, reserva de 1200, consumo de 400/s e regeneração de 120/s.',
-        'Endsong Inferno: custo de 3100, impacto de 150 e onda de 50; quando campo e onda acertam o mesmo inimigo, aplicam 3 Sparks no total (2 do campo, 1 da onda, após o patch 20261113). Remove invocações, escudos e vida bônus; autocura listada de 250, sem janela especificada.',
+        'Endsong Inferno: custo de 3100, impacto de 150 e onda de 50; quando campo e onda acertam o mesmo inimigo, aplicam 3 Sparks no total (2 do campo, 1 da onda, após o patch 20261113). Remove invocações, escudos e vida bônus; autocura listada de 250, sem janela especificada; a ficha também lista SUMMONS\' HEALTH 500, a vida da Fênix invocada, e não publica a duração máxima do voo.',
+        'A ficha ainda carrega MIND\'S GRACE como passiva (TEAM-UP BONUS de 10% de dano, texto sobre imbuir o Wolverine com a Força Fênix): é resíduo de temporada anterior, fora das duas opções do bundle vigente (Circle of Life e Telekinetic Beatdown).',
         'Circle of Life: recarga 10s, dano de 15 no primeiro golpe e 20 nos dois seguintes, stun de 0,3s e Healing Reduction de 40% por 3s; com Hela, 2 Sparks por acerto.',
         'Telekinetic Beatdown: recarga 10s, 55 de dano direto e por ricochete, detecção em 8m, cura 50 e até 3 ricochetes; com Rogue, 2 Sparks por acerto, até 4 ricochetes e cura 65.',
       ],

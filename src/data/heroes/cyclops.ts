@@ -28,9 +28,9 @@ export const cyclops: HeroGuide = {
     surfaceRgb: '26, 5, 5',
   },
   roles: ['duelist'],
-  lastVerified: '2026-10-21',
+  lastVerified: '2026-11-29',
   confidenceSummary:
-    'Kit e números atuais foram confrontados com a página oficial de habilidades, o balance post Version 20261009 e o bundle oficial de Team-Up. No 10.5, Optic Blast passou de 22 para 23 de dano por hit-check, a redução da recarga de Ricochet Force por hit passou de 0,25 para 0,3 s, Ruby Rage passou de 3700 para 3400 de energia e Kinetic Kin com Gambit passou de 6 para 8 s. Propulsion Burst e Optic Ascent têm 15 s; Ricochet Force tem 2 cargas de 15 s cada. Patch 20261015 não lista alterações de gameplay para Cyclops. Valores numéricos anteriores em guias e bases foram marcados como snapshots históricos e não representam o patch vigente.',
+    'Kit e números atuais foram confrontados com a página oficial de habilidades, o balance post Version 20261009 e o bundle oficial de Team-Up. No 10.5, Optic Blast passou de 22 para 23 de dano por hit-check, a redução da recarga de Ricochet Force por hit passou de 0,25 para 0,3 s, Ruby Rage passou de 3700 para 3400 de energia e Kinetic Kin com Gambit passou de 6 para 8 s. Propulsion Burst e Optic Ascent têm 15 s; Ricochet Force tem 2 cargas de 15 s cada. Patch 20261015 não lista alterações de gameplay para Cyclops. Valores numéricos anteriores em guias e bases foram marcados como snapshots históricos e não representam o patch vigente. A ficha vigente (/heroes/0fiivwpc3axbz/) foi lida em 29/11/2026: confirma os números do 20261009 e traz os que o guia não tinha — Concussive Beam com 100 de energia, 25/s de consumo e 10/s de recuperação; Ricochet Force com rastreamento de 12m e +10% por refração adicional (até +20%); Propulsion Burst de 11 a 22m com slow de 35% por 2s; Optic Ascent de 12m com +35% de movimento por 2s; e Ruby Rage com 75 + 20% da vida máxima no primeiro campo e 75 + 40% no segundo, 1,1s entre eles.',
   coreRead: [
     'Ricochet Force ([key:E]) é o finalizador: auto-rastreia inimigos atrás de cobertura e devolve Bonus Health. Carregue-o disparando os primários — quem usa [key:E] no engage está jogando o kit ao contrário.',
     'Ricochet Force ([key:E]) é o finalizador, não o abridor. O feixe ricocheteia no terreno e rastreia automaticamente inimigos próximos sem precisar de mira. Com dano direto de 75, cada uso concede Bonus Health ao Ciclope. Com 2 cargas e cooldown de 15s por carga (base de 2s entre usos), o ciclo correto é: desgastar com primário — cada Optic Blast causa 23 por hit-check e reduz a recarga em 0,3 s — então confirmar o alvo pressionado com [key:E], nunca abrir o engage com ela.',
@@ -84,7 +84,7 @@ export const cyclops: HeroGuide = {
       input: 'RMB',
       heading: 'Feixe refratado que flutua em combate aéreo',
       facts: [
-        'Concussive Beam ([key:RMB]) dispara feixe contínuo que ricocheteia entre inimigos e superfícies do mapa, acertando múltiplos alvos com um único canal. Usa um sistema de carga de 100 pontos que recarrega automaticamente ao parar de disparar.',
+        'Concussive Beam ([key:RMB]) dispara feixe contínuo que ricocheteia entre inimigos e superfícies do mapa, acertando múltiplos alvos com um único canal. Usa um sistema de carga de 100 pontos que recarrega automaticamente ao parar de disparar: a ficha lista 25/s de consumo e 10/s de recuperação, com 11,5 de dano por tick a cada 0,083s.',
         'Qualquer hit de [key:RMB] em inimigo acelera a recarga de Ricochet Force ([key:E]), tornando o uso de Concussive Beam em grupos mais eficiente do que Optic Blast para ativar o finalizador mais rápido.',
         'Kinetic Hover (Passiva): enquanto o Ciclope canaliza [key:RMB] no ar, entra em queda lenta. Isso permite usar alto alcance do feixe enquanto mantém altura, em vez de cair e perder ângulo. Combine com Optic Ascent ([key:F]) para subir e depois planar disparando [key:RMB] contra voadores ou grupos abaixo.',
         'O feixe ricocheteia também no ambiente, não só em inimigos. Em corredores estreitos e chokes, um único canal de [key:RMB] pode acertar alvos que estão fora da linha de visão direta se houver parede ou pilar entre você e eles.',
@@ -103,7 +103,7 @@ export const cyclops: HeroGuide = {
       facts: [
         'Ricochet Force ([key:E]) dispara feixe que ricocheteia no terreno e rastreia automaticamente inimigos próximos após o primeiro impacto, sem precisar de mira no alvo. Use quando o inimigo está com vida baixa e atrás de cobertura: o feixe encontra o alvo sem linha de visão direta.',
         'Cada uso de [key:E] concede Bonus Health ao Ciclope independente de acertar o inimigo. Isso transforma o botão em ferramenta defensiva: se você está sofrendo dive, usar [key:E] enquanto troca tiro ou foge adiciona vida buffer antes do próximo hit inimigo.',
-        'Tem 2 cargas com cooldown independente de 15s cada (base de 2s entre usos), e o cooldown é acelerado por hits de [key:LMB] e [key:RMB] (0.3s por hit). Isso significa que em brawl de grupo onde você está acertando múltiplos inimigos com [key:RMB], as cargas voltam muito mais rápido do que o timer sugere. O dano direto é de 75, com falloff de 50% na refração entre inimigos e 65% no ricochete de ambiente.',
+        'Tem 2 cargas com cooldown independente de 15s cada (base de 2s entre usos), e o cooldown é acelerado por hits de [key:LMB] e [key:RMB] (0.3s por hit). Isso significa que em brawl de grupo onde você está acertando múltiplos inimigos com [key:RMB], as cargas voltam muito mais rápido do que o timer sugere. O dano direto é de 75, com falloff de 50% na refração entre inimigos e 65% no ricochete de ambiente. O rastreamento depois do primeiro impacto alcança 12m e cada refração adicional no ambiente soma 10% de dano, até +20%.',
         'O tracking automático do feixe dificulta que alvos fujam usando cobertura parcial. O uso ideal é contra inimigos que já gastaram as habilidades de escape: o feixe vai até eles, você ganha vida e confirma o kill sem arriscar sua posição.',
       ],
     },
@@ -190,7 +190,7 @@ export const cyclops: HeroGuide = {
           input: 'Q',
           ability: 'Ruby Rage',
           label: 'Ultimate de sweep: destroça barreiras e explode o trail',
-          why: 'Ruby Rage ([key:Q]) remove o visor e dispara sweep para frente que destroça barreiras, deixa trail de energia volátil que explode em área. O Ciclope inclina o rosto para cima enquanto dispara, então o feixe acerta plataformas elevadas e alvos acima do plano do Ciclope — não é apenas lateral. O dano de explosão do trail é a segunda camada; inimigos que saem do caminho do sweep ainda tomam a explosão se ficaram na zona do trail.',
+          why: 'Ruby Rage ([key:Q]) remove o visor e dispara sweep para frente que destroça barreiras, deixa trail de energia volátil que explode em área. O Ciclope inclina o rosto para cima enquanto dispara, então o feixe acerta plataformas elevadas e alvos acima do plano do Ciclope — não é apenas lateral. O dano de explosão do trail é a segunda camada; inimigos que saem do caminho do sweep ainda tomam a explosão se ficaram na zona do trail. A ficha mede os dois campos: 75 + 20% da vida máxima do alvo no primeiro (2m de largura) e 75 + 40% no segundo (8m), com 1,1s entre eles e 60m de alcance.',
           swapWhen: 'Não ative em alvo único. A ultimate mata Duelistas e Estrategistas de passagem quando há cluster; contra um tank com suporte ativo, o dano não justifica o custo. Aguarde grupo ou use após crowd control aliado que force o cluster antes de soltar.',
           sourceIds: ['marvelrivalsgg-cyclops', 'beebom-cyclops', 'screenrant-cyclops'],
         },
@@ -218,9 +218,9 @@ export const cyclops: HeroGuide = {
         {
           stance: 'Ultimate única',
           name: 'Ruby Rage',
-          bestUse: 'Cluster de dois ou mais inimigos em choke, objetivo ou após crowd control aliado que force o grupo sem escape. Também contra barreiras frontais (destroça e continua acertando os alvos atrás).',
+          bestUse: 'Cluster de dois ou mais inimigos em choke, objetivo ou após crowd control aliado que force o grupo sem escape. Também contra barreiras frontais (destroça e continua acertando os alvos atrás). A ficha lista 75 + 20% da vida máxima do alvo no campo do sweep e 75 + 40% no campo que o trail deixa no chão, 1,1s depois.',
           execution:
-            'Use [key:F] ou [key:Shift] offensivo para entrar no ângulo certo antes de ativar. Ative [key:Q] com a cabeça ligeiramente inclinada para o cluster: o feixe sobe levemente, então você pode acertar alvos em plataformas elevadas acima de você. Não pare de se mover durante a ultimate — o Ciclope pode ajustar lateralmente enquanto o sweep está ativo. Após o sweep, os inimigos que sobreviveram ainda tomam o dano de explosão do trail de energia volátil que ficou no chão. Cuide dos sobreviventes com [key:E] (tracking automático) antes que se recuperem.',
+            'Use [key:F] ou [key:Shift] offensivo para entrar no ângulo certo antes de ativar. Ative [key:Q] com a cabeça ligeiramente inclinada para o cluster: o feixe sobe levemente, então você pode acertar alvos em plataformas elevadas acima de você. Não pare de se mover durante a ultimate — o Ciclope pode ajustar lateralmente enquanto o sweep está ativo. Após o sweep, os inimigos que sobreviveram ainda tomam o dano de explosão do trail de energia volátil que ficou no chão — o segundo campo chega 1,1s depois do primeiro, tem 8m de largura (contra 2m do primeiro) e paga 75 + 40% da vida máxima do alvo contra 75 + 20% do primeiro. Cuide dos sobreviventes com [key:E] (tracking automático) antes que se recuperem.',
           upgradeValue:
             'Ruby Rage destroça barreiras de proteção (Doctor Strange, Captain America, Magneto), o que a torna única entre as ultimates de Duelista. O trail secundário que explode é frequentemente ignorado por inimigos que saem do caminho do sweep — eles saem correndo e tomam a explosão nas costas. Combine com qualquer slow ou root do time para que o trail exploda com mais alvos ainda na zona.',
         },
@@ -298,6 +298,7 @@ export const cyclops: HeroGuide = {
       ],
       evidence: [
         'official-cyclops',
+        'official-cyclops-sheet',
         'balance-20261009',
         'fandom-cyclops',
         'beebom-cyclops',
@@ -323,14 +324,31 @@ export const cyclops: HeroGuide = {
     {
       id: 'official-cyclops',
       kind: 'official',
-      title: 'Cyclops — Marvel Rivals Official Hero Page',
+      title: 'Cyclops — Marvel Rivals Official Hero Page (snapshot de lançamento)',
       url: 'https://www.marvelrivals.com/20260611/41360_1303977.html',
       published: '2026-06-11',
-      confidence: 'pendente',
+      confidence: 'media',
       takeaways: [
         'Role oficial confirmado: Duelist. Lançado na Season 8.5: Sins of Alchemax em 12/06/2026.',
         'Kit basead em Concussive Optic Blasts com sistema de ricochet entre inimigos e superfícies.',
-        'Valores numéricos de dano específicos pendentes de verificação direta na página oficial.',
+        'Snapshot de lançamento: a página não trazia os valores por habilidade; a ficha vigente é official-cyclops-sheet.',
+      ],
+    },
+    {
+      id: 'official-cyclops-sheet',
+      kind: 'official',
+      title: 'Cyclops — ficha oficial de habilidades (página vigente)',
+      url: 'https://www.marvelrivals.com/heroes/0fiivwpc3axbz/index.html',
+      author: 'Marvel Rivals / NetEase',
+      published: '2026-11-29 (leitura)',
+      confidence: 'alta',
+      takeaways: [
+        'Vida 275. Optic Blast: 3 hit-checks de 23 por ataque, intervalo de 0,6s e 0,3s de redução da recarga do Ricochet Force por hit.',
+        'Concussive Beam: 11,5 por tick a cada 0,083s, reserva de 100 de energia, 25/s de consumo e 10/s de recuperação.',
+        'Ricochet Force: 75 de dano, 2 cargas de 15s cada (base de 2s entre usos), rastreamento de 12m após o primeiro impacto, falloff de 50% entre personagens e 65% no ambiente, e +10% de dano por refração adicional até +20%.',
+        'Propulsion Burst e Optic Ascent: 15s cada e 5 de dano por hit; o primeiro viaja de 11 a 22m em 0,35–1s e aplica 35% de slow por 2s; o segundo sobe 12m em 0,6s e dá +35% de movimento por 2s.',
+        'Ruby Rage: 3400 de energia, 75 + 20% da vida máxima no primeiro campo (2m de largura) e 75 + 40% no segundo (8m), 1,1s entre os campos e 60m de alcance.',
+        'A ficha ainda lista RED ADAMANTIUM como passiva (5% de dano para o Wolverine): resíduo de temporada anterior, fora das duas opções do bundle vigente.',
       ],
     },
     {
@@ -535,8 +553,8 @@ export const cyclops: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 4,
-      status: 'Página oficial referenciada para role, temporada e valores pós-balance; bundle de Team-Up confirma os dois loadouts. Patch 20261015 sem alterações de gameplay para Cyclops.',
+      count: 5,
+      status: 'Ficha vigente com os números por habilidade (oficial-cyclops-sheet), página de lançamento como snapshot histórico, balance 20261009 e bundle de Team-Up; bundle de Team-Up confirma os dois loadouts. Patch 20261015 sem alterações de gameplay para Cyclops.',
     },
     {
       kind: 'database',
