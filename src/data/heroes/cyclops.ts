@@ -28,7 +28,7 @@ export const cyclops: HeroGuide = {
     surfaceRgb: '26, 5, 5',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-29',
+  lastVerified: '2026-11-30',
   confidenceSummary:
     'Kit e números atuais foram confrontados com a página oficial de habilidades, o balance post Version 20261009 e o bundle oficial de Team-Up. No 10.5, Optic Blast passou de 22 para 23 de dano por hit-check, a redução da recarga de Ricochet Force por hit passou de 0,25 para 0,3 s, Ruby Rage passou de 3700 para 3400 de energia e Kinetic Kin com Gambit passou de 6 para 8 s. Propulsion Burst e Optic Ascent têm 15 s; Ricochet Force tem 2 cargas de 15 s cada. Patch 20261015 não lista alterações de gameplay para Cyclops. Valores numéricos anteriores em guias e bases foram marcados como snapshots históricos e não representam o patch vigente. A ficha vigente (/heroes/0fiivwpc3axbz/) foi lida em 29/11/2026: confirma os números do 20261009 e traz os que o guia não tinha — Concussive Beam com 100 de energia, 25/s de consumo e 10/s de recuperação; Ricochet Force com rastreamento de 12m e +10% por refração adicional (até +20%); Propulsion Burst de 11 a 22m com slow de 35% por 2s; Optic Ascent de 12m com +35% de movimento por 2s; e Ruby Rage com 75 + 20% da vida máxima no primeiro campo e 75 + 40% no segundo, 1,1s entre eles.',
   coreRead: [
@@ -80,7 +80,7 @@ export const cyclops: HeroGuide = {
   },
   systems: [
     {
-      name: 'Concussive Beam + Kinetic Hover',
+      name: 'Concussive Beam, Kinetic Hover e mobilidade',
       input: 'RMB',
       heading: 'Feixe refratado que flutua em combate aéreo',
       facts: [
@@ -88,11 +88,16 @@ export const cyclops: HeroGuide = {
         'Qualquer hit de [key:RMB] em inimigo acelera a recarga de Ricochet Force ([key:E]), tornando o uso de Concussive Beam em grupos mais eficiente do que Optic Blast para ativar o finalizador mais rápido.',
         'Kinetic Hover (Passiva): enquanto o Ciclope canaliza [key:RMB] no ar, entra em queda lenta. Isso permite usar alto alcance do feixe enquanto mantém altura, em vez de cair e perder ângulo. Combine com Optic Ascent ([key:F]) para subir e depois planar disparando [key:RMB] contra voadores ou grupos abaixo.',
         'O feixe ricocheteia também no ambiente, não só em inimigos. Em corredores estreitos e chokes, um único canal de [key:RMB] pode acertar alvos que estão fora da linha de visão direta se houver parede ou pilar entre você e eles.',
+        'Propulsion Burst ([key:Shift]) empurra o Ciclope para trás e o inimigo também para trás ao mesmo tempo. A direção do movimento do Ciclope é ajustável com teclas direcionais durante a habilidade — você não precisa sair direto para trás da direção original do disparo.',
+        'O uso ofensivo do [key:Shift]: mire em direção oposta a onde os inimigos estão e use a propulsão para se lançar em direção a eles. É o setup principal de Ruby Rage ([key:Q]) quando você precisa entrar em ângulo rápido em um cluster inimigo em objetivo.',
+        'Optic Ascent ([key:F]) dispara feixe para baixo que propulsiona o Ciclope para cima enquanto aplica Slow e knockback nos inimigos embaixo. Use para ganhar alto terreno antes de canalizar [key:RMB] com Kinetic Hover, ou para sair de brawl no chão e reposicionar para ângulo de cima.',
+        'Os dois botões de mobilidade ([key:Shift] e [key:F]) têm cooldown de 15s cada. Usar ambos na mesma sequência deixa o Ciclope sem escape por até 15s. Planeje qual dos dois você precisa reservar para defesa antes de comprometer os dois em sequência.',
       ],
       meter: [
         { label: 'Sistema', value: 'Carga 0–100 (recarrega)' },
         { label: 'Alvos', value: 'Múltiplos por ricochet' },
         { label: 'Em ar', value: 'Kinetic Hover ativado' },
+        { label: 'Mobilidade', value: 'Shift + F · 15s cada' },
         { label: 'Bonus', value: 'Acelera Ricochet Force' },
       ],
     },
@@ -107,17 +112,8 @@ export const cyclops: HeroGuide = {
         'O tracking automático do feixe dificulta que alvos fujam usando cobertura parcial. O uso ideal é contra inimigos que já gastaram as habilidades de escape: o feixe vai até eles, você ganha vida e confirma o kill sem arriscar sua posição.',
       ],
     },
-    {
-      name: 'Sistema de Mobilidade',
-      input: 'Shift/F',
-      facts: [
-        'Propulsion Burst ([key:Shift]) empurra o Ciclope para trás e o inimigo também para trás ao mesmo tempo. A direção do movimento do Ciclope é ajustável com teclas direcionais durante a habilidade — você não precisa sair direto para trás da direção original do disparo.',
-        'O uso offensivo do [key:Shift]: mire em direção oposta a onde os inimigos estão e use a propulsão para se lançar em direção a eles. É o setup principal de Ruby Rage ([key:Q]) quando você precisa entrar em ângulo rápido em um cluster inimigo em objetivo.',
-        'Optic Ascent ([key:F]) dispara feixe para baixo que propulsiona o Ciclope para cima enquanto aplica Slow e knockback nos inimigos embaixo. Use para ganhar alto terreno antes de canalizar [key:RMB] com Kinetic Hover, ou para sair de brawl no chão e reposicionar para ângulo de cima.',
-        'Os dois botões de mobilidade ([key:Shift] e [key:F]) têm cooldown de 15s cada. Usar ambos na mesma sequência deixa o Ciclope sem escape por até 15s. Planeje qual dos dois você precisa reservar para defesa antes de comprometer os dois em sequência.',
-      ],
-    },
   ],
+
   roleGuides: {
     duelist: {
       key: 'duelist',

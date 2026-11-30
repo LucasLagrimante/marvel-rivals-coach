@@ -624,16 +624,15 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     "bannerUrl": "heroes/banners/cyclops.png",
     "selectionPortraitUrl": "heroes/select/cyclops.png",
     "selectionHoverUrl": "heroes/select/cyclops_champion.gif",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-11-30",
     "hook": "Ricochet Force ([key:E]) é o finalizador: auto-rastreia inimigos atrás de cobertura e devolve Bonus Health. Carregue-o disparando os primários — quem usa [key:E] no engage está jogando o kit ao contrário.",
     "sourceCount": 18,
     "nicknames": {
       "duelist": "Hitscan de Ricochet"
     },
     "abilities": [
-      "Concussive Beam + Kinetic Hover",
+      "Concussive Beam, Kinetic Hover e mobilidade",
       "Ricochet Force",
-      "Sistema de Mobilidade",
       "Optic Blast",
       "Concussive Beam",
       "Optic Ascent",
@@ -1337,7 +1336,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-10-18",
+    "lastVerified": "2026-11-30",
     "hook": "O pulo carregado é a habilidade mais valiosa do Hulk: mantenha-o sempre pronto, porque ele é a forma de entrar, de derrubar voadores e de sair sem gastar ultimate.",
     "sourceCount": 15,
     "nicknames": {
@@ -1504,16 +1503,16 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -18
     },
-    "lastVerified": "2026-10-14",
+    "lastVerified": "2026-11-30",
     "hook": "Repulsor Blast e Unibeam dividem um único pool de 100 de munição: cada tiro de uma mão gasta 10 e o canhão duplo gasta 16. Você tem cerca de 6 segundos de pressão contínua antes do reserva zerar — o que significa que o Hyper-Velocity é o botão de recarregar, não um gasto.",
-    "sourceCount": 14,
+    "sourceCount": 15,
     "nicknames": {
       "duelist": "O Voador de 250"
     },
     "abilities": [
       "Munição compartilhada",
+      "Armor Overdrive, voo e Hyper-Velocity",
       "Armor Overdrive",
-      "Voo e Hyper-Velocity",
       "Unibeam",
       "Repulsor Blast",
       "Micro-Missile Barrage",
@@ -2053,17 +2052,17 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 3
     },
-    "lastVerified": "2026-11-15",
+    "lastVerified": "2026-11-30",
     "hook": "O Namor não é um Duelist que atira: é um Duelist que instala. O dano dele mora nos Monstros, e o tridente existe para ligar os Monstros no inimigo certo.",
     "sourceCount": 5,
     "nicknames": {
       "duelist": "O Duelist que instala e deixa os Monstros trabalharem"
     },
     "abilities": [
-      "Tide Fall",
-      "Aquatic Dominion",
+      "Tide Fall + Blessing of The Deep",
+      "Aquatic Dominion + Wrath of The Seven Seas",
       "Wrath of The Seven Seas",
-      "Blessing of The Deep",
+      "Aquatic Dominion",
       "Trident of Neptune",
       "Horn of Proteus"
     ],
