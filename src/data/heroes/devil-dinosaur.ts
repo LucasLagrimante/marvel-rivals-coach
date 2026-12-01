@@ -21,9 +21,9 @@ export const devilDinosaur: HeroGuide = {
     surfaceRgb: '26, 10, 8',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-11-19',
+  lastVerified: '2026-12-01',
   confidenceSummary:
-    'Revalidação em 19/11/2026 contra a ficha oficial atual (heroes/1udf35cfda1w5) e o balance post 20261113. Vida 825, 6 m/s. Números que o guia não tinha e agora vêm da ficha: Primal Bite com 75 de dano a 4m e Bleed de 1,2% da vida máxima por 4s a dois ticks por segundo, Impact Beam com 40/s em 17m e raio de 1,2m por 3,3s, Savage Predation com 10s, 15 m/s e 50 de dano, Frenzied Feast com 15 nas quatro primeiras mordidas e 30 na quinta, Prehistoric Plating com 60% de redução em headshot e 40% menos energia de ultimate, e Apex Advantage convertendo 125% do dano de Bleed em Vida Bônus. O balance 20261113 fecha as correções: Buddy Barrier sem o Slow de 15%, com 400 de escudo e 4s, controle do Savage Predation de 0,8s para 0,6s e arremesso de 1,5s para 1,2s, Apex Advantage de 150% para 125% e Primal Punishment com recarga de 12s para 18s. A ficha atual não lista deslocamento no Impact Beam: o knockdown aéreo que o guia antigo descrevia não existe em nenhuma das fontes oficiais, então foi removido em vez de mantido como pendência.',
+    'Revalidação em 19/11/2026 contra a ficha oficial atual (heroes/1udf35cfda1w5) e o balance post 20261113. Vida 825, 6 m/s. Números que o guia não tinha e agora vêm da ficha: Primal Bite com 75 de dano a 4m e Bleed de 1,2% da vida máxima por 4s a dois ticks por segundo, Impact Beam com 40/s em 17m e raio de 1,2m por 3,3s, Savage Predation com 10s, 15 m/s e 50 de dano, Frenzied Feast com 15 nas quatro primeiras mordidas e 30 na quinta, Prehistoric Plating com 60% de redução em headshot e 40% menos energia de ultimate, e Apex Advantage convertendo 125% do dano de Bleed em Vida Bônus. O balance 20261113 fecha as correções: Buddy Barrier sem o Slow de 15%, com 400 de escudo e 4s, controle do Savage Predation de 0,8s para 0,6s e arremesso de 1,5s para 1,2s, Apex Advantage de 150% para 125% e Primal Punishment com recarga de 12s para 18s. A ficha atual não lista deslocamento no Impact Beam: o knockdown aéreo que o guia antigo descrevia não existe em nenhuma das fontes oficiais, então foi removido em vez de mantido como pendência. Revisão de 01/12/2026: a ficha (heroes/1udf35cfda1w5) foi relida e o único campo que faltava era o intervalo de 0,3s entre os campos do Devil-Beast Rampage. O guia foi consolidado em dois sistemas, porque o layout só renderiza os dois primeiros.',
   coreRead: [
     'Primal Bite aplica Bleed em cada mordida: 1,2% da vida máxima por 4s, com dois ticks por segundo, e a mordida bate 75 a até 4m. O estado dura mais que o intervalo entre golpes, então o sangramento que habilita o agarrão vem da rotina de ataques, não de uma habilidade extra.',
     'Use Savage Predation ([key:Shift]) em alvo já sangrando; não conte que o primeiro acerto do próprio dash ative o agarrão no mesmo impacto. Prepare o estado antes.',
@@ -74,43 +74,28 @@ export const devilDinosaur: HeroGuide = {
   },
   systems: [
     {
-      name: 'Bleeding (Sangramento)',
-      input: 'Primal Bite (LMB), Savage Predation (Shift), Impact Beam, Ultimate',
+      name: 'Bleeding e Vida Bônus',
+      input: 'LMB / Shift / RMB / F / Q',
       facts: [
         'Primal Bite ([key:LMB]) aplica Bleed em cada mordida: 1,2% da vida máxima por 4s, com dois ticks por segundo. O golpe bate 75 a até 4m, com intervalo de 1s na primeira e na terceira mordida e de 0,9s na segunda — o estado dura mais que o intervalo, então o alvo fica sangrando entre golpes.',
-        'Savage Predation ([key:Shift]) aplica Bleed nos 50 de dano do impacto; o agarrão só ocorre se o alvo já estava sangrando, então o próprio dash não garante o gatilho naquele acerto.',
+        'Savage Predation ([key:Shift]) aplica Bleed nos 50 de dano do impacto e avança a 15 m/s por 2s, com 10s de recarga; o agarrão só ocorre se o alvo já estava sangrando, então o próprio dash não garante o gatilho naquele acerto.',
         'Impact Beam ([key:RMB]) aplica Bleed e Slow de 15% por 2s ao longo de 3,3s de canalização, com 17m de alcance, raio de 1,2m e 40 de dano por segundo. A ficha atual não lista deslocamento: o knockdown de voadores que o guia antigo descrevia não existe na fonte oficial.',
-        'O Ultimate (Devil-Beast Rampage) aplica Bleed nos alvos atingidos pelos pisoteios: 8m de raio, 10 de dano e lançamento a cada 0,8s.',
-        'Bleed é o pré-requisito para o agarrão do Savage Predation, alimenta a Apex Advantage (125% do dano de Bleed em Vida Bônus) e ativa o dano extra do Frenzied Feast.',
-      ],
-    },
-    {
-      name: 'Vida Bônus',
-      input: 'Passiva Apex Advantage + Frenzied Feast (F)',
-      facts: [
+        'O Ultimate Devil-Beast Rampage aplica Bleed nos pisoteios: 8m de raio, 10 de dano e lançamento a cada 0,8s, com um campo novo a cada 0,3s, 70% de velocidade extra e 3400 de energia; durante a ultimate, Frenzied Feast perde 1s de recarga e Savage Predation perde 4s.',
         'Apex Advantage é passiva e converte 125% do dano de Bleed causado em Vida Bônus; no balance 20261113 essa conversão caiu de 150% para 125%. Não é um bônus fixo — sangrar mais rende mais, e a ficha atual não publica teto de acúmulo.',
-        'Frenzied Feast ([key:F]) converte o próprio dano causado em Vida Bônus diretamente, além de causar dano extra em alvos que já estão sangrando.',
-        'O "teto de 150 HP" que o guia anterior citava era, na verdade, a conversão de 150% aplicada ao dano de Bleed antes do nerf — não um limite fixo. O valor efetivo depende de quanto sangramento você mantém no alvo.',
-        'Os 825 de vida base continuam valendo desde a Season 10.5; bônus de vida máxima de Team-Up, como os +100 do Primal Punishment, entram por cima disso.',
+        'Frenzied Feast ([key:F], 8s de recarga) converte o próprio dano causado em Vida Bônus e causa dano extra em alvo sangrando: 15 nas quatro primeiras mordidas e 30 na quinta, mais 8% da vida máxima do alvo em cada uma das quatro e 12% na última. Ele não aplica Bleed.',
+        'Os 825 de vida base continuam valendo desde a Season 10.5. O "teto de 150 HP" que o guia anterior citava era a conversão de 150% antes do nerf, não um limite fixo, e bônus de Team-Up como os +100 do Primal Punishment entram por cima.',
       ],
     },
     {
-      name: 'Prehistoric Plating',
-      input: 'Passiva',
+      name: 'Prehistoric Plating e Team-Ups',
+      input: 'Passiva / C',
       facts: [
-        'Reduz em 60% o dano recebido de headshot, então Devil Dinosaur aguenta muito melhor spam de crítico do que Vanguards tradicionais quando está frontalizando.',
+        'Prehistoric Plating reduz em 60% o dano recebido de headshot, então Devil Dinosaur aguenta muito melhor spam de crítico do que Vanguards tradicionais quando está frontalizando.',
         'Imunidade a launch-up, knockback e outros deslocamentos impede que o inimigo quebre sua presença de área com empurrões simples.',
         'Inimigos e aliados geram 40% menos energia de Ultimate ao danificar ou curar o Dino; a troca ideal é absorver pressão suficiente para abrir espaço, não ficar parado farmando cura.',
-      ],
-    },
-    {
-      name: 'Primal Punishment (Team-Up)',
-      input: 'Team-Up com Punisher',
-      facts: [
-        'Com Punisher no time, ativa Primal Punishment: Frank Castle sobe nas costas do Dinossauro Demônio e dispara de cima.',
-        'Enquanto montado, Punisher ganha Redução de Dano. Devil Dinosaur absorve uma porção de todo dano infligido ao Punisher.',
-        'Team-Up Primal Punishment mantém Redução de Dano para Punisher e transfere parte do dano que ele recebe para Devil; a antiga afirmação de cura compartilhada não é sustentada pelo texto oficial consultado. Restrição de habilidades conforme a fonte atual.',
-        'A ficha atual lista +100 de vida máxima para o Dino com o Team-Up, e o balance 20261113 subiu a recarga do Primal Punishment de 12s para 18s: o botão deixou de ser poke contínuo.',
+        'Com Punisher no time, ativa Primal Punishment: Frank Castle sobe nas costas do Dino e dispara de cima. Montado, ele ganha Redução de Dano e o Dino absorve parte de todo dano infligido a ele, com o Punisher limitado a Adjudication/Deliverance e Scourge Grenade.',
+        'O Primal Punishment concede +100 de vida máxima ao Dino, e o balance 20261113 subiu sua recarga de 12s para 18s: o botão deixou de ser poke contínuo.',
+        'Surf & Turf (C, com Jeff) troca o Impact Beam por um jato de água frontal que causa dano e cura os aliados atingidos. Com Jeff montado na cabeça do Dino, os dois ganham Redução de Dano e cura contínua, e Jeff fica limitado a Joyful Splash, Aqua Burst e Healing Bubble.',
       ],
     },
   ],
@@ -308,14 +293,14 @@ export const devilDinosaur: HeroGuide = {
       title: 'DEVIL DINOSAUR — ficha oficial atual (heroes/1udf35cfda1w5)',
       url: 'https://www.marvelrivals.com/heroes/1udf35cfda1w5/',
       author: 'Marvel Rivals / NetEase',
-      published: 'consultada em 2026-11-19',
+      published: '2026-12-01',
       confidence: 'alta',
       takeaways: [
         'Vida 825 e 6 m/s. Primal Bite: 75 de dano, 4m, Bleed de 1,2% da vida máxima por 4s a dois ticks por segundo e intervalo de 1s/0,9s/1s.',
         'Impact Beam: 3,3s, 17m, raio de 1,2m, 40/s e Slow de 15% por 2s. Buddy Barrier: 12s de recarga, 400 de vida e 4s de duração. Savage Predation: 10s, dash de 2s a 15 m/s e 50 de dano.',
         'Frenzied Feast: 8s de recarga, 15 nas quatro primeiras mordidas e 30 na quinta; dano extra de 8% da vida máxima em cada uma das quatro e 12% na última contra alvos sangrando.',
         'Prehistoric Plating: 60% de redução em headshot e 40% menos energia de ultimate gerada por dano/cura no Dino. Apex Advantage: 125% do dano de Bleed em Vida Bônus.',
-        'Devil-Beast Rampage: 3400 de energia, pisoteios de 8m com 10 de dano e lançamento a cada 0,8s, 70% de velocidade, −4s no Savage Predation e −1s no Frenzied Feast. Primal Punishment concede +100 de vida máxima.',
+        'Devil-Beast Rampage: 3400 de energia, pisoteios de 8m com 10 de dano e lançamento a cada 0,8s, um campo novo a cada 0,3s, 70% de velocidade, −4s no Savage Predation e −1s no Frenzied Feast. Primal Punishment concede +100 de vida máxima.',
       ],
     },
     {
@@ -483,7 +468,7 @@ export const devilDinosaur: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 6,
+      count: 7,
       status: 'Entradas: patch de lançamento (20260513), balances 20260911, 20261009 e 20261113, ficha oficial atual (heroes/1udf35cfda1w5) e Team-Up oficial (6 fontes oficiais). Números de kit vêm da ficha atual; os nerfs de Buddy Barrier, Savage Predation, Apex Advantage e Primal Punishment vêm do balance 20261113.',
     },
     {

@@ -29,9 +29,9 @@ export const spiderMan: HeroGuide = {
     surfaceRgb: '17, 21, 31',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-27',
+  lastVerified: '2026-12-01',
   confidenceSummary:
-    'Valores conferidos na página oficial, nos balance posts de 2026-05-15 e 2026-09-11, e no patch de 2026-10-29; não houve ajuste mecânico de Spider-Man desde setembro. O patch de 29/10 corrigiu apenas o ícone da skin Fatal Weaver da Black Cat durante Binding Ties com Spider-Man. A página oficial e o bundle atual confirmam Symbiote Bond (Venom) e Parker Power-Up (Peni Parker); fontes comunitárias orientam execução e composição. Releitura em 27/11/2026 na ficha oficial: Spider-Power é soco de 25 (0,37 s entre golpes) e vira chute voador de 40 (0,82 s) a cada dois socos seguidos; Amazing Combo tem 70 de dano base em raio de 4 m, 2 cargas de 6 s e 1 s de recarga compartilhada — o guia não trazia o dano base da habilidade nem os números do ataque básico.',
+    'Valores conferidos na página oficial, nos balance posts de 2026-05-15 e 2026-09-11, e no patch de 2026-10-29; não houve ajuste mecânico de Spider-Man desde setembro. O patch de 29/10 corrigiu apenas o ícone da skin Fatal Weaver da Black Cat durante Binding Ties com Spider-Man. A página oficial e o bundle atual confirmam Symbiote Bond (Venom) e Parker Power-Up (Peni Parker); fontes comunitárias orientam execução e composição. Releitura em 27/11/2026 na ficha oficial: Spider-Power é soco de 25 (0,37 s entre golpes) e vira chute voador de 40 (0,82 s) a cada dois socos seguidos; Amazing Combo tem 70 de dano base em raio de 4 m, 2 cargas de 6 s e 1 s de recarga compartilhada — o guia não trazia o dano base da habilidade nem os números do ataque básico. Revisão de 01/12/2026 na ficha vigente (heroes/0lnmr1uivtdwz): Web-Cluster voa a 120 m/s com falloff de 20m a 50% em 40m, Get Over Here recarrega em 8s, Spectacular Spin bate a cada 0,08s e Spider-Sense dispara em 8m após 3s fora de visão. O guia foi consolidado em dois sistemas, porque o layout só renderiza os dois primeiros.',
   coreRead: [
     'O tracer muda a física do seu [key:E]: sem Spider-Tracer, Get Over Here puxa o alvo; com Spider-Tracer, você se puxa até ele com chute de 55. Use isso como escolha tática, não como automático: alvo isolado sem tracer pode ser puxado para sua equipe; suporte marcado vira entrada de pick.',
     'O dano real vem de gastar o tracer na coisa certa. Web-Cluster aplica 30 + marca de 3s; Spider-Power ou Amazing Combo consomem a marca para +45. Get Over Here marcado NÃO consome o tracer, então a janela forte é [key:RMB] → [key:E] → [key:F] antes de a marca expirar.',
@@ -91,14 +91,15 @@ export const spiderMan: HeroGuide = {
   },
   systems: [
     {
-      name: 'Spider-Tracer',
-      input: 'RMB',
+      name: 'Spider-Tracer e combo',
+      input: 'RMB / E / F',
       heading: 'A tag decide se você entra ou puxa',
       facts: [
-        'Web-Cluster tem 5 cargas, recarrega uma carga a cada 2s, causa 30 de dano e aplica Spider-Tracer por 3s.',
-        'Spider-Power é soco de 25 de dano (0,37 s entre golpes) e vira chute voador de 40 se você acertar dois socos seguidos (0,82 s entre chutes): é o dano de preenchimento entre um combo e outro e o que fecha o alvo que sobreviveu ao Amazing Combo.',
+        'Web-Cluster (RMB) tem 5 cargas, recarrega uma carga a cada 2s, voa a 120m/s e causa 30 de dano, com falloff a partir de 20m que cai para 50% em 40m. Aplica Spider-Tracer por 3s.',
+        'Spider-Power (LMB) é soco de 25 de dano (0,37s entre golpes, 3m) e vira chute voador de 40 se você acertar dois socos seguidos (0,82s entre chutes, 4m): é o dano de preenchimento entre um combo e outro e o que fecha o alvo que sobreviveu ao Amazing Combo.',
+        'Amazing Combo (F) bate 70 em raio de 4m, com 2 cargas de 6s e 1s de recarga compartilhada entre elas: é o fecho do combo, não a abertura.',
         'Spider-Tracer adiciona 45 de dano quando consumido por Spider-Power ou Amazing Combo — mas Get Over Here NÃO consome o tracer, permitindo usar o chute de entrada e ainda ter o bônus intacto para Amazing Combo logo em seguida.',
-        'Get Over Here muda completamente quando o alvo está marcado: em vez de puxar o inimigo por 20m e 25 de dano, o Homem-Aranha se puxa até ele por até 24m com chute voador de 55 de dano. Remapear a ação de puxar ajuda a escolher entre se comprometer no alvo marcado ou puxar alguém para sua equipe.',
+        'Get Over Here (E) muda quando o alvo está marcado: em vez de puxar o inimigo por 20m com 25 de dano, o Homem-Aranha se puxa até ele por até 24m com chute voador de 55 de dano. A recarga é de 8s, então remapear a ação ajuda a escolher entre se comprometer no alvo marcado ou puxar alguém para sua equipe.',
       ],
       meter: [
         { label: 'Sem tracer', value: 'puxe o alvo para fora' },
@@ -107,30 +108,16 @@ export const spiderMan: HeroGuide = {
       ],
     },
     {
-      name: 'Web-Swing',
-      input: 'Shift',
+      name: 'Mobilidade, ultimate e Team-Ups',
+      input: 'Shift / Space / Q / C',
       facts: [
-        'Web-Swing tem 3 cargas, 30m de comprimento máximo e 6s de recarga por carga. Nunca inicie um dive com menos de 2 cargas disponíveis.',
-        'A primeira carga cria ângulo ou staging, a segunda fecha ou corrige a rota durante a briga, e a terceira fica reservada para saída — gastar as três para chegar é a causa número 1 de morte evitável no Homem-Aranha.',
-        'Desative "Automatic Swing" e ative "Hold to Swing" nas configurações — o swing automático impede zipar para o chão e tira o controle preciso de alinhamento. "Hold to Wall Crawl" evita grudar acidentalmente em paredes durante combate.',
-      ],
-    },
-    {
-      name: 'Spectacular Spin',
-      input: 'Q',
-      facts: [
-        'Ultimate em esfera de 8m por 2,4s, com 250 de vida bônus, slow de 3% por hit, stun de 1,5s após 20 hits e custo de 2.800 de energia.',
-        'O balance post de 2026-05-12 aumentou o dano de 13,6 para 15 por hit, total de 408 para 450 no patch 2026-05-15.',
-        'Mesmo buffada, ela é melhor em alvo frágil/backline já danificada do que em Vanguard cheio ou time com ultimate defensiva pronta.',
-      ],
-    },
-    {
-      name: 'Team-ups ativos',
-      input: 'C - Team-Up',
-      facts: [
-        'Os dois Team-Ups atualmente listados para o Aranha dividem o [key:C]: Symbiote Bond (parceiro Venom) e Parker Power-Up (parceira Peni Parker). Só um fica equipado por partida; a opção pode ser trocada na sala de spawn.',
-        'Symbiote Bond: o Aranha converte o simbionte compartilhado em spikes explosivos que causam dano e knockback em área; com Venom no time, tendrils Touch of Klyntar prendem e causam dano contínuo nos inimigos atingidos.',
-        'Parker Power-Up: a Sticky Spider-Bomb da Peni tem timer curto — arremessada a tempo, aplica Spider-Tracer. Se estourar no próprio Aranha, recarrega TODAS as cargas de Web-Cluster; com Peni no time, detonar tracers de Web-Cluster gera vida bônus. Cooldown de 10s desde a Temporada 10.',
+        'Web-Swing (Shift) tem 3 cargas, 30m de comprimento máximo e 6s de recarga por carga. Nunca inicie um dive com menos de 2 cargas disponíveis: a primeira cria ângulo, a segunda corrige a rota e a terceira é a saída.',
+        'Desative "Automatic Swing" e ative "Hold to Swing" nas configurações — o swing automático impede zipar para o chão e tira o controle de alinhamento; "Hold to Wall Crawl" evita grudar em paredes durante combate. Wall Crawl anda a 3m/s e o sprint na parede chega a 9m/s.',
+        'Spider-Sense (passiva) dispara com 8m de raio depois de 3s fora de visão: use o aviso para saber que o inimigo voltou a te rastrear antes de reentrar no combate.',
+        'Spectacular Spin (Q) é esfera de 8m por 2,4s, com 250 de vida bônus, um hit de 15 de dano a cada 0,08s, slow de 3% por hit (1s) e stun de 1,5s após 20 hits, por 2.800 de energia.',
+        'O balance post de 2026-05-12 subiu o dano por hit de 13,6 para 15, total de 408 para 450 no patch 2026-05-15. Mesmo buffada, ela rende mais em alvo frágil/backline já danificada do que em Vanguard cheio ou time com ultimate defensiva pronta.',
+        'Os dois Team-Ups dividem o [key:C]: Symbiote Bond (Venom) e Parker Power-Up (Peni Parker), e só um fica equipado por partida. Symbiote Bond converte o simbionte em spikes explosivos com knockback em área, e com Venom os tendrils Touch of Klyntar prendem e causam dano contínuo.',
+        'Parker Power-Up: a Sticky Spider-Bomb da Peni tem timer de 3s — arremessada a tempo, aplica Spider-Tracer; se estourar no próprio Aranha, recarrega TODAS as cargas de Web-Cluster. Com Peni no time, detonar tracers de Web-Cluster gera vida bônus. Cooldown de 10s desde a Temporada 10.',
       ],
     },
   ],
@@ -571,6 +558,24 @@ export const spiderMan: HeroGuide = {
       ],
     },
     {
+      id: 'official-spider-man-sheet',
+      kind: 'official',
+      title: 'SPIDER-MAN — ficha oficial de heróis (__HERO_DATA__, heroes/0lnmr1uivtdwz)',
+      url: 'https://www.marvelrivals.com/heroes/0lnmr1uivtdwz/index.html',
+      author: 'Marvel Rivals / NetEase',
+      published: '2026-12-01',
+      confidence: 'alta',
+      takeaways: [
+        'Vida 250 e 6 m/s — igual à página legada de 2024.',
+        'Web-Cluster: 5 cargas, 2s por carga, 120 m/s, 30 de dano, falloff de 20m a 50% em 40m, Spider-Tracer de 3s e +45 de dano ao ser consumido.',
+        'Spider-Power: soco de 25 em 3m a cada 0,37s e chute voador de 40 em 4m a cada 0,82s. Amazing Combo: 70 em raio de 4m, 2 cargas de 6s e 1s de recarga compartilhada.',
+        'Get Over Here: 80 m/s, 20m, 25 de dano, puxão de 24m com chute de 55 e 8s de recarga. Web-Swing: 3 cargas, 30m e 6s por carga.',
+        'Spectacular Spin: 8m, 2,4s, 15 por hit a cada 0,08s, 250 de vida bônus, slow de 3% por hit, stun de 1,5s após 20 hits e 2.800 de energia.',
+        'Spider-Sense: 8m de raio e 3s fora de visão para disparar. Wall Crawl: 3 m/s rastejando e 9 m/s no sprint de parede. Sticky Spider-Bomb com timer de 3s.',
+        'Team-Ups: SYMBIOTE BOND (Venom) e PARKER POWER-UP (Peni Parker), os dois na tecla C.',
+      ],
+    },
+    {
       id: 'patch-s10-spider-man',
       kind: 'official',
       title: 'Marvel Rivals Version 20260911 — Balance Post da Temporada 10',
@@ -588,9 +593,9 @@ export const spiderMan: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 7,
+      count: 8,
       status:
-        'Página oficial, balance posts: Version 20260116, datado em 2026-01-13; Version 20260515, datado em 2026-05-12; Version 20260911, datado em 2026-09-08; notas de 2026-10-06 e 2026-10-28 e a página dinâmica de Team-Up foram conferidos até 2026-11-04.',
+        'Ficha vigente do herói relida em 01/12/2026, página oficial, balance posts: Version 20260116, datado em 2026-01-13; Version 20260515, datado em 2026-05-12; Version 20260911, datado em 2026-09-08; notas de 2026-10-06 e 2026-10-28 e a página dinâmica de Team-Up foram conferidos até 2026-11-04.',
     },
     {
       kind: 'database',

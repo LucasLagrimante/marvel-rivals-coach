@@ -157,21 +157,21 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 11,
       "y": -11
     },
-    "lastVerified": "2026-11-22",
+    "lastVerified": "2026-12-01",
     "hook": "Magneto fica bom quando você para de usar bolha como pânico e começa a usá-la como economia: cada 100 de dano absorvido por Metal Bulwark ou Iron Bulwark vira Iron Ring. Bolhar um dive aliado no começo do burst geralmente entrega 2 anéis instantâneos e libera Mag-Cannon cheio na mesma troca.",
     "sourceCount": 21,
     "nicknames": {
       "vanguard": "Rei da bolha econômica"
     },
     "abilities": [
-      "Iron Ring",
-      "Bulwarks separados",
-      "Meteor M",
-      "Magnetic Resonance",
+      "Iron Ring, Bulwarks e Iron Volley",
+      "Meteor M e Team-Ups",
       "Metal Bulwark",
       "Mag-Cannon",
       "Metallic Curtain",
-      "Iron Volley"
+      "Iron Volley",
+      "Meteor M",
+      "Magnetic Resonance"
     ],
     "teamUps": [
       {
@@ -217,20 +217,20 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-01",
     "hook": "O tracer muda a física do seu [key:E]: sem Spider-Tracer, Get Over Here puxa o alvo; com Spider-Tracer, você se puxa até ele com chute de 55. Use isso como escolha tática, não como automático: alvo isolado sem tracer pode ser puxado para sua equipe; suporte marcado vira entrada de pick.",
-    "sourceCount": 17,
+    "sourceCount": 18,
     "nicknames": {
       "duelist": "Dive de tracer"
     },
     "abilities": [
-      "Spider-Tracer",
-      "Web-Swing",
-      "Spectacular Spin",
-      "Team-ups ativos",
+      "Spider-Tracer e combo",
+      "Mobilidade, ultimate e Team-Ups",
       "Web-Cluster",
       "Get Over Here!",
       "Amazing Combo",
+      "Web-Swing",
+      "Spectacular Spin",
       "Symbiote Bond",
       "Parker Power-Up"
     ],
@@ -506,17 +506,15 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 4,
       "y": -12
     },
-    "lastVerified": "2026-11-19",
+    "lastVerified": "2026-12-01",
     "hook": "Primal Bite aplica Bleed em cada mordida: 1,2% da vida máxima por 4s, com dois ticks por segundo, e a mordida bate 75 a até 4m. O estado dura mais que o intervalo entre golpes, então o sangramento que habilita o agarrão vem da rotina de ataques, não de uma habilidade extra.",
     "sourceCount": 15,
     "nicknames": {
       "vanguard": "Dinossauro Imparável"
     },
     "abilities": [
-      "Bleeding (Sangramento)",
-      "Vida Bônus",
-      "Prehistoric Plating",
-      "Primal Punishment (Team-Up)",
+      "Bleeding e Vida Bônus",
+      "Prehistoric Plating e Team-Ups",
       "Primal Bite",
       "Savage Predation",
       "Frenzied Feast",
