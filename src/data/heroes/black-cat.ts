@@ -21,9 +21,9 @@ export const blackCat: HeroGuide = {
     surfaceRgb: '17, 19, 26',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-22',
+  lastVerified: '2026-12-02',
   confidenceSummary:
-    'Revisão em 22/11/2026: o balance 20261113 subiu a Fortune máxima do Feline Fury de 50 para 75 por conjuração e, no Team-Up com o Pantera Negra, a vida bônus de 25 para 50 e a Fortune por inimigo de 50 para 100 (teto 200). A ficha oficial confirma Cat’s Cradle com uma carga, 40 de dano e 8s, Turn of Fortune com 30 de dano, +50 de HP bônus e 5s de recarga, e Binding Ties com +45 de dano na marca e 0,5s de imobilização com o Homem-Aranha. Calling Card tem alcance de 40m e eliminações acrescentam 3s (até 10s); Cat’s Cradle causa 40 e volta em 8s; Fortune máxima é 1200. Os custos de relíquias e ganhos de Fortune seguem os balances de junho e julho; Phantom Pursuit e Team-Ups seguem o patch de setembro. A Version 20261022 corrigiu um bug de Portal Paws. Dados anteriores são identificados como snapshots.',
+    'Revisão em 22/11/2026: o balance 20261113 subiu a Fortune máxima do Feline Fury de 50 para 75 por conjuração e, no Team-Up com o Pantera Negra, a vida bônus de 25 para 50 e a Fortune por inimigo de 50 para 100 (teto 200). A ficha oficial confirma Cat’s Cradle com uma carga, 40 de dano e 8s, Turn of Fortune com 30 de dano, +50 de HP bônus e 5s de recarga, e Binding Ties com +45 de dano na marca e 0,5s de imobilização com o Homem-Aranha. Calling Card tem alcance de 40m e eliminações acrescentam 3s (até 10s); Cat’s Cradle causa 40 e volta em 8s; Fortune máxima é 1200. Os custos de relíquias e ganhos de Fortune seguem os balances de junho e julho; Phantom Pursuit e Team-Ups seguem o patch de setembro. A ficha oficial foi relida em 02/12/2026: Calling Card custa 3100 de energia, marca alvos a até 8 m e avança até 40 m, enquanto o Feline Fury é melee de 35 de dano em 3,5 m; Thieving Grace é o double jump e Stealthy Catwalk escala paredes. A Version 20261022 corrigiu um bug de Portal Paws. Dados anteriores são identificados como snapshots.',
   coreRead: [
     'Phantom Pursuit concede 50% de redução de dano e Unstoppable durante o avanço (a invulnerabilidade total foi removida na Temporada 10) e consome 250 de Fortune. Isso muda o uso: não é mais um botão para negar qualquer ultimate — é reposicionamento mais resistente, mas ainda exposto a dano, que exige timing.',
     'Claw Whip acerta dois ou mais inimigos e custa só 50 de Fortune no total (cobra 150, devolve até 100). Isso transforma ele de "gasto" em "fonte de HP bônus barata" em lutas agrupadas — use antes de entrar, não só para fechar.',
@@ -74,13 +74,14 @@ export const blackCat: HeroGuide = {
   },
   systems: [
     {
-      name: 'Fortune',
+      name: 'Fortune e mobilidade',
       input: 'Recurso',
       heading: 'Economia antes do dive',
       facts: [
-        'A Gata Negra acumula até 1200 de Fortune. Feline Fury gera até +75 por conjuração (o teto subiu de 50 no balance 20261113); Turn of Fortune, +300; Phantom Pursuit, +125; e o Claw Strike de Calling Card, +200 Fortune.',
+        'A Gata Negra acumula até 1200 de Fortune. Feline Fury ([key:LMB]) é um melee de 35 de dano em 3,5 m que gera até +75 por conjuração (o teto subiu de 50 no balance 20261113); Turn of Fortune ([key:E]) rende +300, Phantom Pursuit +125 e o Claw Strike de Calling Card +200.',
         'Claw Whip custa 150, mas devolve +50 por alvo até +100. Em dois alvos, o custo efetivo cai para 50 Fortune e ainda concede até 50 de HP bônus — use esse comportamento para entrar mais saudável em luta agrupada.',
         'Phantom Pursuit custa 250 e devolve 125 se acertar. O erro é tratá-lo como botão gratuito: a redução de dano e o Unstoppable ajudam a atravessar uma janela de controle, mas não anulam o dano recebido.',
+        'Thieving Grace ([key:Space]) é o double jump e Stealthy Catwalk (segurar o salto) escala paredes: são as rotas de reposicionamento entre cooldowns, sem gastar Fortune.',
         'Morrer remove 50% da Fortune, com dedução mínima de 200. Entrar sem plano de saída não perde só vida, perde a economia que pagaria a próxima relíquia ou o próximo Phantom Pursuit.',
       ],
       meter: [
@@ -91,24 +92,16 @@ export const blackCat: HeroGuide = {
       ],
     },
     {
-      name: 'Gilded Deal',
-      input: 'F',
+      name: 'Gilded Deal e Calling Card',
+      input: 'F / Q',
       facts: [
-        'Seis relíquias disponíveis — Tablet of Destinies (100), Faltine Flame Orb (300), Helm of Hades (200), Chernobog\'s Crystal (300), Ring of Zona (300), Mento-Fish (300). Tablet paga 0, 50, 200 ou 500 de Fortune; desde julho, a chance de pagamento alto aumentou, mas o resultado continua aleatório.',
+        'Gilded Deal ([key:F]) abre a loja com seis relíquias — Tablet of Destinies (100), Faltine Flame Orb (300), Helm of Hades (200), Chernobog\'s Crystal (300), Ring of Zona (300) e Mento-Fish (300). Tablet paga 0, 50, 200 ou 500 de Fortune; desde julho a chance de pagamento alto aumentou, mas o resultado continua aleatório.',
+        'Calling Card ([key:Q]) custa 3100 de energia, dura 10s e marca todos os inimigos: o Pounce exige linha de visão e alvo até 8 m da marcação, com 40 m de avanço e 50% de redução de dano na entrada. Claw Strike causa 30 no primeiro corte e 70 no segundo; cada eliminação acrescenta 3s ao tempo restante, até 10s.',
         'Chernobog\'s Crystal deve ser comprado ANTES do controle esperado, não depois — a relíquia remove efeitos negativos ao usar, mas não salva uma entrada feita sem preparação.',
-        'Faltine Flame Orb revela inimigos próximos, mas desde o patch de junho não revela através de objetos. Use para checar ângulos expostos; não conte com ela para localizar alguém atrás de uma parede.',
-        'Helm of Hades mantém 60% de velocidade, mas sua duração e o decaimento do bônus passaram de 2s para 3s. A trilha é visível e a forma plena é revelada periodicamente: use para mudar de ângulo entre janelas de visão, não como travessia totalmente invisível. Ring of Zona cria portal atravessando parede para o time; em mapas com escada/rampa, a comunidade já trata isso como tech de ângulo, não só fuga. A Version 20261022 corrigiu a falha que podia impedir o uso de portais em paredes imediatamente após Fortune’s Favor - Phantom Pursuit.',
-        'Mento-Fish cria campo de hipnose que aplica slow, grounded e desativa habilidades de movimento. Compre contra alvos que só sobrevivem por escape vertical ou dash, não contra brawl parado.',
-      ],
-    },
-    {
-      name: 'Calling Card',
-      input: 'Q',
-      facts: [
-        'Calling Card marca todos os inimigos e dura 10s; para usar Pounce, o alvo precisa estar em linha de visão e a até 40m. O avanço tem 50% de redução de dano; Phantom Pursuit também reduz dano em 50% e concede Unstoppable.',
-        'Claw Strike causa 30 no primeiro corte e 70 no segundo, sem dano percentual por vida máxima. Priorize um alvo finalizável: cada eliminação acrescenta 3s à duração restante da ultimate, até 10s.',
-        'Uma eliminação em que você participa acrescenta 3s ao tempo restante de Calling Card, até o máximo de 10s; não renova a janela inteira. Comece no alvo vermelho/finalizável para preservar tempo e criar outra oportunidade de Pounce.',
         'O Claw Strike de Calling Card gera +200 de Fortune. Planeje a ultimate sem contar com o ganho antigo de 300 ao acertar: preserve recurso para a relíquia ou para Fortune’s Favor na saída.',
+        'Faltine Flame Orb revela inimigos próximos, mas desde o patch de junho não revela através de objetos. Use para checar ângulos expostos; não conte com ela para localizar alguém atrás de uma parede.',
+        'Helm of Hades mantém 60% de velocidade, com duração e decaimento do bônus de 2s para 3s. A trilha é visível e a forma plena é revelada periodicamente: use para mudar de ângulo entre janelas de visão, não como travessia invisível. Ring of Zona cria portal atravessando parede para o time; a Version 20261022 corrigiu a falha que impedia usar portais em paredes logo após Fortune’s Favor - Phantom Pursuit.',
+        'Mento-Fish cria campo de hipnose que aplica slow, grounded e desativa habilidades de movimento. Compre contra alvos que só sobrevivem por escape vertical ou dash, não contra brawl parado.',
       ],
     },
   ],
@@ -306,6 +299,21 @@ export const blackCat: HeroGuide = {
         'Confirma oficialmente Black Cat como nova heroína da Season 7.5, com chegada em 17 de abril de 2026.',
         'Contextualiza Felicia, Gilded Saint, loja e itens de temporada.',
         'Não detalha todos os valores de habilidade; por isso a parte numérica vem de wiki pública.',
+      ],
+    },
+    {
+      id: 'official-black-cat-sheet',
+      kind: 'official',
+      title: 'Black Cat — ficha oficial atual (heroes/03kacngf2fr99)',
+      url: 'https://www.marvelrivals.com/heroes/03kacngf2fr99/index.html',
+      author: 'Marvel Rivals / NetEase',
+      published: 'consultada em 2026-12-02',
+      confidence: 'alta',
+      takeaways: [
+        'Confirma 150 HP + 125 de escudo regenerativo, Feline Fury com 35 de dano em 3,5 m e Cat\'s Cradle com 15 m, 40 de dano e uma carga de 8s.',
+        'Turn of Fortune: gancho a 120 m/s, 30 m de alcance, 30 de dano, +50 de vida bônus e 5s de recarga; Fortune\'s Favor consome 150 no Grapple Swipe e 250 no Phantom Pursuit.',
+        'Calling Card: 3100 de energia, 40 m de avanço, 50% de redução de dano na entrada, 10s de duração, marcação a 8 m e cortes de 30/70.',
+        'Passivas: Malkin Misfortune aplica Jinx no acerto; Thieving Grace é o double jump e Stealthy Catwalk escala paredes segurando o salto.',
       ],
     },
     {
@@ -554,8 +562,8 @@ export const blackCat: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 7,
-      status: 'Fontes oficiais: patch de lançamento, balances 20260612/20260710/20260911/20261113, bundle vivo de Team-Ups, patch 20261022 e a ficha oficial lida em 22/11/2026. Valores pré-patch foram rotulados como snapshots.',
+      count: 8,
+      status: 'Fontes oficiais: patch de lançamento, balances 20260612/20260710/20260911/20261113, bundle vivo de Team-Ups, patch 20261022 e a ficha oficial relida em 02/12/2026. Valores pré-patch foram rotulados como snapshots.',
     },
     {
       kind: 'guide',

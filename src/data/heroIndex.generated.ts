@@ -100,20 +100,21 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 1.8,
       "y": -8.3
     },
-    "lastVerified": "2026-11-22",
+    "lastVerified": "2026-12-02",
     "hook": "Phantom Pursuit concede 50% de redução de dano e Unstoppable durante o avanço (a invulnerabilidade total foi removida na Temporada 10) e consome 250 de Fortune. Isso muda o uso: não é mais um botão para negar qualquer ultimate — é reposicionamento mais resistente, mas ainda exposto a dano, que exige timing.",
-    "sourceCount": 19,
+    "sourceCount": 20,
     "nicknames": {
       "duelist": "Ladra de Fortuna"
     },
     "abilities": [
-      "Fortune",
-      "Gilded Deal",
-      "Calling Card",
+      "Fortune e mobilidade",
+      "Gilded Deal e Calling Card",
       "Turn of Fortune",
+      "Gilded Deal",
       "Claw Whip",
       "Phantom Pursuit",
       "Cat's Cradle",
+      "Calling Card",
       "Feline Fury"
     ],
     "teamUps": [
@@ -447,16 +448,15 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -35,
       "y": -27
     },
-    "lastVerified": "2026-11-20",
+    "lastVerified": "2026-12-02",
     "hook": "Inherited Instinct tem 3 níveis: cada um reduz 2s do cooldown base de 11s de Helix Advance (11/9/7/5s nos níveis 0–3). Cada dash dá 25 de overhealth, até 75; o máximo total é 325 HP — buffer temporário, não regeneração.",
-    "sourceCount": 15,
+    "sourceCount": 16,
     "nicknames": {
       "duelist": "Caçadora de Monstros"
     },
     "abilities": [
       "Inherited Instinct",
-      "Monster-Piercer",
-      "Overhealth (HP Bônus)",
+      "Monster-Piercer e dashes",
       "Helix Advance",
       "Monster-Piercer (pós-dash)",
       "Ruthless Pursuit",
@@ -3028,7 +3028,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-15",
+    "lastVerified": "2026-12-02",
     "hook": "Se a bala do Roterstern acertar o alvo, o campo de impacto não causa dano extra nele: o campo agora causa 40 e o piso de dano máximo é 65% aos 30 m (balance 20261113), então alinhe o disparo para atingir inimigos diferentes no cone.",
     "sourceCount": 9,
     "nicknames": {

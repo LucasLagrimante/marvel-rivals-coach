@@ -21,7 +21,7 @@ export const elsaBloodstone: HeroGuide = {
     surfaceRgb: '26, 12, 2',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-20',
+  lastVerified: '2026-12-02',
   confidenceSummary:
     'Kit conferido na página oficial e nos balance posts de 20260320, 20260326, 20260612, 20260911 e 20261113; o post 20261009 não ajusta Elsa e as notas 20261029 não mudam sua mecânica. O patch 20261113 antecipou o início da queda de dano do Double-Barrel Blaster de 20 m para 10 m e removeu a carga extra de Smoky Snare do Prehistoric Trap, cujo efeito agora apenas reduz a recarga de 15 s para 12 s. O patch 20260612 fixa 1.111 de dano por nível de Instinct, mas a taxa diverge entre a página (0,009) e o patch (0,0009); o guia não a usa. Coaching de Screen Rant, Beebom e Mobalytics orienta execução; stats MetaBot de maio/2026 são históricos.',
   coreRead: [
@@ -79,26 +79,17 @@ export const elsaBloodstone: HeroGuide = {
         'Eliminações concedem 100 de Instinct; eliminar um alvo preso no Smoky Snare concede +200 adicionais.',
         'Cada nível reduz 2s do cooldown base de 11s do Helix Advance: níveis 0/1/2/3 = 11/9/7/5s. Não é um cooldown de 2s.',
         'Ao ser derrotada, Elsa perde 2 níveis (patch 20260320), não todos.',
-        '250 HP base; cada dash concede 25 de overhealth, até 75 (325 HP totais). O bônus não regenera naturalmente.',
       ],
     },
     {
-      name: 'Monster-Piercer',
-      input: 'LMB (condicional)',
+      name: 'Monster-Piercer e dashes',
+      input: 'LMB / E / Shift',
       facts: [
-        'Substitui o [key:LMB] padrão (Double-Barrel Blaster) por 6s após ativar Helix Advance ou Ruthless Pursuit.',
-        'Rifle de elefante: 5 projéteis perfurantes que atravessam múltiplos inimigos. Dano por projétil: 12 + 0,8% da vida máxima do alvo.',
-        'Contra Vanguard com 900 HP: 19,2 de dano por projétil × 5 = 96 por disparo. Escala com vida máxima, tornando-o valioso contra tanks.',
-        'Não possui crítico confirmado. A janela de 6s encerra assim que o tempo passa — monitorar a HUD para não desperdiçar a ativação.',
-      ],
-    },
-    {
-      name: 'Overhealth (HP Bônus)',
-      input: 'Recurso',
-      facts: [
-        '250 HP base + 25 de overhealth por uso, acumulável até 75.',
-        'Overhealth não regenera naturalmente — vem exclusivamente dos dashes. Com Instinct 3, Helix Advance tem cooldown de 5s; trate os +25 por dash (máx. 75) como buffer temporário, não manutenção contínua.',
-        'Living Bullet ([key:RMB]) causa +40 de dano bônus contra overhealth e escudos inimigos. Use contra Vanguards sempre que possível para quebrar o buffer deles.',
+        'Monster-Piercer substitui o Double-Barrel Blaster por 6s após Helix Advance ou Ruthless Pursuit: 5 projéteis perfurantes de 12 + 0,8% da vida máxima do alvo, sem crítico — contra um Vanguarda de 900 HP são 19,2 por projétil, 96 por disparo.',
+        'Ruthless Pursuit ([key:E]) acelera a 40 m/s por 0,3s, causa 30 e lança os atingidos, com follow-up de 15 m/s até 8 m por 8s de recarga; Helix Advance ([key:Shift]) cruza 27,5 m/s por 0,28s e volta em 11s, menos 2s por nível de Instinct (5s no nível 3).',
+        'Cada dash concede 25 de overhealth, até 75 (250 → 325 de vida), e o bônus não regenera naturalmente: trate como buffer temporário, não manutenção contínua.',
+        'Living Bullet ([key:RMB]) voa a 60 m/s, causa 60, divide em até 3 projéteis que rastreiam em 8 m, dá 40% de velocidade por 1s e causa +40 contra escudos e vida bônus — use contra Vanguardas sempre que possível.',
+        'Apex Predator ([key:Q]) custa 3400 de energia e invoca Glartrox com 400 de vida e 15 m/s, 3,5s de avanço e 3,5s de retorno: agarra até 8 alvos (75 de dano) e morde por 125 ao colidir, retornar ou esgotar a janela.',
       ],
     },
   ],
@@ -250,6 +241,21 @@ export const elsaBloodstone: HeroGuide = {
         'Página oficial lista o kit e os valores base atuais; mudanças posteriores aparecem nos balance posts oficiais de março (20 e 26), junho e setembro.',
         'Confirma 250 HP, Monster-Piercer 12 + 0,8% da vida máxima por projétil (sem crítico), Helix Advance com cooldown de 11s e +25 de overhealth por dash (máx. 75).',
         'Lista conversão dano/Instinct de 0,009; o patch de junho registra 0,0009. Essa divergência de 10× não é usada nos cálculos do guia.',
+      ],
+    },
+    {
+      id: 'official-elsa-sheet',
+      kind: 'official',
+      title: 'Elsa Bloodstone — ficha oficial atual (heroes/1a68bjjit9agr)',
+      url: 'https://www.marvelrivals.com/heroes/1a68bjjit9agr/index.html',
+      author: 'Marvel Rivals / NetEase',
+      published: 'consultada em 2026-12-02',
+      confidence: 'alta',
+      takeaways: [
+        'Confirma 250 HP e o ganho de 25 de overhealth por dash, teto de 75.',
+        'Ruthless Pursuit: 40 m/s por 0,3s, 30 de dano, 8s de recarga e follow-up de 15 m/s até 8 m. Helix Advance: 27,5 m/s por 0,28s e 11s de recarga base.',
+        'Living Bullet já imprime 60 m/s, 60 de dano, 3 divisões em 8 m e +40 contra escudos/vida bônus, além de +40% de velocidade por 1s.',
+        'Apex Predator: 3400 de energia, Glartrox com 400 de vida, 15 m/s, 3,5s de avanço e de retorno, 75 ao agarrar e 125 na mordida.',
       ],
     },
     {
@@ -440,8 +446,8 @@ export const elsaBloodstone: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 9,
-      status: 'Página oficial de habilidades, cinco balance posts com ajustes para Elsa (incluindo o 20261113), balance post 20261009 sem ajuste para ela, notas de 20261029 e Team-Up oficial consultados; dados conferidos até 2026-11-20.',
+      count: 10,
+      status: 'Ficha oficial relida em 02/12/2026, página oficial de habilidades, cinco balance posts com ajustes para Elsa (incluindo o 20261113), balance post 20261009 sem ajuste para ela, notas de 20261029 e Team-Up oficial consultados; dados conferidos até 2026-12-02.',
     },
     {
       kind: 'database',
