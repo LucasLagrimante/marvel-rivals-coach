@@ -1281,7 +1281,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-12-03",
     "hook": "Carregue atrás da cobertura e exponha-se só no instante do disparo: o dano vem do tempo mirando, e a sobrevivência vem de nunca oferecer o mesmo ângulo duas vezes.",
     "sourceCount": 11,
     "nicknames": {
@@ -2378,7 +2378,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -12.5,
       "y": 0
     },
-    "lastVerified": "2026-11-18",
+    "lastVerified": "2026-12-03",
     "hook": "Chaos Mark é o coração do kit: cada dano em alvo marcado converte 25% em vida extra, até 50 de bônus.",
     "sourceCount": 9,
     "nicknames": {
@@ -2973,7 +2973,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -22
     },
-    "lastVerified": "2026-11-20",
+    "lastVerified": "2026-12-03",
     "hook": "Escolha alvos com muita vida: Savage Claw converte a vida máxima inimiga em dano e fica mais forte conforme Rage sobe.",
     "sourceCount": 11,
     "nicknames": {

@@ -22,9 +22,9 @@ export const wolverine: HeroGuide = {
     surfaceRgb: '27, 16, 20',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-20',
+  lastVerified: '2026-12-03',
   confidenceSummary:
-    'Revisão em 20/11/2026: a ficha oficial confirma vida, teclas, Savage Claw em 18 de dano base com 1,5% da vida máxima + 0,062% por Rage, Berserk Claw Strike em 8 + 1% da vida máxima e 0,025% por Rage, e Feral Leap com 15 s de recarga. O balance post 20261113 (Temporada 11) elevou a recarga de Feral Leap de 12 s para 15 s e cortou o bônus por Rage do impacto de Last Stand de 0,3% para 0,2%. Os ajustes de Savage Claw e de Regenerative Healing Factor vêm do balance de 08/09/2026 e a regra de ganho/perda de Rage do patch de 04/08/2026. A wiki.gg e guias de 2025 ainda exibem valores anteriores, então foram usados apenas para mecânicas e decisões táticas, não para números. Nomes, teclas e efeitos dos dois Team-Ups vieram do bundle oficial; o Batru foi consultado em 11/10/2026 (retrato pré-patch) e o Reddit apenas por snippets. As taxas de win rate não demonstram causalidade.',
+    'Revisão em 03/12/2026: a ficha oficial reconfirma vida, teclas e 350 HP, Savage Claw em 18 de dano base com 1,5% da vida máxima + 0,062% por Rage, alcance de 3,5 m e intervalos de 0,27 s entre os três primeiros golpes e 0,84 s para o quarto; Berserk Claw Strike em 8 + 1% da vida máxima + 0,025% por Rage, com 3,5 m de alcance e 5,88 golpes por segundo; Feral Leap com 15 s de recarga e 0,75 s de knockdown; Last Stand com 2800 de energia, 8 m de raio esférico e 0,75 s de knockdown. A ficha também imprime uma entrada PHOENIX WARRIOR espelhando o Feral Leap, sem Team-Up correspondente no bundle — registrada como divergência de rótulo, não como segunda habilidade. O balance post 20261113 (Temporada 11) elevou a recarga de Feral Leap de 12 s para 15 s e cortou o bônus por Rage do impacto de Last Stand de 0,3% para 0,2%. Os ajustes de Savage Claw e de Regenerative Healing Factor vêm do balance de 08/09/2026 e a regra de ganho/perda de Rage do patch de 04/08/2026. A wiki.gg e guias de 2025 ainda exibem valores anteriores, então foram usados apenas para mecânicas e decisões táticas, não para números. Nomes, teclas e efeitos dos dois Team-Ups vieram do bundle oficial; o Batru foi consultado em 11/10/2026 (retrato pré-patch) e o Reddit apenas por snippets. As taxas de win rate não demonstram causalidade.',
   coreRead: [
     'Escolha alvos com muita vida: Savage Claw converte a vida máxima inimiga em dano e fica mais forte conforme Rage sobe.',
     'Feral Leap abre cinco segundos de Berserk Claw Strike; cada inimigo derrubado pelo knockback de Last Stand também gera 25 Rage, preparando a próxima janela de claws.',
@@ -77,8 +77,9 @@ export const wolverine: HeroGuide = {
       input: 'Passiva',
       heading: 'Acumule Rage antes do agarrão',
       facts: [
-        'Rage vai até 100 e aumenta o dano de Savage Claw; cada ponto também aumenta em 0,062% o componente percentual do ataque, além dos 1,5% da vida máxima do alvo.',
-        'Savage Claw gera 10 de Rage por acerto; sofrer dano gera 8 por golpe recebido. O patch oficial de agosto alongou a espera antes do decaimento para 5 s e reduziu a perda no máximo para 10 por segundo.',
+        'Rage vai até 100 e cada ponto soma 0,062% de dano percentual ao Savage Claw, além dos 1,5% da vida máxima do alvo.',
+        'Savage Claw alcança 3,5 m e emenda os três primeiros golpes em 0,27 s; o quarto golpe chega com 0,84 s de intervalo — é essa pausa que o Vicious Rampage cancela.',
+        'Cada acerto de Savage Claw gera 10 de Rage; sofrer dano gera 8 por golpe recebido. O patch oficial de agosto alongou a espera antes do decaimento para 5 s e reduziu a perda no máximo para 10 por segundo.',
         'Feral Leap gera 10 Rage ao agarrar; Last Stand gera 25 por inimigo atingido pelo knockback. Acertar mais de um alvo prepara a Rage para a próxima janela de claws.',
       ],
       meter: [
@@ -132,7 +133,7 @@ export const wolverine: HeroGuide = {
           input: 'Shift',
           ability: 'Feral Leap',
           label: 'Agarrar depois da fuga',
-          why: 'O agarrão causa 35 de dano e o impacto mais 35; também habilita Berserk Claw Strike por cinco segundos, que troca o ataque para 8 de dano base + 1% da vida máxima do alvo + 0,025% por ponto de Rage. A recarga subiu de 12 s para 15 s no patch 20261113: errar o salto custa 15 s, então a confirmação vale mais do que saltar primeiro para dentro da equipe inteira.',
+          why: 'O agarrão causa 35 de dano e o impacto mais 35, com 0,75 s de knockdown; também habilita Berserk Claw Strike por cinco segundos, que troca o ataque para 8 de dano base + 1% da vida máxima do alvo + 0,025% por ponto de Rage, com 3,5 m de alcance e 5,88 golpes por segundo. A recarga subiu de 12 s para 15 s no patch 20261113: errar o salto custa 15 s, então a confirmação vale mais do que saltar primeiro para dentro da equipe inteira.',
           swapWhen: 'Se você precisa sair, não tente usar o agarrão como fuga: preserve distância e volte por cobertura.',
           sourceIds: ['official-wolverine'],
         },
@@ -141,7 +142,7 @@ export const wolverine: HeroGuide = {
           input: 'LMB',
           ability: 'Savage Claw',
           label: 'Converter Rage em dano',
-          why: 'O ataque base atual causa 18 por golpe e adiciona 1,5% da vida máxima do alvo, mais 0,062% por ponto de Rage. Foque o mesmo alvo para transformar a barra acumulada em pressão real.',
+          why: 'O ataque base atual causa 18 por golpe e adiciona 1,5% da vida máxima do alvo, mais 0,062% por ponto de Rage, em 3,5 m de alcance com 0,27 s entre os três primeiros golpes. Foque o mesmo alvo para transformar a barra acumulada em pressão real.',
           swapWhen: 'Se o adversário usa controle para interromper o corpo a corpo, recue e reabra o ângulo antes de insistir.',
           sourceIds: ['official-wolverine', 'wolverine-balance-sep'],
         },
@@ -150,7 +151,7 @@ export const wolverine: HeroGuide = {
           input: 'RMB',
           ability: 'Vicious Rampage',
           label: 'Reposicionar em curta distância',
-          why: 'O avanço percorre até 7,5 m e recarrega em 3 s; use para acompanhar o alvo ou quebrar o ritmo entre ataques, não para iniciar sem proteção.',
+          why: 'O avanço percorre até 7,5 m a 44 m/s, atinge 3 m de raio e recarrega em 3 s; use para acompanhar o alvo ou quebrar o ritmo entre ataques, não para iniciar sem proteção.',
           swapWhen: 'Se o alvo ainda está fora de alcance, mantenha a cobertura e espere a equipe em vez de gastar o dash no campo aberto.',
           sourceIds: ['official-wolverine', 'guide-wolverine'],
         },
@@ -159,7 +160,7 @@ export const wolverine: HeroGuide = {
           input: 'Q',
           ability: 'Last Stand',
           label: 'Punir agrupamento e preparar follow-up',
-          why: 'O impacto causa 50 de dano base mais 10% da vida máxima do alvo e 0,2% por ponto de Rage — o patch 20261113 cortou de 0,3% para 0,2%, então com Rage máxima o impacto cai de 150 para 125 contra 250 de vida e de 330 para 260 contra 700. O lançamento inicial e a queda podem abrir uma janela para o time finalizar.',
+          why: 'O impacto causa 50 de dano base mais 10% da vida máxima do alvo e 0,2% por ponto de Rage dentro de 8 m de raio esférico, com 0,75 s de knockdown e 2800 de energia — o patch 20261113 cortou de 0,3% para 0,2%, então com Rage máxima o impacto cai de 150 para 125 contra 250 de vida e de 330 para 260 contra 700. O lançamento inicial e a queda podem abrir uma janela para o time finalizar.',
           swapWhen: 'Não gaste a ultimate em um alvo isolado com vida cheia se os aliados não conseguem acompanhar a queda.',
           sourceIds: ['official-wolverine'],
         },
@@ -178,7 +179,7 @@ export const wolverine: HeroGuide = {
           execution:
             'Aproxime-se pelo lado, use [key:Q] quando ao menos dois inimigos estiverem próximos e direcione a área de impacto para a rota de fuga. Avise o time para guardar o dano de follow-up para a aterrissagem.',
           upgradeValue:
-            'Cada alvo atingido recebe 50 de dano inicial e o impacto escala com vida máxima e Rage. O recorte exato importa: uma ultimate sem alvo ou sem follow-up não compra a próxima luta.',
+            'Cada alvo dentro dos 8 m de raio recebe 50 de dano inicial e o impacto escala com vida máxima e Rage. O recorte exato importa: uma ultimate sem alvo ou sem follow-up não compra a próxima luta.',
         },
       ],
       dashGuide: {
@@ -186,7 +187,7 @@ export const wolverine: HeroGuide = {
         shortRule:
           'Chegue por cobertura; ative a redução de dano no contato e agarre só depois que o alvo gastar a fuga.',
         mechanics: [
-          'Feral Leap causa 35 no agarrão e 35 no impacto, além de habilitar Berserk Claw Strike por cinco segundos; a recarga é de 15 s desde o patch 20261113 (antes 12 s).',
+          'Feral Leap causa 35 no agarrão e 35 no impacto, derruba o alvo por 0,75 s e habilita Berserk Claw Strike por cinco segundos a 3,5 m e 5,88 golpes por segundo; a recarga é de 15 s desde o patch 20261113 (antes 12 s).',
           'Undying Animal dura cinco segundos; ativar antes de atravessar o mapa desperdiça a maior parte da proteção.',
           'Mantenha Savage Claw no alvo de vida alta. Se o agarrão falhar, recue em vez de gastar também a redução de dano e a ultimate para forçar a entrada.',
         ],
@@ -210,7 +211,7 @@ export const wolverine: HeroGuide = {
           title: 'Cancelar o intervalo do quarto golpe',
           steps: [
             'Complete os três primeiros golpes de Savage Claw no mesmo alvo.',
-            'Durante o intervalo maior após o terceiro golpe, use Vicious Rampage ([key:RMB]) para cancelar a pausa.',
+            'Durante o intervalo de 0,84 s após o terceiro golpe, use Vicious Rampage ([key:RMB]) para cancelar a pausa.',
             'Retome Savage Claw imediatamente e continue a sequência se o alvo ainda estiver ao alcance.',
             'Não persiga se o avanço terminar fora da cobertura: interrompa a sequência e preserve a rota de saída.',
           ],
@@ -259,13 +260,14 @@ export const wolverine: HeroGuide = {
       id: 'official-wolverine',
       kind: 'official',
       title: 'Wolverine — ficha e tabela oficial de habilidades',
-      url: 'https://www.marvelrivals.com/heroes/index.html?id=a9b308ab-f0d8-412a-9362-e60091e57ded',
-      published: '2024-12-04 (ficha consultada em 2026-11-20)',
+      url: 'https://www.marvelrivals.com/heroes/09hxm7p0c7nmn/index.html',
+      published: '2026-12-03 (releitura da ficha)',
       confidence: 'alta',
       takeaways: [
-        'Confirma Duelist, 350 HP, 7 m/s e a tabela atual de danos, recargas, Rage, ultimate e Team-Ups.',
-        'Savage Claw foi atualizado para 18 de dano base e 0,062% adicional por Rage; Regenerative Healing Factor concede 300 de Vida Bônus por 3 s e zera Rage.',
-        'Last Stand gera 25 Rage por inimigo atingido pelo knockback e escala o impacto em 10% da vida máxima + 0,2% por ponto de Rage; Feral Leap recarrega em 15 s e Undying Animal em 16 s.',
+        'Ficha vigente relida em 03/12/2026: Duelist, 350 HP, 7 m/s, tabela atual de danos, recargas, Rage, ultimate e Team-Ups.',
+        'Savage Claw: 18 de dano base + 1,5% da vida máxima + 0,062% por Rage, alcance de 3,5 m e intervalos de 0,27 s entre os três primeiros golpes e 0,84 s para o quarto. Regenerative Healing Factor concede 300 de Vida Bônus por 3 s e zera Rage.',
+        'Last Stand: 2800 de energia, 8 m de raio esférico, 0,75 s de knockdown e impacto de 10% da vida máxima + 0,2% por ponto de Rage. Feral Leap: 0,75 s de knockdown, 3,5 m de alcance e 5,88 golpes por segundo no Berserk Claw Strike.',
+        'A ficha também imprime uma habilidade PHOENIX WARRIOR em Shift espelhando o Feral Leap, sem Team-Up correspondente no bundle oficial; tratada como rótulo legado até confirmação.',
       ],
     },
     {
