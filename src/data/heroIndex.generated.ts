@@ -1068,7 +1068,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -15
     },
-    "lastVerified": "2026-11-25",
+    "lastVerified": "2026-12-04",
     "hook": "Sem Hulk, não deixe Dark Magic atingir o teto: Maelstrom limpa o recurso antes do anti-heal; com Gamma Maelstrom, o efeito base remove essa maldição e o buff de 11/09/2026 elimina a queda de dano do campo.",
     "sourceCount": 15,
     "nicknames": {
@@ -1227,7 +1227,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 2
     },
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-04",
     "hook": "Pare de usar paredes como escudo automático: coloque-as atrás do alvo para cortar cura e rota de fuga, e desperte-as com dano aliado.",
     "sourceCount": 14,
     "nicknames": {
@@ -2215,7 +2215,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-15",
+    "lastVerified": "2026-12-04",
     "hook": "Cada acerto do Psionic Crossbow corta 0,3 s de todas as recargas: uma rajada completa de 4 dardos devolve 1,2 s, e acertar é o motor do dano dela.",
     "sourceCount": 11,
     "nicknames": {

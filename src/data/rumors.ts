@@ -548,6 +548,20 @@ export const rumors: Rumor[] = [
     speculation: 'Presença confirmada oficialmente: o trailer da Season 11 e o roadmap da NetEase colocam Dracula na atualização 11.5, em 11/12/2026, e o índice oficial de heróis segue sem ele (55 heróis, Nightcrawler como último). O que continua em aberto é role, kit e números — não há ficha publicada, então nada disso entra aqui como fato. A data de 11/12 é a da temporada, não necessariamente a do deploy do personagem dentro dela.',
   },
   {
+    id: 'aniversario-old-friend',
+    title: 'Personagem misterioso do 2º aniversário (Times Square)',
+    summary: 'A NetEase marcou para 5/12/2026, às 16h PST (21h de Brasília), um encontro no Times Square com um "old friend" misterioso para celebrar o segundo aniversário do jogo. O evento é oficial; nome, role e natureza do personagem não foram divulgados.',
+    status: 'aguardando-definicao',
+    confidence: 'baixa',
+    links: [
+      { label: 'ComicBook — Season 11: "old friend" em 5/12 no Times Square', url: 'https://comicbook.com/gaming/news/marvel-rivals-season-11-trailer-new-x-men-hero-teases-another-playable-villain' },
+      { label: 'Turbosmurfs — calendário da Season 11 (evento de 5/12, 16h PST)', url: 'https://turbosmurfs.gg/article/marvel-rivals-season-11' },
+    ],
+    source: 'Levantamento de 04/12/2026',
+    updatedAt: '04/12/2026',
+    speculation: 'Só a existência do evento e o horário estão confirmados em material oficial reproduzido pela imprensa: não há nome, role, kit nem confirmação de que seja um herói jogável — pode ser cosmético, NPC ou apenas celebração. Nada entra como personagem até anúncio da NetEase; o índice oficial de heróis segue com 55 e sem Dracula.',
+  },
+  {
     id: 'miguel-ohara',
     title: 'Miguel O’Hara (Spider-Man 2099)',
     summary: 'Uma pista visual em mapa foi interpretada como possível referência a Miguel O’Hara, mas não há confirmação oficial nem leak/datamine de personagem jogável.',
