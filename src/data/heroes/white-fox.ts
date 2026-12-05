@@ -21,9 +21,9 @@ export const whiteFox: HeroGuide = {
     surfaceRgb: '15, 14, 12',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-26',
+  lastVerified: '2026-12-05',
   confidenceSummary:
-    'White Fox é um Strategist de 275 de vida, o mais baixo da categoria, e o kit inteiro gira em torno de um único recurso: Spirit Tail. Os números vêm da página oficial de habilidades e dos balance posts que tocaram o herói em 2026, com o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) prevalecendo: o Spectral Surge PERDEU a invulnerabilidade de 0,4s que dava aos aliados e teve o raio de Charm reduzido de 0,6 para 0,4 metros; o escudo do Spirit Sanctuary caiu de 200 para 100 de vida; a Fox Form Awakening passou a durar 8s base com +2s por cauda (máximo 12s, era 9s), o Claw Strike subiu de 35 para 40 de dano e o Predatory Pounce caiu de 6s para 4s; e a Kumiho Unleashed agora PODE receber cura dos aliados, com 1000 de vida (era 1200). Divergências históricas registradas: a wiki.gg traz 10s de cooldown no Spirit Sanctuary contra os 15s do balance post de 10/07/2026, a ficha oficial foi relida em 26/11/2026 e confirma 1000 de vida na Kumiho Form (o 900 vinha do snapshot de março e já está superado), agora com os números da ultimate publicados: 4300 de energia, cura contínua de 85/s num raio de 10 m e Blessed by the Nine aplicado aos aliados por 3 s no cast. Nenhuma taxa de vitória nem taxa de escolha foi registrada.',
+    'White Fox é um Strategist de 275 de vida, o mais baixo da categoria, e o kit inteiro gira em torno de um único recurso: Spirit Tail. Os números vêm da página oficial de habilidades e dos balance posts que tocaram o herói em 2026, com o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) prevalecendo: o Spectral Surge PERDEU a invulnerabilidade de 0,4s que dava aos aliados e teve o raio de Charm reduzido de 0,6 para 0,4 metros; o escudo do Spirit Sanctuary caiu de 200 para 100 de vida; a Fox Form Awakening passou a durar 8s base com +2s por cauda (máximo 12s, era 9s), o Claw Strike subiu de 35 para 40 de dano e o Predatory Pounce caiu de 6s para 4s; e a Kumiho Unleashed agora PODE receber cura dos aliados, com 1000 de vida (era 1200). Divergências históricas registradas: a wiki.gg traz 10s de cooldown no Spirit Sanctuary contra os 15s do balance post de 10/07/2026, a ficha oficial foi relida em 26/11/2026 e confirma 1000 de vida na Kumiho Form (o 900 vinha do snapshot de março e já está superado), agora com os números da ultimate publicados: 4300 de energia, cura contínua de 85/s num raio de 10 m e Blessed by the Nine aplicado aos aliados por 3 s no cast. Releitura em 05/12/2026 corrigiu o bloco do LMB: os 65 de dano e cura, o cooldown de 6s e os 60 m/s que estavam atribuídos ao Yeowoo Guseul eram do Spectral Surge — a ficha imprime 40 de dano direto e 25 no quique, cura de 55 e 40, 120 m/s (80 no quique), 35 m de alcance e 0,45 s por rodada. Nenhuma taxa de vitória nem taxa de escolha foi registrada.',
   coreRead: [
     'Spirit Tail é o recurso que alimenta todo o kit: o LMB gera, o Spectral Surge gasta 1 carga por uso e a Fox Form Awakening drena continuamente. Ficar sem Spirit Tail é ficar sem kit.',
     'O Spectral Surge deixou de dar invulnerabilidade no patch 20261113: hoje ele cura, fere e aplica Charm de 0,4s em raio de 0,4m (era 0,6m). Sem imunidade, salvar um aliado de ultimate depende de cura antecipada, do Charm ou do escudo do Spirit Sanctuary.',
@@ -79,15 +79,15 @@ export const whiteFox: HeroGuide = {
       input: 'LMB',
       heading: 'O projétil que alimenta o kit inteiro',
       facts: [
-        'Yeowoo Guseul lança uma Fox Marble que quica no terreno ou em heróis e depois persegue o herói mais próximo. Fere inimigos, cura aliados e restaura Spirit Tail. Velocidade do projétil 60 m/s, raio de dano e cura 3 metros, dano 65, cura 65, cooldown 6 segundos, distância máxima 35 metros, auto-cura 50.',
+        'Yeowoo Guseul lança uma Fox Marble que quica no terreno ou em heróis e depois persegue o herói mais próximo. Fere inimigos, cura aliados e restaura Spirit Tail. A ficha imprime 120 m/s de velocidade (80 m/s em cada quique), alcance máximo de 35 m com 6 m por quique, dano de 40 no acerto direto e 25 no quique, cura de 55 no direto e 40 no quique, e cadência de 0,45 s por rodada.',
         'O balance da Season 10 aumentou a cura no acerto direto de 50 para 55 e no quique de 35 para 40. É o único patch recente que tocou o dano ou a cura do LMB, e a direção foi de buff.',
         'Spirit Tail é o recurso central: gerado pelo LMB, consumido pelo Spectral Surge (1 carga por 120 de uso) e drenado continuamente pela Fox Form Awakening. Ficar sem Spirit Tail é ficar sem metade do kit.',
       ],
       meter: [
-        { label: 'Dano', value: '65' },
-        { label: 'Cura', value: '65' },
-        { label: 'Cooldown', value: '6s' },
-        { label: 'Alcance', value: '35m' },
+        { label: 'Dano', value: '40 direto / 25 quique' },
+        { label: 'Cura', value: '55 direto / 40 quique' },
+        { label: 'Cadência', value: '0,45s' },
+        { label: 'Alcance', value: '35m (6m por quique)' },
       ],
     },
     {
@@ -119,7 +119,7 @@ export const whiteFox: HeroGuide = {
       verdict:
         'White Fox é o Strategist de 275 de vida, o mais baixo da categoria, e o kit inteiro depende de Spirit Tail. Ela não fica atrás da linha: o Spectral Surge e o Spirit Sanctuary empurram ela para dentro do time, e a Fox Form Awakening transforma as caudas em arma de CC e cura. A curva de aprendizado é média: o kit é simples de entender, mas o recurso Spirit Tail exige disciplina — gastar sem recarregar é a forma mais rápida de perder o jogo.',
       playstyle: [
-        'Recarregue Spirit Tail com o LMB antes de gastar. O Yeowoo Guseul tem cooldown de 6 segundos e gera recurso a cada acerto, então cycles de LMB seguidos de Spectral Surge são o ritmo natural do herói.',
+        'Recarregue Spirit Tail com o LMB antes de gastar. O Yeowoo Guseul dispara a cada 0,45 s e gera recurso a cada acerto, então cycles de LMB seguidos de Spectral Surge são o ritmo natural do herói.',
         'Use Spectral Surge preventivamente: desde o patch 20261113 ele não concede mais invulnerabilidade, então não cancela ultimate inimiga. O valor agora é cura antecipada mais o Charm de 0,4s (raio de 0,4m), que empurra o dive para dentro do seu time.',
         'Ative Fox Form Awakening quando o time estiver junto e com cobertura. A forma drena Spirit Tail e sem aliados para curar você fica sem recurso e sem propósito.',
         'Na Kumiho Form você recebe cura dos aliados desde o patch 20261113, mas a vida caiu de 1200 para 1000. Use o Ninefold Slam para curar atacando e deixe o suporte te sustentar enquanto a forma durar.',
@@ -133,7 +133,7 @@ export const whiteFox: HeroGuide = {
           rank: 3,
           ability: 'Yeowoo Guseul',
           label: 'Recarga do LMB',
-          baseEffect: 'Cooldown de 6 segundos por projétil.',
+          baseEffect: 'Cadência de 0,45 s por rodada, 35 m de alcance e 6 m por quique.',
           upgradeEffect: 'Reduz o cooldown do Yeowoo Guseul.',
           why: 'É a habilidade que gera Spirit Tail, então reduzir o cooldown é aumentar a frequência de recarga do recurso.',
           swapWhen: 'Troque quando o time precisar de mais cura contínua e menos controle de Charm.',
@@ -255,10 +255,10 @@ export const whiteFox: HeroGuide = {
       kind: 'official',
       title: 'White Fox — ficha oficial da temporada (window.__HERO_DATA__)',
       url: 'https://www.marvelrivals.com/heroes/0jhzg2kej6tzh/index.html',
-      published: '2026-11-26',
+      published: '2026-12-05',
       confidence: 'alta',
       takeaways: [
-        'Ficha relida em 26/11/2026: 275 de vida, Yeowoo Guseul com 55 de cura e 40 de dano no acerto direto (40/25 no quique), Spectral Surge 65/65 com Charm de 0,4 s em raio de 0,4 m e sem invulnerabilidade.',
+        'Ficha relida em 05/12/2026: 275 de vida, Yeowoo Guseul com 120 m/s (80 m/s no quique), 35 m de alcance, 6 m por quique, 40 de dano e 55 de cura no acerto direto (25/40 no quique) e cadência de 0,45 s por rodada; Spectral Surge 65/65 com Charm de 0,4 s em raio de 0,4 m e sem invulnerabilidade.',
         'Kumiho Unleashed: 4300 de energia, 1000 de vida na forma, cura contínua de 85/s num raio de 10 m e Blessed by the Nine por 3 s após o cast.',
         'Spirit Sanctuary mantém o escudo de 100 de vida, cura instantânea de 50, 5 s de duração do summon e 15 s de recarga.',
       ],

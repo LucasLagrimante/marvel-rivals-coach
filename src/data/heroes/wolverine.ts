@@ -22,9 +22,9 @@ export const wolverine: HeroGuide = {
     surfaceRgb: '27, 16, 20',
   },
   roles: ['duelist'],
-  lastVerified: '2026-12-03',
+  lastVerified: '2026-12-05',
   confidenceSummary:
-    'Revisão em 03/12/2026: a ficha oficial reconfirma vida, teclas e 350 HP, Savage Claw em 18 de dano base com 1,5% da vida máxima + 0,062% por Rage, alcance de 3,5 m e intervalos de 0,27 s entre os três primeiros golpes e 0,84 s para o quarto; Berserk Claw Strike em 8 + 1% da vida máxima + 0,025% por Rage, com 3,5 m de alcance e 5,88 golpes por segundo; Feral Leap com 15 s de recarga e 0,75 s de knockdown; Last Stand com 2800 de energia, 8 m de raio esférico e 0,75 s de knockdown. A ficha também imprime uma entrada PHOENIX WARRIOR espelhando o Feral Leap, sem Team-Up correspondente no bundle — registrada como divergência de rótulo, não como segunda habilidade. O balance post 20261113 (Temporada 11) elevou a recarga de Feral Leap de 12 s para 15 s e cortou o bônus por Rage do impacto de Last Stand de 0,3% para 0,2%. Os ajustes de Savage Claw e de Regenerative Healing Factor vêm do balance de 08/09/2026 e a regra de ganho/perda de Rage do patch de 04/08/2026. A wiki.gg e guias de 2025 ainda exibem valores anteriores, então foram usados apenas para mecânicas e decisões táticas, não para números. Nomes, teclas e efeitos dos dois Team-Ups vieram do bundle oficial; o Batru foi consultado em 11/10/2026 (retrato pré-patch) e o Reddit apenas por snippets. As taxas de win rate não demonstram causalidade.',
+    'Revisão em 03/12/2026: a ficha oficial reconfirma vida, teclas e 350 HP, Savage Claw em 18 de dano base com 1,5% da vida máxima + 0,062% por Rage, alcance de 3,5 m e intervalos de 0,27 s entre os três primeiros golpes e 0,84 s para o quarto; Berserk Claw Strike em 8 + 1% da vida máxima + 0,025% por Rage, com 3,5 m de alcance e 5,88 golpes por segundo; Feral Leap com 15 s de recarga e 0,75 s de knockdown; Last Stand com 2800 de energia, 8 m de raio esférico e 0,75 s de knockdown. A ficha também imprime uma entrada PHOENIX WARRIOR espelhando o Feral Leap, sem Team-Up correspondente no bundle — registrada como divergência de rótulo, não como segunda habilidade (a ficha imprime 33% de lifesteal e campo de 3m, com 6 de dano base + 0,035% por Rage no golpe aprimorado). O balance post 20261113 (Temporada 11) elevou a recarga de Feral Leap de 12 s para 15 s e cortou o bônus por Rage do impacto de Last Stand de 0,3% para 0,2%. Os ajustes de Savage Claw e de Regenerative Healing Factor vêm do balance de 08/09/2026 e a regra de ganho/perda de Rage do patch de 04/08/2026. A wiki.gg e guias de 2025 ainda exibem valores anteriores, então foram usados apenas para mecânicas e decisões táticas, não para números. Nomes, teclas e efeitos dos dois Team-Ups vieram do bundle oficial; o Batru foi consultado em 11/10/2026 (retrato pré-patch) e o Reddit apenas por snippets. As taxas de win rate não demonstram causalidade.',
   coreRead: [
     'Escolha alvos com muita vida: Savage Claw converte a vida máxima inimiga em dano e fica mais forte conforme Rage sobe.',
     'Feral Leap abre cinco segundos de Berserk Claw Strike; cada inimigo derrubado pelo knockback de Last Stand também gera 25 Rage, preparando a próxima janela de claws.',
@@ -43,7 +43,7 @@ export const wolverine: HeroGuide = {
         partnerRole: 'Duelista',
         input: 'C',
         baseEffect:
-          'Ao ativar, aumenta o alcance de Savage Claw e Berserk Claw Strike. Vicious Rampage é substituído por Kinetic Claws, uma breve investida para a frente que desfere vários golpes ao redor.',
+          'Ao ativar, aumenta em 1 m o alcance de Savage Claw e Berserk Claw Strike. Vicious Rampage é substituído por Kinetic Claws: uma investida de 1,5 s que desfere vários golpes ao redor, com 5 de dano + 0,01% da vida máxima do alvo por ponto de Rage, em ticks de 0,1 s e recarga interna de 3 s; o estado dura 8 s.',
         enhancedEffect: 'Com Cyclops na equipe, Blast Slash fica permanentemente ativo.',
         bestFor:
           'Manter pressão corpo a corpo com alcance maior e ter Kinetic Claws disponível sem precisar ativar o Team-Up a cada luta.',
@@ -79,7 +79,7 @@ export const wolverine: HeroGuide = {
       facts: [
         'Rage vai até 100 e cada ponto soma 0,062% de dano percentual ao Savage Claw, além dos 1,5% da vida máxima do alvo.',
         'Savage Claw alcança 3,5 m e emenda os três primeiros golpes em 0,27 s; o quarto golpe chega com 0,84 s de intervalo — é essa pausa que o Vicious Rampage cancela.',
-        'Cada acerto de Savage Claw gera 10 de Rage; sofrer dano gera 8 por golpe recebido. O patch oficial de agosto alongou a espera antes do decaimento para 5 s e reduziu a perda no máximo para 10 por segundo.',
+        'Cada acerto de Savage Claw gera 10 de Rage; Vicious Rampage gera 15 por acerto e Berserk Claw Strike, 5; sofrer dano gera 8 por golpe recebido. O patch oficial de agosto alongou a espera antes do decaimento para 5 s e reduziu a perda no máximo para 10 por segundo.',
         'Feral Leap gera 10 Rage ao agarrar; Last Stand gera 25 por inimigo atingido pelo knockback. Acertar mais de um alvo prepara a Rage para a próxima janela de claws.',
       ],
       meter: [
@@ -261,13 +261,14 @@ export const wolverine: HeroGuide = {
       kind: 'official',
       title: 'Wolverine — ficha e tabela oficial de habilidades',
       url: 'https://www.marvelrivals.com/heroes/09hxm7p0c7nmn/index.html',
-      published: '2026-12-03 (releitura da ficha)',
+      published: '2026-12-05 (releitura da ficha)',
       confidence: 'alta',
       takeaways: [
-        'Ficha vigente relida em 03/12/2026: Duelist, 350 HP, 7 m/s, tabela atual de danos, recargas, Rage, ultimate e Team-Ups.',
+        'Ficha vigente relida em 05/12/2026: Duelist, 350 HP, 7 m/s, tabela atual de danos, recargas, Rage, ultimate e Team-Ups.',
         'Savage Claw: 18 de dano base + 1,5% da vida máxima + 0,062% por Rage, alcance de 3,5 m e intervalos de 0,27 s entre os três primeiros golpes e 0,84 s para o quarto. Regenerative Healing Factor concede 300 de Vida Bônus por 3 s e zera Rage.',
         'Last Stand: 2800 de energia, 8 m de raio esférico, 0,75 s de knockdown e impacto de 10% da vida máxima + 0,2% por ponto de Rage. Feral Leap: 0,75 s de knockdown, 3,5 m de alcance e 5,88 golpes por segundo no Berserk Claw Strike.',
         'A ficha também imprime uma habilidade PHOENIX WARRIOR em Shift espelhando o Feral Leap, sem Team-Up correspondente no bundle oficial; tratada como rótulo legado até confirmação.',
+        'Kinetic Claws (Blast Slash, relido em 05/12/2026): estado de 8 s, investida de 1,5 s, recarga interna de 3 s, +1 m de alcance e 5 de dano + 0,01% da vida máxima por ponto de Rage em ticks de 0,1 s.',
       ],
     },
     {

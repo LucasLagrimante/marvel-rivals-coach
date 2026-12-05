@@ -391,8 +391,8 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 13.7,
       "y": -17.1
     },
-    "lastVerified": "2026-11-25",
-    "hook": "Marque com Sonic Pursuit ([key:F]) e planeje o engage: o alvo pode ser selecionado a até 40m, mas o dash só alcança 12m; a marca também concede 10% de redução de dano enquanto você o persegue.",
+    "lastVerified": "2026-12-05",
+    "hook": "Marque com Sonic Pursuit ([key:F]) e planeje o engage: o alvo pode ser selecionado a até 40m, mas o dash só alcança 12m; a marca concede 10% de redução de dano e 2,1 m/s de velocidade até 10 m do alvo, caindo para 0,9 m/s a 40 m.",
     "sourceCount": 13,
     "nicknames": {
       "duelist": "Diabo de Hell's Kitchen"
@@ -2915,7 +2915,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 10
     },
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-05",
     "hook": "Spirit Tail é o recurso que alimenta todo o kit: o LMB gera, o Spectral Surge gasta 1 carga por uso e a Fox Form Awakening drena continuamente. Ficar sem Spirit Tail é ficar sem kit.",
     "sourceCount": 9,
     "nicknames": {
@@ -2973,7 +2973,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -22
     },
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-05",
     "hook": "Escolha alvos com muita vida: Savage Claw converte a vida máxima inimiga em dano e fica mais forte conforme Rage sobe.",
     "sourceCount": 11,
     "nicknames": {
