@@ -21,13 +21,13 @@ export const theHood: HeroGuide = {
     surfaceRgb: '13, 5, 5',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-11-02',
+  lastVerified: '2026-12-06',
   confidenceSummary:
-    'Role, HP e habilidades conferidos na página oficial; o balance post de 11/09/2026 prevalece sobre dados pré-patch ainda exibidos por fontes secundárias. O patch oficial Version 20261029 (29/10) não trouxe mudança de gameplay para The Hood. Team-Ups e teclas conferidos no bundle oficial vivo em 02/11/2026; a ficha individual mantém o rótulo legado New Moon\'s Shadow. Batru (dados até 31/10) favorece Chaos Collision com Scarlet Witch, mas mede a dupla inteira, não causalidade do Team-Up. Mantle bloqueia ataques, sem imunidade completa a crowd-control.',
+    'Ficha vigente relida em 06/12/2026 via __HERO_DATA__: o Full Demon State da Demon of the End dura no máximo 12s e o Leaded Transformation converte 40% do dano em Vida Bônus, até o teto de 100. Role, HP e habilidades conferidos na página oficial; o balance post de 11/09/2026 prevalece sobre dados pré-patch ainda exibidos por fontes secundárias. O patch oficial Version 20261029 (29/10) não trouxe mudança de gameplay para The Hood. Team-Ups e teclas conferidos no bundle oficial vivo em 02/11/2026; a ficha individual mantém o rótulo legado New Moon\'s Shadow. Batru (dados até 31/10) favorece Chaos Collision com Scarlet Witch, mas mede a dupla inteira, não causalidade do Team-Up. Mantle bloqueia ataques, sem imunidade completa a crowd-control.',
   coreRead: [
     'Demonic Energy é o recurso central: cada acerto de Accursed Pistols gera +2 de energia, e ao atingir 100 de energia você entra automaticamente no Half-Demon State com rifles de munição infinita e lifesteal. Nunca entre no combate com energia zerada.',
     'Mantle of Oblivion ([key:RMB]) é a sobrevivência: barreira esférica que bloqueia ataques por 1s, mas não concede imunidade completa a crowd-control. Com energia acima de 50%, o raio expande de 2m para 3m. Guarde para burst inimigo ou para negar ataques decisivos.',
-    'Demon of the End ([key:Q]) é o transformador: 6 tiros perfurantes que ignoram barreiras; cada disparo concede até 50 de HP bônus, com conversão de dano de 50% e limite de 200. Você restaura toda a vida ao terminar, mas não pode se mover — posicione-se antes de ativar.',
+    'Demon of the End ([key:Q]) é o transformador: custa 3400 de energia e mantém o Full Demon State por 12s, com 6 tiros perfurantes que ignoram barreiras; cada disparo concede até 50 de HP bônus, com conversão de dano de 50% e limite de 200. Você restaura toda a vida ao terminar, mas não pode se mover — posicione-se antes de ativar.',
   ],
   teamUps: {
     summary:
@@ -79,7 +79,7 @@ export const theHood: HeroGuide = {
         'Recurso central do kit: 0 a 100 de energia. Ao atingir 100, The Hood entra automaticamente no Half-Demon State.',
         'Ganho de energia: +2 por acerto de Accursed Pistols, +2.75 por acerto através do Abyssal Veil, +20 ao ativar Void Walk, 3,75% do dano absorvido por Mantle of Oblivion.',
         'Com 50%+ de energia: Accursed Pistols ganham attack speed aumentado (intervalo 0.2s → 0.15s) e Mantle of Oblivion expande de 2m para 3m de raio.',
-        'No Half-Demon State: armas se transformam em rifles demoníacos com munição infinita, 3,5 de dano por projétil, intervalo 0.05s, 10% de lifesteal e até 100 de HP bônus.',
+        'No Half-Demon State: armas se transformam em rifles demoníacos com munição infinita, 3,5 de dano por projétil, intervalo 0.05s, 10% de lifesteal, conversão de 40% do dano em Vida Bônus (teto de 100) e falloff de 8m a 80% em 20m.',
       ],
     },
     {
@@ -146,7 +146,7 @@ export const theHood: HeroGuide = {
           input: 'LMB',
           ability: 'Accursed Pistols / Leaded Transformation',
           label: 'Dano principal + acúmulo de energia',
-          why: 'Accursed Pistols: 26 de dano por projétil, hitscan, 40 munições, crítico sim, falloff 8m→55% em 20m. Com 50%+ de energia: 21 de dano, intervalo 0.15s. Leaded Transformation (Half-Demon State): 3,5 de dano por projétil, munição infinita, intervalo 0.05s, 10% lifesteal e até 100 HP bônus.',
+          why: 'Accursed Pistols: 26 de dano por projétil, hitscan, 40 munições, crítico sim, falloff 8m→55% em 20m. Com 50%+ de energia: 21 de dano, intervalo 0.15s. Leaded Transformation (Half-Demon State): 3,5 de dano por projétil, munição infinita, intervalo 0.05s, 10% lifesteal, conversão de 40% do dano em Vida Bônus com teto de 100 e falloff 8m→80% em 20m.',
           swapWhen: 'No Half-Demon State, recarregue Accursed Pistols quando a munição acabar. Fora do Half-Demon State, foque em acertar tiros para acumular energia.',
           sourceIds: ['official-the-hood', 'balance-20260911-the-hood', 'mobalytics-the-hood'],
         },
@@ -172,7 +172,7 @@ export const theHood: HeroGuide = {
           stance: 'Ultimate única',
           name: 'Demon of the End',
           bestUse: 'Contra 3+ inimigos agrupados em objetivo (ponto ou payload), ou para finalizar briga em desadvantagem numérica. Os 6 tiros perfurantes ignoram barreiras e concedem HP bônus a aliados próximos.',
-          execution: 'Ative com [key:Q] e dispare os 6 tiros nos inimigos. 1º-5º tiros: 90 + 10% HP máx; 6º tiro: 140 + 15% HP máx. Não pode se mover durante o uso — posicione-se antes de ativar. Ao terminar, toda a vida é restaurada. Se cair a 0 HP durante o Full Demon State, você morre.',
+          execution: 'Ative com [key:Q] e dispare os 6 tiros nos inimigos. O Full Demon State dura no máximo 12s e custa 3400 de energia. 1º-5º tiros: 90 + 10% HP máx; 6º tiro: 140 + 15% HP máx. Não pode se mover durante o uso — posicione-se antes de ativar. Ao terminar, toda a vida é restaurada. Se cair a 0 HP durante o Full Demon State, você morre.',
           upgradeValue: 'O Full Demon State concede 1000 de HP máximo. Cada disparo converte 50% do dano em Bonus Health (50 por disparo; máximo de 200), também concedido a aliados em 8m. O custo de 3400 de energia é alto — ative em posição segura e contra alvos agrupados.',
         },
       ],
@@ -181,7 +181,7 @@ export const theHood: HeroGuide = {
         shortRule: 'Void Walk concede +20 de energia instantaneamente — use para entrar no combate e acelerar o acúmulo de Demonic Energy.',
         mechanics: [
           'Void Walk ([key:Shift]) tem CD de 15s e duração de 1.2s. Boost de movimento de 40% decaindo ao longo de 2s após o reaparecimento. Explosão ao reaparecer: 4.5m de raio, 40 de dano.',
-          'Ao atingir 100 de Demonic Energy, The Hood entra automaticamente no Half-Demon State. As armas se transformam em rifles demoníacos com munição infinita, 3,5 de dano por projétil, intervalo 0.05s, 10% de lifesteal e até 100 de HP bônus.',
+          'Ao atingir 100 de Demonic Energy, The Hood entra automaticamente no Half-Demon State. As armas se transformam em rifles demoníacos com munição infinita, 3,5 de dano por projétil, intervalo 0.05s, 10% de lifesteal e conversão de 40% do dano em Vida Bônus, até o teto de 100.',
           'Accursed Pistols têm 40 de munição e falloff de 8m→55% em 20m. Com 50%+ de energia, o intervalo diminui de 0.2s para 0.15s. O spread atinge 0.5m após 10 tiros consecutivos (a 10m).',
           'Mantle de Oblivion ([key:RMB]) tem CD de 12s e duração de 1s. Com energia acima de 50%, o raio expande de 2m para 3m. Cada ponto de dano absorvido converte 3,75% em Demonic Energy.',
         ],
@@ -279,15 +279,15 @@ export const theHood: HeroGuide = {
     {
       id: 'official-the-hood',
       kind: 'official',
-      title: 'The Hood — Página oficial de habilidades',
-      url: 'https://www.marvelrivals.com/20260807/41360_1310474.html',
-      published: '2026-08-07',
+      title: 'The Hood — ficha oficial de herói (marvelrivals.com)',
+      url: 'https://www.marvelrivals.com/heroes/1bw3qyyoyzg69/index.html',
+      published: 'relida em 2026-12-06',
       confidence: 'alta',
       takeaways: [
         'Role Vanguard e 550 HP; Leaded Transformation causa 3,5 por projétil, tem intervalo de 0,05s, 10% lifesteal e conversão para Bonus Health de 40% até 100. A ficha também lista 10% para o efeito de lifesteal das balas ao atravessar o Abyssal Veil, mas não explicita se os valores se somam.',
         'Abyssal Veil: 10s de cooldown, 6s de duração, 8m × 3,5m, 20% de redução de dano e cura, 60 de dano e cegueira de 1s.',
         'Mantle of Oblivion: 12s de cooldown, 1s, raio de 2m ou 3m acima de 50% de energia.',
-        'Demon of the End: conversão de dano para Bonus Health de 50%, 50 por disparo, máximo 200 e raio de 8m.',
+        'Demon of the End: conversão de dano para Bonus Health de 50%, 50 por disparo, máximo 200, raio de 8m, duração máxima de 12s e custo de 3400 de energia.',
         'A ficha individual ainda mostra o nome legado New Moon\'s Shadow; nomes e efeitos atuais de Team-Up foram confirmados pelo bundle vivo.',
       ],
     },
@@ -343,7 +343,7 @@ export const theHood: HeroGuide = {
     },
   ],
   sourceCoverage: [
-    { kind: 'official', label: 'Oficial', count: 4, status: 'Página de habilidades, bundle de Team-Ups, balance post de 11/09 e patch Version 20261029 sem mudança de gameplay para The Hood.' },
+    { kind: 'official', label: 'Oficial', count: 4, status: 'Ficha oficial relida em 06/12/2026 (__HERO_DATA__), bundle de Team-Ups, balance post de 11/09 e patch Version 20261029 sem mudança de gameplay para The Hood.' },
     { kind: 'database', label: 'Database', count: 2, status: 'MetaBot mantido apenas como snapshot em disputa; Batru traz dados atuais de duplas, sem inferir causalidade.' },
     { kind: 'guide', label: 'Guia escrito', count: 2, status: 'MarvelRivals.gg (agosto, pré-patch) e Mobalytics consultados; táticas separadas de valores atuais.' },
     { kind: 'forum', label: 'Fórum', count: 0, status: 'Pendente: os snippets encontrados não sustentam recomendação pós-patch com leitura integral.' },

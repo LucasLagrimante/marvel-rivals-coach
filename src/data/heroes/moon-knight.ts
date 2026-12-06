@@ -21,9 +21,9 @@ export const moonKnight: HeroGuide = {
     surfaceRgb: '13, 11, 18',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-06',
+  lastVerified: '2026-12-06',
   confidenceSummary:
-    'Vida (275), dano, recarga, alcance e todos os números de habilidade vieram da página oficial de habilidades renderizada no navegador em 04/10/2026, que é a fonte mais atual do projeto. Três números têm divergência registrada: o Moon Blade aparece com 70 de dano na página oficial contra 80 na wiki.gg e na IGN, e a wiki.gg ainda traz -30% de perda por ricochete onde o balance de 07/08/2026 levou para -20% — o valor do oficial foi mantido; o Moonlight Hook tem 12s de recarga no oficial contra 15s na wiki.gg, e a wiki.gg ficou com o valor antigo; a Hand of Khonshu tem 18 garras em 4,5s no oficial contra 100 de dano por garra e 5 garras por segundo na wiki.gg, também defasada. Os textos dos dois Team-Ups e as teclas foram revalidados no bundle oficial dinâmico em 06/11/2026; a ficha do herói ainda descreve o Full Moon antigo com Cloak & Dagger. Win rate individual e de dupla vieram do Batru na Temporada 10; o ranking interno (48,0% e tier D) diverge do Batru (45,62%) porque são fontes e janelas diferentes. A mecânica fina de Ankh (posicionamento, ricochete entre Âncoras, cancelamento do ataque primário pelo Moon Blade) veio do Rivalstips.',
+    'Ficha vigente relida em 06/12/2026 via __HERO_DATA__: o Crescent Dart é projétil a 150 m/s, com 0,05s entre os três tiros da rajada e 0,57s entre rajadas, e a Hand of Khonshu custa 3100 de energia. O ricochete da ficha imprime -20% por salto no Crescent Dart e -30% no Moon Blade, enquanto o balance de 07/08/2026 anunciou 20% para os dois — por precedência de fonte o guia usa o valor de cada habilidade na ficha e mantém o conflito registrado. Vida (275), dano, recarga, alcance e todos os números de habilidade vieram da página oficial de habilidades renderizada no navegador em 04/10/2026, que é a fonte mais atual do projeto. Três números têm divergência registrada: o Moon Blade aparece com 70 de dano na página oficial contra 80 na wiki.gg e na IGN, e a wiki.gg ainda traz -30% de perda por ricochete onde o balance de 07/08/2026 levou para -20% — o valor do oficial foi mantido; o Moonlight Hook tem 12s de recarga no oficial contra 15s na wiki.gg, e a wiki.gg ficou com o valor antigo; a Hand of Khonshu tem 18 garras em 4,5s no oficial contra 100 de dano por garra e 5 garras por segundo na wiki.gg, também defasada. Os textos dos dois Team-Ups e as teclas foram revalidados no bundle oficial dinâmico em 06/11/2026; a ficha do herói ainda descreve o Full Moon antigo com Cloak & Dagger. Win rate individual e de dupla vieram do Batru na Temporada 10; o ranking interno (48,0% e tier D) diverge do Batru (45,62%) porque são fontes e janelas diferentes. A mecânica fina de Ankh (posicionamento, ricochete entre Âncoras, cancelamento do ataque primário pelo Moon Blade) veio do Rivalstips.',
   coreRead: [
     'Derrube um Ankh fora da linha de visão do inimigo e atire nele: é isso que transforma a mira do Moon Knight em quase automática.',
     'Moon Blade cancela a animação do [key:LMB]. Use sempre [key:LMB] e depois [key:RMB], nessa ordem, ou você perde DPS.',
@@ -102,13 +102,13 @@ export const moonKnight: HeroGuide = {
         'A recarga por carga é metade da do Ankh. Se você lança o Ankh e usa o Moon Blade na sequência, a segunda carga volta antes de o Ankh recarregar: o ritmo se mantém sem gastar ultimate.',
         'O Moon Blade cancela a animação do [key:LMB]. Sempre que estiver disponível, dispare [key:LMB] e em seguida [key:RMB] — nessa ordem — para não perder DPS no cancelamento.',
         'A vida extra tem cooldown próprio: usando no cooldown, o Moon Knight se sustenta em vida bônus praticamente constante. Mas cada alvo dá 25, então atire com cuidado em vez de disparar sem mira.',
-        'A perda por ricochete é de 20% por salto, e não os 30% de antes: o balance de 07/08/2026 reduziu o decaimento de Crescent Dart e Moon Blade de 30% para 20% em cada salto. Com 3 saltos, o quarto impacto ainda entrega cerca de 36 dos 70 do primeiro tiro.',
+        'A perda por ricochete difere por habilidade na ficha vigente: -20% por salto no Crescent Dart e -30% no Moon Blade, embora o balance de 07/08/2026 tenha anunciado a redução de 30% para 20% nos dois. Com 3 saltos, o quarto impacto do Moon Blade entrega cerca de 24 dos 70 do primeiro tiro, e o do Crescent Dart cerca de 13 dos 25.',
       ],
       meter: [
         { label: 'Direto no corpo', value: '70 de dano' },
         { label: 'Headshot direto', value: '140 de dano' },
         { label: 'Vida bônus por alvo', value: '25 (teto 76)' },
-        { label: 'Perda por ricochete', value: '-20% por salto' },
+        { label: 'Perda por ricochete', value: '-20% (dardo) / -30% (lâmina)' },
       ],
     },
   ],
@@ -202,7 +202,7 @@ export const moonKnight: HeroGuide = {
           stance: 'Ultimate com Ankh no centro',
           name: 'Hand of Khonshu',
           bestUse:
-            'O campo inteiro de 8m com 18 garras de 150 de dano em 4,5s. Sozinha ela não mata ninguém com vida cheia; com um Ankh no centro do campo, a armadilha puxa os inimigos para dentro da área de dano máximo.',
+            'O campo inteiro de 8m com 18 garras de 150 de dano em 4,5s, por 3100 de energia. Sozinha ela não mata ninguém com vida cheia; com um Ankh no centro do campo, a armadilha puxa os inimigos para dentro da área de dano máximo.',
           execution:
             'Escolha o ponto no chão visualmente primeiro e depois lance — o Moon Knight segura o Ankh acima da cabeça e fica visível de longe durante a animação, então cada segundo de demora é um segundo que o inimigo usa para se reposicionar. Logo depois de acionar, plante o Ankh no centro e dispare dentro dele durante os 4,5s inteiros.',
           upgradeValue:
@@ -276,19 +276,19 @@ export const moonKnight: HeroGuide = {
     {
       id: 'oficial-mk-habilidades',
       kind: 'official',
-      title: 'Moon Knight — página oficial de habilidades (renderizada no navegador)',
-      url: 'https://www.marvelrivals.com/heroes/index.html?id=7dc8b934-fe12-49ae-ac3b-7d7c3a688443',
+      title: 'Moon Knight — ficha oficial de herói (marvelrivals.com)',
+      url: 'https://www.marvelrivals.com/heroes/0n19dqb03eafq/index.html',
       author: 'NetEase Games',
-      published: '2026-10-04',
+      published: 'relida em 2026-12-06',
       confidence: 'alta',
       takeaways: [
         'Role Duelist, vida 275 e velocidade de movimento de 6 por segundo.',
-        'Crescent Dart ([key:LMB]): triple disparo a 150 por segundo, 25 de dano por rodada, queda começando em 30m até 50% em 50m, 3 ricochetes em 7m, -20% por ricochete, munição de 30, acerto crítico disponível.',
+        'Crescent Dart ([key:LMB]): rajada de três tiros com projétil a 150 m/s, 0,05s entre os tiros da rajada e 0,57s entre rajadas, 25 de dano por rodada, queda começando em 30m até 50% em 50m, 3 ricochetes em 7m, -20% por ricochete, munição de 30, acerto crítico disponível.',
         'Ancient Ankh ([key:E]): projétil em linha reta a 60 por segundo, 20 de dano de puxar em raio de 5m, alcance de ricochete de 7m, 12s de recarga.',
         'Moonlight Hook ([key:F]): gancho a 120 por segundo com 25m de comprimento e distância máxima de 21,5 por segundo, 12s de recarga.',
         'Rising Leap (Espaço): pulo duplo com 6s de recarga.',
-        'Moon Blade ([key:RMB]): 70 de dano, 25 de vida extra por inimigo com teto de 76, 3 ricochetes, -30% por ricochete exibido na página, 6s de recarga, 2 cargas.',
-        'Hand of Khonshu ([key:Q]): campo de 8m, 150 de dano por garra, 4 garras por segundo, 18 garras, 4,5s de duração.',
+        'Moon Blade ([key:RMB]): 70 de dano, 25 de vida extra por inimigo com teto de 76, 3 ricochetes, -30% por ricochete na ficha vigente, 6s de recarga, 2 cargas.',
+        'Hand of Khonshu ([key:Q]): custo de 3100 de energia, campo de 8m, 150 de dano por garra, 4 garras por segundo, 18 garras, 4,5s de duração.',
         'Luminous Moon ([key:C]): recarga de 12s, dash de 0,35s a 50 por segundo, Phased de 0,25s, cura de 55 em raio de 5m; no aprimorado, Phased de 0,35s, cura de 65 em 8m mais 3s de 20 de vida por segundo.',
       ],
     },
@@ -427,7 +427,7 @@ export const moonKnight: HeroGuide = {
     },
   ],
   sourceCoverage: [
-    { kind: 'official', label: 'Oficial', count: 5, status: 'página de habilidades, bundle de Team-Up, dois balance posts e correção oficial de 05/11' },
+    { kind: 'official', label: 'Oficial', count: 5, status: 'ficha oficial relida em 06/12/2026 (__HERO_DATA__), bundle de Team-Up, dois balance posts e correção oficial de 05/11' },
     { kind: 'database', label: 'Wiki e base de dados', count: 3, status: 'wiki.gg (mecânica, defasada em três números), Batru (meta e duplas) e ranking interno' },
     { kind: 'guide', label: 'Guias escritos', count: 2, status: 'Rivalstips (mecânica e combos) e IGN (teclas e leitura de role, números defasados)' },
     { kind: 'forum', label: 'Fórum e comunidade', count: 0, status: 'pendente: Reddit bloqueia leitura integral e nenhum tread com transcrição auditável foi usado para número' },

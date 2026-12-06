@@ -1445,7 +1445,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -10
     },
-    "lastVerified": "2026-11-09",
+    "lastVerified": "2026-12-06",
     "hook": "Blazing Blast é o botão real do herói: cada campo de fogo que você deixa vira 20 por segundo de dano que não exige mira e recarrega em 2,5s. Com 3 cargas você mantém três zonas queimando enquanto recua, e o dano do primary vira secundário.",
     "sourceCount": 17,
     "nicknames": {
@@ -1943,7 +1943,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -9.5
     },
-    "lastVerified": "2026-11-06",
+    "lastVerified": "2026-12-06",
     "hook": "Derrube um Ankh fora da linha de visão do inimigo e atire nele: é isso que transforma a mira do Moon Knight em quase automática.",
     "sourceCount": 10,
     "nicknames": {
@@ -2589,7 +2589,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-02",
+    "lastVerified": "2026-12-06",
     "hook": "Demonic Energy é o recurso central: cada acerto de Accursed Pistols gera +2 de energia, e ao atingir 100 de energia você entra automaticamente no Half-Demon State com rifles de munição infinita e lifesteal. Nunca entre no combate com energia zerada.",
     "sourceCount": 8,
     "nicknames": {

@@ -21,9 +21,9 @@ export const humanTorch: HeroGuide = {
     surfaceRgb: '26, 8, 3',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-09',
+  lastVerified: '2026-12-06',
   confidenceSummary:
-    'Perfil e teclas conferidos na wiki.gg, na IGN, na Liquipedia e na página oficial do herói: Duelist com 250 de vida, 6 m/s e voo permanente. Duas correções de premissa ficaram registradas porque contrariam descrições comuns do personagem: o Human Torch não é Vanguard e não tem passiva de redução de dano, e a redução de 30% só existe durante a ultimate Supernova; também não existe bolha de cura e invulnerabilidade no kit dele, porque a Flame Shield pertence ao Team-Up United Siblings da Invisible Woman, removido na Temporada 6.5. A difficulty real é 3 de 5 na Liquipedia e o pick rate é de 4,26% na Batru, o que contradiz rótulo alto de execução. Números de dano e recarga vieram da tabela de Balance Changes do Fandom, que transcreve os patch notes oficiais; wiki.gg e IGN divergem em pontos que ficaram anotados. DIVERGÊNCIAS REGISTRADAS: (1) Fire Cluster - wiki.gg e IGN dizem 7 de dano por projétil, mas a tabela registra nerf de 7 para 6 na Season 2.5, depois para 5,5 na Season 3, depois para 5 na Season 4.5, com buff de volta para 5,5 em 12/2025; o valor atual é 5,5 e as duas bases estão desatualizadas. (2) Flame Tornado - IGN e Marvel Church publicam 100 por segundo e a wiki.gg também, mas a nerf da Season 3 de 120 para 110 nunca foi refletida; o valor atual é 110. (3) Shockwave da Supernova - IGN diz 70, mas a nerf da Season 3 levou de 80 para 75; 70 é resíduo do Season 1.5. (4) Plasma Body - a wiki.gg ainda descreve o modelo antigo de barra de energia de 9s; o rework da Season 7.5 trocou por dash de 10m, 4s de estado, 2 cargas com recarga de 8s por carga, baixada de 10s para 8s no balance de 12/06/2026, e 4s de intervalo entre lançamentos. (5) As três bases de tier list discordam sobre a força do herói: Counterwatch mede 49,4% na Season 9, MetaBot 51,9% na 9.5 e Batru 52,47% na Season 10. (6) O RivalsDex chegou a listar FIERY SPARKS e STORMING IGNITION como removidas nos arquivos do jogo, mas o bundle oficial teamup_a35bb0a0.js lido nesta sessão traz as duas como as únicas opções do Human Torch, e o bundle manda.',
+    'Ficha oficial relida em 06/12/2026 via __HERO_DATA__ e usada como árbitro dos números: Fire Cluster é projétil a 150 m/s, 0,5s por rajada, 5,5 de dano por rodada, 6 cargas, dispersão de 0,33m a 10m e falloff de 15m a 60% em 20m; Supernova mantém 4000 de energia, 8s, tornado de 110/s liberado em 0,7s por uso. Perfil e teclas conferidos na wiki.gg, na IGN, na Liquipedia e na página oficial do herói: Duelist com 250 de vida, 6 m/s e voo permanente. Duas correções de premissa ficaram registradas porque contrariam descrições comuns do personagem: o Human Torch não é Vanguard e não tem passiva de redução de dano, e a redução de 30% só existe durante a ultimate Supernova; também não existe bolha de cura e invulnerabilidade no kit dele, porque a Flame Shield pertence ao Team-Up United Siblings da Invisible Woman, removido na Temporada 6.5. A difficulty real é 3 de 5 na Liquipedia e o pick rate é de 4,26% na Batru, o que contradiz rótulo alto de execução. Números de dano e recarga vieram da tabela de Balance Changes do Fandom, que transcreve os patch notes oficiais; wiki.gg e IGN divergem em pontos que ficaram anotados. DIVERGÊNCIAS REGISTRADAS: (1) Fire Cluster - wiki.gg e IGN dizem 7 de dano por projétil, mas a tabela registra nerf de 7 para 6 na Season 2.5, depois para 5,5 na Season 3, depois para 5 na Season 4.5, com buff de volta para 5,5 em 12/2025; o valor atual é 5,5 e as duas bases estão desatualizadas. (2) Flame Tornado - IGN e Marvel Church publicam 100 por segundo e a wiki.gg também, mas a nerf da Season 3 de 120 para 110 nunca foi refletida; o valor atual é 110. (3) Shockwave da Supernova - IGN diz 70, mas a nerf da Season 3 levou de 80 para 75; 70 é resíduo do Season 1.5. (4) Plasma Body - a wiki.gg ainda descreve o modelo antigo de barra de energia de 9s; o rework da Season 7.5 trocou por dash de 10m, 4s de estado, 2 cargas com recarga de 8s por carga, baixada de 10s para 8s no balance de 12/06/2026, e 4s de intervalo entre lançamentos. (5) As três bases de tier list discordam sobre a força do herói: Counterwatch mede 49,4% na Season 9, MetaBot 51,9% na 9.5 e Batru 52,47% na Season 10. (6) O RivalsDex chegou a listar FIERY SPARKS e STORMING IGNITION como removidas nos arquivos do jogo, mas o bundle oficial teamup_a35bb0a0.js lido nesta sessão traz as duas como as únicas opções do Human Torch, e o bundle manda.',
   coreRead: [
     'Blazing Blast é o botão real do herói: cada campo de fogo que você deixa vira 20 por segundo de dano que não exige mira e recarrega em 2,5s. Com 3 cargas você mantém três zonas queimando enquanto recua, e o dano do primary vira secundário.',
     'Pyro-Prison não é uma parede de bloqueio, é um cercado: ele só causa 40 por segundo dentro de uma área que você mesmo fechou com três campos. Triangule o choke point e espere o inimigo entrar antes de apertar o botão.',
@@ -114,7 +114,7 @@ systems: [
       label: 'Duelista',
       nickname: 'O que queima o chão',
       health: '250 HP',
-      difficulty: 'Média (3/5): a execução é mira e preparo, não combos apertados; o Fire Cluster é de projétil com dispersão e erra fácil além de 30m',
+      difficulty: 'Média (3/5): a execução é mira e preparo, não combos apertados; o Fire Cluster é projétil a 150 m/s, 5,5 de dano por rodada e 0,5s por rajada, com falloff começando em 15m e caindo a 60% em 20m',
       job:
         'Chegue com dois campos de fogo já no chão, use o Pyro-Prison para fechar o choke point que o inimigo vai atravessar, guarde o Flaming Meteor para detonar a preparação e entre com a Supernova — nunca antes dela.',
       verdict:
@@ -177,7 +177,7 @@ systems: [
         },
       ],
 adaptations: [
-        'Contra sniper como Hawkeye e Black Widow, subir não funciona. O guia do marvelrivals.gg aponta a faixa de 25 a 30m como a distância em que o Fire Cluster ainda acerta — além disso a dispersão dos 14 projéteis torna o primary inútil. A resposta é o corredor com Pyro-Prison: imponha que o inimigo atravesse fogo em vez de tentar acertar você de longe.',
+        'Contra sniper como Hawkeye e Black Widow, subir não funciona: a ficha oficial imprime falloff de 15m a 60% em 20m, então a faixa de 25 a 30m que o guia do marvelrivals.gg recomenda já está no piso de dano e serve só para forçar o inimigo a se mover. A resposta é o corredor com Pyro-Prison: imponha que o inimigo atravesse fogo em vez de tentar acertar você de longe.',
         'Contra Peni Parker: as Cy-Webs e os drones fecham espaço aéreo e negam rota de fuga, que é a única coisa que um herói de 250 de vida usa como defesa. Nesse confronto o Pyro-Prison deixa de ser offense e vira bloqueio de rota — use os campos para obrigar o inimigo a sair da cobertura dele, não para queimar.',
         'Contra Wolverine, Punisher e Winter Soldier: dano sustentado com autossustento vence um herói de 250 de vida em qualquer troca. O antídoto é o Pyro-Prison aplicado longe do corpo: 40 por segundo durante 5s com zero exposição. Se o inimigo já está em cima de você, o movimento correto é Plasma Body para trás e Blazing Blast no caminho de fuga, não um contra-ataque.',
         'Sobre o tamanho do herói no meta, as bases divergem: a Counterwatch mede 49,4% de win rate na Season 9, a MetaBot 51,9% na 9.5 e a Batru 52,47% na Season 10 com 4,26% de pick rate. Human Torch não é ruim e também não é forte — é um Duelista de execução média que perde a matchup para quem tem sustain e ganha a matchup para quem precisa atravessar espaço.',
@@ -203,11 +203,12 @@ adaptations: [
         shortRule:
           'Três campos fecham o triângulo, o Pyro-Prison transforma a área em cercado e o Flaming Meteor detona tudo. Supernova só entra depois do cercado, nunca antes.',
         mechanics: [
+          'Fire Cluster: 6 cargas, 5,5 de dano por rodada e 0,5s entre rajadas; o projétil voa a 150 m/s com dispersão de 0,33m a 10m e falloff que começa em 15m e cai a 60% em 20m.',
           'Blazing Blast: 3 cargas, recarga de 2,5s por carga, campo de 6s a 20 por segundo, 45 de dano no impacto direto. O limite de ligação do Pyro-Prison é 40m de distância e 2m de desnível.',
           'Pyro-Prison: 15s de cooldown, parede de 65 de dano de contato por 5s e 40 por segundo contínuo dentro da área fechada. A área precisa ser um cercado real — paredes quebradas viram linha de contato e o retorno cai a quase nada.',
           'Flaming Meteor: dash a 80 m/s, raio de 5m, 40 de dano, detonação de 55 em 3m e 50 de Vida Bônus que decai 30 por segundo após 3s. Cooldown de 15s desde o balance de 12/06/2026.',
           'Plasma Body: dash de 10m na direção do movimento, 4s de estado, 2 cargas com 8s de recarga cada e 4s de intervalo entre lançamentos. Dentro da Supernova não consome carga.',
-          'Supernova: 4000 de energia, 8s, 75 de dano de ativação num raio de 20m, 30% de redução de dano, Flame Tornado de 110 por segundo, Blazing Blast sem cooldown e Plasma Body sem custo. Pyro-Prison indisponível durante a ultimate.',
+          'Supernova: 4000 de energia, 8s, 75 de dano de ativação num raio de 20m, 30% de redução de dano, Flame Tornado de 110 por segundo que leva 0,7s para ser liberado a cada uso, Blazing Blast sem cooldown e Plasma Body sem custo. Pyro-Prison indisponível durante a ultimate.',
         ],
         drills: [
           'Treino 1: no modo prática, jogue três Blazing Blast formando um triângulo de menos de 40m de lado e com menos de 2m de desnível entre eles. Aperte [key:E] e confirme que aparece um cercado com dano contínuo, não uma linha. Se aparecer linha, o triângulo está aberto.',
@@ -494,15 +495,16 @@ sources: [
     {
       id: 'official-hero-page',
       kind: 'official',
-      title: 'Página oficial de herói — Human Torch (marvelrivals.com)',
-      url: 'https://www.marvelrivals.com/heroes/index.html?id=1017',
+      title: 'Human Torch — ficha oficial de herói (marvelrivals.com)',
+      url: 'https://www.marvelrivals.com/heroes/0y3irl675pm6t/index.html',
       author: 'Marvel Rivals / NetEase',
-      published: '2026',
-      confidence: 'media',
+      published: 'relida em 2026-12-06',
+      confidence: 'alta',
       takeaways: [
-        'Confirmado o ID do herói (1017, o mesmo da Liquipedia) e a existência das abas Scene, Abilities, Base Stats, Team-Up Abilities, Base Effect e Enhanced Effect na ficha oficial.',
-        'A ficha é montada por JavaScript: a extração por curl devolve só o esqueleto da página, sem números de habilidade. Os valores vieram das tabelas de balance e da wiki.gg, com as divergências registradas.',
-        'A ficha do herói não foi usada como fonte de número porque, como nos outros heróis do projeto, ela mantém o bloco de Team-Up antigo e a vida pode estar defasada em relação ao patch.',
+        'Ficha vigente lida direto de window.__HERO_DATA__: 250 de vida, 6 m/s e voo como modo de movimento, confirmando o enquadramento de Duelist.',
+        'Fire Cluster: 6 cargas, 5,5 de dano por rodada, 0,5s entre rajadas, projétil a 150 m/s, dispersão de 0,33m a 10m e falloff de 15m a 60% em 20m — a faixa de 25 a 30m usada antes não vale para o primary atual.',
+        'Supernova: 4000 de energia, 8s, 75 de dano de ativação em 20m, tornado de 110 por segundo liberado em 0,7s por uso e 30% de redução de dano.',
+        'Os blocos de Team-Up da ficha foram revalidados contra o bundle vivo; a página entrega os números por JS e foi lida pelo JSON embutido, não por curl.',
       ],
     },
     {
@@ -526,7 +528,7 @@ sources: [
       label: 'Oficial',
       count: 4,
       status:
-        'Dados de Team-Up revalidados no JSON inline da página oficial em 09/11/2026; balance post de 12/06/2026 e histórico do rework do Plasma Body também conferidos. A página de habilidades não entregou números por extração nesta verificação; os valores de habilidade continuam apoiados no histórico de balance e nas bases cruzadas, com divergências datadas.',
+        'Ficha oficial de herói relida em 06/12/2026 via __HERO_DATA__ e agora usada como árbitro dos números de Fire Cluster e Supernova; bundle de Team-Up revalidado e balance posts de 12/06/2026 e do rework do Plasma Body conferidos. As divergências de wiki.gg, IGN e Marvel Church ficam datadas no confidenceSummary.',
     },
     {
       kind: 'database',
