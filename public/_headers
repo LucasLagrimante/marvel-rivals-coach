@@ -15,3 +15,15 @@
 /sw.js
   Cache-Control: no-cache
   Service-Worker-Allowed: /
+
+# Cabeçalhos de segurança em toda a superfície. Fica por último: o Cloudflare
+# aplica as regras em ordem e as específicas acima prevalecem no Cache-Control.
+# Ticker assinado carrega JS/CSS e logos de https://lagrimante.com.br; o resto
+# do site é tudo self (fontes via @fontsource, arte em /heroes, /teamups).
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://lagrimante.com.br; style-src 'self' 'unsafe-inline' https://lagrimante.com.br; img-src 'self' data: https://lagrimante.com.br; font-src 'self' data:; connect-src 'self' https://lagrimante.com.br; worker-src 'self'; manifest-src 'self'
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
