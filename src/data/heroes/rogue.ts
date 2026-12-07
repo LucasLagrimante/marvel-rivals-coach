@@ -107,7 +107,7 @@ export const rogue: HeroGuide = {
         'Use Defensive Stance antes de entrar no rush para acumular energia para o Southern Brawl.',
         'Escolha o alvo de Ability Absorption pelo papel: Vanguarda para HP, Duelista para dano, Estrategista para cura.',
         'Combine Fatal Attraction (pull) com Ability Absorption (dash) para garantir o roubo de habilidade.',
-        'Chrono Kick Combo transforma seus ataques básicos em projéteis perfurantes — use para pressionar à distância antes de entrar no melee.',
+        'Chrono Kick Combo transforma seus ataques básicos em projéteis perfurantes — use para pressionar à distância antes de entrar no melee. O melee base bate a cada 0,33s nos dois primeiros golpes e a cada 0,73s no terceiro, então o combo E → melee → E serve para cancelar o golpe lento.',
       ],
       upgradePlan: [
         {
@@ -186,7 +186,7 @@ export const rogue: HeroGuide = {
         shortRule: 'Dash de 10m que pode ser ativado novamente para puxar inimigos. Use para iniciar combos ou salvar aliados.',
         mechanics: [
           'Primeiro dash: 10m para frente, causa 30 de dano e lança inimigos para cima.',
-          'Segundo dash (ativação adicional): cria um campo que puxa inimigos próximos para Rogue.',
+          'Segundo dash (ativação adicional): abre um cilindro de 3m de altura cujo raio expande para 8m após 0,8s, causa 40/s enquanto puxa e 30 no retorno que arrasta os inimigos até Rogue.',
           'Puxar um inimigo com Fatal Attraction recarrega Ability Absorption imediatamente.',
         ],
         drills: [
@@ -289,12 +289,12 @@ export const rogue: HeroGuide = {
       title: 'Rogue - Ficha Oficial (window.__HERO_DATA__)',
       url: 'https://www.marvelrivals.com/heroes/0arjd4dso01gy/index.html',
       confidence: 'alta',
-      published: '2026-11',
+      published: 'relida em 2026-12-07',
       takeaways: [
-        'Vida: 350 + 275 de escudo regenerativo (625 no total). Power Surge Punch: 40, 40 e 45 de dano, alcance de 4,5m.',
+        'Vida: 350 + 275 de escudo regenerativo (625 no total). Power Surge Punch: 40, 40 e 45 de dano, alcance de 4,5m, com 0,33s entre os dois primeiros golpes e 0,73s até o terceiro.',
         'Defensive Stance: 60% de redução de dano, 100 de energia, recuperação de 25/s, consumo de 60/s, 30 de energia para ativar, conversão de 0,6 e queda de 20/s na energia de backlash.',
         'Southern Brawl: 8m, 40 de dano base, 0,75 de conversão da energia acumulada, 6s de recarga.',
-        'Chrono Kick Combo: 6,5m por 4,5m de campo, 30 de dano, projétil de 60 a 20m, 10s de recarga.',
+        'Chrono Kick Combo: campo de 6,5m × 4,5m × 2m, 30 de dano, projéteis de 60 de dano a 100 m/s com alcance de 20m, 10s de recarga.',
         'Fatal Attraction: dash de 10m, 30 de dano, 10s de recarga; recarrega a Ability Absorption ao puxar.',
         'Ability Absorption: dash de 8m, 25s de recarga, 0,75s de absorção, 30/s de dano e 60/s de cura no alvo; bônus de 150 de vida, 20% de dano ou 20/s de cura conforme o papel.',
         'Heartbreaker: 3400 de energia, 8s, 4%/s da energia de ultimate dos inimigos, 15/s de dano em 8m; rouba até 400 de vida, 35% de dano ou 75/s de cura.',

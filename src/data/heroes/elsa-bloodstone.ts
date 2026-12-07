@@ -181,7 +181,7 @@ export const elsaBloodstone: HeroGuide = {
         mechanics: [
           'Helix Advance ([key:Shift]) e Ruthless Pursuit ([key:E]) têm CDs independentes. Helix Advance tem base 11s e chega a 5s com Instinct 3; ambos os dashes concedem 25 de overhealth. Alterne para criar janelas de Monster-Piercer, mas guarde um dash como saída se houver ameaça de dive.',
           'Ruthless Pursuit tem follow-up: após o dash inicial, você pode reativar por até 5s para um segundo dash de 15 m/s. Use o segundo dash para fechar distância se o alvo escapou ou para sair da zona de perigo após o burst.',
-          'O Double-Barrel Blaster dispara 2 rajadas por segundo, 10 balotas por rajada (4,5 de dano por balota, crítico 9). Queda de dano começa em 10m e chega a 70% em 30m — o patch 20261113 antecipou o início de 20m para 10m. Alcance ótimo é até 10m: justo fora do melee e ainda em dano pleno.',
+          'O Double-Barrel Blaster dispara 10 balotas por rodada a cada 0,12s, com 0,8s entre rodadas e 12 de munição — uma rodada a cada 2s, 4,5 de dano por balota (9 no crítico) e spread de 0,13m a 10m. Queda de dano começa em 10m e chega a 70% em 30m — o patch 20261113 antecipou o início de 20m para 10m. Alcance ótimo é até 10m: justo fora do melee e ainda em dano pleno.',
           'Living Bullet concede +40% de velocidade de movimento por 1s ao acertar. Use essa janela para reposicionar ou fechar distância antes de ativar o próximo dash.',
         ],
         drills: [
@@ -249,10 +249,10 @@ export const elsaBloodstone: HeroGuide = {
       title: 'Elsa Bloodstone — ficha oficial atual (heroes/1a68bjjit9agr)',
       url: 'https://www.marvelrivals.com/heroes/1a68bjjit9agr/index.html',
       author: 'Marvel Rivals / NetEase',
-      published: 'consultada em 2026-12-02',
+      published: 'consultada em 2026-12-07',
       confidence: 'alta',
       takeaways: [
-        'Confirma 250 HP e o ganho de 25 de overhealth por dash, teto de 75.',
+        'Confirma 250 HP e o ganho de 25 de overhealth por dash, teto de 75. Double-Barrel Blaster: 10 balotas por rodada a cada 0,12s, 0,8s entre rodadas, 12 de munição, 0,13m de spread a 10m.',
         'Ruthless Pursuit: 40 m/s por 0,3s, 30 de dano, 8s de recarga e follow-up de 15 m/s até 8 m. Helix Advance: 27,5 m/s por 0,28s e 11s de recarga base.',
         'Living Bullet já imprime 60 m/s, 60 de dano, 3 divisões em 8 m e +40 contra escudos/vida bônus, além de +40% de velocidade por 1s.',
         'Apex Predator: 3400 de energia, Glartrox com 400 de vida, 15 m/s, 3,5s de avanço e de retorno, 75 ao agarrar e 125 na mordida.',
