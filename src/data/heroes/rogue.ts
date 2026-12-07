@@ -27,7 +27,7 @@ export const rogue: HeroGuide = {
   coreRead: [
     'Ability Absorption ([key:F]) é o coração do kit: rouba a habilidade de qualquer herói por 10s e concede bônus de stats pelo papel do alvo. Vanguarda inimiga → +150 HP máximo; Duelista → +20% dano; Estrategista → cura 20/s. Escolha o alvo pelo papel, não pela proximidade.',
     'Defensive Stance ([key:RMB]) absorve projéteis e reduz dano em 60% (75% com Explosive Entanglement). O dano absorvido vira energia para o Southern Brawl a 0,6 por ponto (era 0,55), e o raio de absorção caiu de 2m para 1,2m no patch 20261113: abra a postura colado no alvo, antes de entrar no rush, não depois.',
-    'Chrono Kick Combo ([key:E]) transforma os próximos 2 Power Surge Punch em ataques à distância que perfuram inimigos e concedem HP bônus. O combo E → melee → E → melee cancela a animação e maximiza o DPS. Nunca entre no rush sem o E pronto.',
+    'Chrono Kick Combo ([key:E]) transforma os próximos 2 Power Surge Punch em ataques à distância que perfuram inimigos e concedem HP bônus. O combo E → melee → E → melee cancela a animação e maximiza o DPS: o melee bate a cada 0,33s nos dois primeiros golpes e a cada 0,73s no terceiro, e o E existe justamente para cancelar o golpe lento. Nunca entre no rush sem o E pronto.',
   ],
   teamUps: {
     summary:
@@ -107,7 +107,7 @@ export const rogue: HeroGuide = {
         'Use Defensive Stance antes de entrar no rush para acumular energia para o Southern Brawl.',
         'Escolha o alvo de Ability Absorption pelo papel: Vanguarda para HP, Duelista para dano, Estrategista para cura.',
         'Combine Fatal Attraction (pull) com Ability Absorption (dash) para garantir o roubo de habilidade.',
-        'Chrono Kick Combo transforma seus ataques básicos em projéteis perfurantes — use para pressionar à distância antes de entrar no melee. O melee base bate a cada 0,33s nos dois primeiros golpes e a cada 0,73s no terceiro, então o combo E → melee → E serve para cancelar o golpe lento.',
+        'Chrono Kick Combo transforma seus ataques básicos em projéteis perfurantes — use para pressionar à distância antes de entrar no melee.',
       ],
       upgradePlan: [
         {
