@@ -13,6 +13,8 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+      - name: Gate de auditoria (critical/high bloqueiam deploy)
+        run: npm audit --audit-level=high
       - run: npm run build
       - run: npm install -g wrangler@4.171.1
       - name: Deploy no Cloudflare Pages
