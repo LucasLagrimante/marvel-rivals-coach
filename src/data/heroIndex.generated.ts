@@ -567,7 +567,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -8,
       "y": -44
     },
-    "lastVerified": "2026-11-22",
+    "lastVerified": "2026-12-08",
     "hook": "Orb Projection é o guia inteiro em uma frase: mire no chão ou na parede atrás do alvo para encurtar a volta da esfera e fazer o mesmo disparo curar/dar dano duas vezes. Se a esfera só acerta na ida, você está jogando metade da personagem fora.",
     "sourceCount": 17,
     "nicknames": {
@@ -1121,7 +1121,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -20
     },
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-12-08",
     "hook": "Pressão vira controle: mantenha Telepathic Pulse no alvo para carregar o feixe, mas troque para Psychic Spear quando a equipe puder quebrar a sentiência.",
     "sourceCount": 11,
     "nicknames": {
@@ -1831,7 +1831,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 16
     },
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-12-08",
     "hook": "Life Orb é a moeda real: cada um rende 4 segundos de recarga, mas desde o balance 20261113 o Allied Inspiration custa 2 orbes — buffar o time deixou de ser barato.",
     "sourceCount": 11,
     "nicknames": {

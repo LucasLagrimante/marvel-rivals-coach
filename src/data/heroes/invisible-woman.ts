@@ -29,9 +29,9 @@ export const invisibleWoman: HeroGuide = {
     surfaceRgb: '7, 19, 27',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-22',
+  lastVerified: '2026-12-08',
   confidenceSummary:
-    'Force Physics continua em 50 de dano e empurrão de 10m segundo o balance post de 15/05/2026. O balance post oficial de 11/09 reduziu a cura de retorno de Orb Projection de 45 para 40 e deu a Veiled Step uma janela inicial de 1s em que dano não quebra stealth; o patch de 29/10 corrigiu o bug que deixava outras habilidades manterem stealth após Veiled Step. Esses posts prevalecem sobre a ficha estática e relatos comunitários antigos. Revisão de 22/11/2026 contra a ficha oficial e o balance 20261113: Veiled Step agora tem 8s de recarga (era 6s), o slow do Psionic Vortex caiu para 40% no centro e subiu para 20% na borda (era 50%/0%), a cura de saída da Orb Projection é 50 (não 45), o Guardian Shield cura Sue em 20/s (não 15/s) e a Invisible Boundary cura 200/s com custo de 4300 de energia (não 180/s e 4500). Team-Ups e nomes conferidos no bundle oficial vivo em 02/11/2026.',
+    'Force Physics continua em 50 de dano e empurrão de 10m segundo o balance post de 15/05/2026. O balance post oficial de 11/09 reduziu a cura de retorno de Orb Projection de 45 para 40 e deu a Veiled Step uma janela inicial de 1s em que dano não quebra stealth; o patch de 29/10 corrigiu o bug que deixava outras habilidades manterem stealth após Veiled Step. Esses posts prevalecem sobre a ficha estática e relatos comunitários antigos. Revisão de 22/11/2026 contra a ficha oficial e o balance 20261113: Veiled Step agora tem 8s de recarga (era 6s), o slow do Psionic Vortex caiu para 40% no centro e subiu para 20% na borda (era 50%/0%), a cura de saída da Orb Projection é 50 (não 45), o Guardian Shield cura Sue em 20/s (não 15/s) e a Invisible Boundary cura 200/s com custo de 4300 de energia (não 180/s e 4500). Team-Ups e nomes conferidos no bundle oficial vivo em 02/11/2026. Releitura da ficha em 08/12/2026: o dano do campo do Psionic Vortex caiu de 35/s para 25/s, confirmado no __HERO_DATA__ por HTTP direto; o patch 20261203 nao cita a Mulher Invisivel, entao o valor entra pela ficha vigente, nao por balance post.',
   coreRead: [
     'Orb Projection é o guia inteiro em uma frase: mire no chão ou na parede atrás do alvo para encurtar a volta da esfera e fazer o mesmo disparo curar/dar dano duas vezes. Se a esfera só acerta na ida, você está jogando metade da personagem fora.',
     'Guardian Shield não é escudo de pânico. Reposicione em quem está abrindo ângulo, use a parede para cortar linha de cura inimiga e pressione [key:F] antes de quebrar; escudo recolhido volta a regenerar, escudo destruído vira 6s sem o seu melhor botão de tempo.',
@@ -103,7 +103,7 @@ export const invisibleWoman: HeroGuide = {
       heading: 'Prepare a defesa antes do dive fechar a distância',
       facts: [
         'Guardian Shield tem 200 HP, cura aliados em 50/s e Sue em 20/s; inimigos que atravessam sofrem slow de 35% por 3s. Reprojete antes de quebrar; recolher com [key:F] inicia recuperação de 34 HP/s, enquanto a destruição gera 6s de cooldown.',
-        'Psionic Vortex cria campo de 5m por 4s, causa 35/s e desacelera 40% no centro e 20% na borda; detone manualmente sob fliers ou na rota de dive. Force Physics alcança 35m, tem 10s de cooldown, 50 de dano, empurrão de 10m e puxão de 7m — priorize deslocar/cancelar, não causar burst.',
+        'Psionic Vortex cria campo de 5m por 4s, causa 25/s e desacelera 40% no centro e 20% na borda; detone manualmente sob fliers ou na rota de dive. Force Physics alcança 35m, tem 10s de cooldown, 50 de dano, empurrão de 10m e puxão de 7m — priorize deslocar/cancelar, não causar burst.',
         'Covert Advance ativa stealth após alguns segundos fora de combate e cura 30/s; Veiled Step é o salto duplo de 8s que inicia stealth. Atacar ou usar outra habilidade encerra o stealth; após Veiled Step, o patch 29/10 corrigiu o bug que impedia essa quebra. Dano não quebra stealth durante o primeiro segundo após Veiled Step, pelo ajuste de 11/09.',
         'Relatos antigos dizem que recarregar ou recolher Guardian Shield mantém Sue invisível; a exceção do recolhimento não foi revalidada depois da correção oficial. Não planeje a rotação contando com esse comportamento.',
       ],
@@ -154,7 +154,7 @@ export const invisibleWoman: HeroGuide = {
           input: 'Shift',
           ability: 'Psionic Vortex',
           label: 'Grounding, slow e negação de rota',
-          why: 'Campo de 5m por 4s, 35/s e slow que cresce no centro. Contra Iron Man, Storm e Star-Lord, detonar no pé derruba o voo. Contra dive, jogue no caminho de entrada para cancelar timing antes que o alvo chegue no seu suporte.',
+          why: 'Campo de 5m por 4s, 25/s e slow que cresce no centro. Contra Iron Man, Storm e Star-Lord, detonar no pé derruba o voo. Contra dive, jogue no caminho de entrada para cancelar timing antes que o alvo chegue no seu suporte.',
           swapWhen: 'Contra composição sem voadores nem dive, use como denial de porta, high ground ou canto onde sniper/suporte inimigo quer ficar.',
           sourceIds: ['official-invisible-woman', 'fandom-invisible-woman', 'reddit-tech-iw', 'reddit-alirica-iw'],
         },
@@ -304,7 +304,7 @@ export const invisibleWoman: HeroGuide = {
         'Role oficial: Strategist; HP 275; velocidade 6 m/s.',
         'Orb Projection: [key:LMB], 30 de dano na ida, 15 na volta, cura 50/40, 0,5s por disparo, 150 m/s, 35m, 10 munições, sem crítico.',
         'Guardian Shield: [key:RMB], cura 50/s para aliados e 20/s para Sue, raio 3m, slow 35% por 3s, 200 HP, recuperação 34/s e 6s de cooldown se destruído.',
-        'Psionic Vortex: [key:Shift], campo de 5m por 4s, 35/s, 80 m/s, slow de 40% no centro e 20% na borda, 12s de cooldown.',
+        'Psionic Vortex: [key:Shift], campo de 5m por 4s, 25/s na leitura de 08/12/2026 (a página de 2025 imprimia 35/s), 80 m/s, slow de 40% no centro e 20% na borda, 12s de cooldown.',
         'Invisible Boundary: [key:Q], 200/s, 8s, 10m de raio, 40m de altura, slow de passagem 55% por 1s, slow interno de 20%, custo 4300.',
       ],
     },

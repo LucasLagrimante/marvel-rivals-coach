@@ -21,15 +21,16 @@ export const mantis: HeroGuide = {
     surfaceRgb: '10, 26, 20',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-16',
+  lastVerified: '2026-12-08',
   confidenceSummary:
-    'Vida base de 250 na ficha oficial da temporada, relida em 16/11/2026 — a IGN e a wiki.gg ainda listam 275, valor que o guia repetia e que foi corrigido; os dois textos de Team-Up saíram do bundle oficial teamup_a35bb0a0.js da Temporada 10, não da ficha do site, que ainda descreve o Nature’s Soul antigo. Os números de vida curta foram corrigidos pelos balance posts oficiais do ano: em 11/07/2026 a cura do Healing Flower caiu de 15 + 3% para 12 + 3% da vida máxima por segundo, e em 08/09/2026 a cura do Team-Up com Star-Lord caiu outra vez, de 12 + 3% para 10 + 3%, com a forma aprimorada em 10 + 3,5%. O mesmo balance post também buffou o Team-Up com Adam Warlock, que subiu de 10 + 2,5% para 12 + 3%, e na área em forma de alma, que foi de 5/s para 30/s com raio de 5m para 8m. O bônus de dano do Allied Inspiration caiu de 12% para 8% em 15/05/2026 e foi trocado por +100 de velocidade de movimento — o número 12% que ainda aparece em sites de terceiros é anterior ao patch. Divergência registrada: o tempo de carga de um Life Orb aparece como 3s na IGN e no marvel-rivals.net, mas o balance post oficial de 11/09/2026 elevou o tempo para 4s; prevalece o valor oficial pós-patch. Sem leitura integral de forum nesta sessão — Reddit bloqueia —, a decisão de Team-Up foi cruzada com o balance oficial e com o guia da marvelrivalsarena, sem número de win rate de dupla medido. O balance post 20261113 mudou quatro pontos do kit: Life Energy Blast passou a gerar 0,3 Life Orb também em acertos não críticos, o sono do Spore Slumber caiu de 3,5 s para 1,5 s, o Allied Inspiration passou a custar 2 orbes e a autocura do Nature’s Favor caiu de 12,5/s para 8/s. Esses valores pós-patch substituem os anteriores em todo o guia.',
+    'Vida base de 250 na ficha oficial da temporada, relida em 16/11/2026 — a IGN e a wiki.gg ainda listam 275, valor que o guia repetia e que foi corrigido; os dois textos de Team-Up saíram do bundle oficial teamup_a35bb0a0.js da Temporada 10, não da ficha do site, que ainda descreve o Nature’s Soul antigo. Os números de vida curta foram corrigidos pelos balance posts oficiais do ano: em 11/07/2026 a cura do Healing Flower caiu de 15 + 3% para 12 + 3% da vida máxima por segundo, e em 08/09/2026 a cura do Team-Up com Star-Lord caiu outra vez, de 12 + 3% para 10 + 3%, com a forma aprimorada em 10 + 3,5%. O mesmo balance post também buffou o Team-Up com Adam Warlock, que subiu de 10 + 2,5% para 12 + 3%, e na área em forma de alma, que foi de 5/s para 30/s com raio de 5m para 8m. O bônus de dano do Allied Inspiration caiu de 12% para 8% em 15/05/2026 e foi trocado por +100 de velocidade de movimento — o número 12% que ainda aparece em sites de terceiros é anterior ao patch. Divergência registrada: o tempo de carga de um Life Orb aparece como 3s na IGN e no marvel-rivals.net, mas o balance post oficial de 11/09/2026 elevou o tempo para 4s; prevalece o valor oficial pós-patch. Sem leitura integral de forum nesta sessão — Reddit bloqueia —, a decisão de Team-Up foi cruzada com o balance oficial e com o guia da marvelrivalsarena, sem número de win rate de dupla medido. O balance post 20261113 mudou quatro pontos do kit: Life Energy Blast passou a gerar 0,3 Life Orb também em acertos não críticos, o sono do Spore Slumber caiu de 3,5 s para 1,5 s, o Allied Inspiration passou a custar 2 orbes e a autocura do Nature’s Favor caiu de 12,5/s para 8/s. Esses valores pós-patch substituem os anteriores em todo o guia. Releitura da ficha em 08/12/2026: Soul Resurgence custa 4300 de energia (a IGN ainda publica 3700 e 15s de recarga), converte 100% da cura excedente em vida bônus com teto de 150 no rótulo Excess Healing/Max Health Conversion, e mantém 150/s, 200 de cura única e campo de 15m por 8s.',
   coreRead: [
     'Life Orb é a moeda real: cada um rende 4 segundos de recarga, mas desde o balance 20261113 o Allied Inspiration custa 2 orbes — buffar o time deixou de ser barato.',
     'Spore Slumber dorme por 1,5 segundo (era 3,5 s antes do balance 20261113) e nos primeiros 0,5 s o dano não acorda: a janela existe, mas só vale se o time já estiver atirando.',
     'Allied Inspiration virou velocidade, não dano: use para reposicionar o time, não para fechar a troca de tiro.',
     'A conversão de energia de ultimate das Strategists caiu na Season 10: cura rende 65% (antes 70%) e dano 50% (antes 55%).',
     'Acertos não críticos do Life Energy Blast agora geram 0,3 Life Orb: disparar de forma sustentada virou economia de recurso, não só esperar headshot.',
+    'Soul Resurgence custa 4300 de energia (não 3700), cura 150/s e converte 100% da cura excedente em vida bônus, com teto de 150 na ficha: ativar cedo em ponto de captura é o que aproveita o acúmulo.',
   ],
   teamUps: {
     summary:
@@ -199,7 +200,7 @@ export const mantis: HeroGuide = {
           stance: 'Sustain em área',
           name: 'Soul Resurgence',
           bestUse:
-            'A briga já começou e o time está espalhado em volta do ponto, com flanker vivo. A cura inicial de 200 e o campo de 15m por 8s são o que segura o objetivo na troca de posto.',
+            'A briga já começou e o time está espalhado em volta do ponto, com flanker vivo. A cura inicial de 200 e o campo de 15m por 8s são o que segura o objetivo na troca de posto, por 4300 de energia.',
           execution:
             'Ative no meio do grupo, não atrás. Entre no campo antes de usar a cura inicial: quem está dentro do campo quando a ultimate abre é quem recebe o bônus de movimento.',
           upgradeValue:
@@ -211,7 +212,7 @@ export const mantis: HeroGuide = {
           bestUse:
             'Contest de ponto com aliado já quase cheio de vida. Cada cura que passa do máximo vira vida bônus de verdade, então o ganho real é maior do que o número de cura sugere.',
           execution:
-            'Espere o time estar vivo antes de ativar. A conversão de 70% do excedente, com teto de 100 de vida extra, só existe se alguém estiver acima da vida máxima.',
+            'Espere o time estar vivo antes de ativar. A ficha oficial imprime conversão de 100% da cura excedente em vida bônus, com o teto de 150 da linha Excess Healing/Max Health Conversion, e custo de 4300 de energia; o ganho só existe se alguém estiver acima da vida máxima.',
           upgradeValue:
             'O upgrade é o que transforma a ultimate de cura em investimento: a vida bônus gerada aqui é o que segura o time nos 30 segundos seguintes.',
         },
@@ -389,7 +390,7 @@ export const mantis: HeroGuide = {
       takeaways: [
         'Vida base de 275 e velocidade de movimento de 6m/s.',
         'Life Energy Blast: recupera 1 Life Orb com acerto crítico.',
-        'Soul Resurgence: campo persistente de 15m de raio por 8s, cura de 150 por segundo, cura única de 200 na lan-sa e na aliada, 3m/s de bônus de movimento, 70% da cura excedente convertida em vida bônus com teto de 100, custo de energia 3700 e recarga de 15s.',
+        'Soul Resurgence: campo persistente de 15m de raio por 8s, cura de 150 por segundo, cura única de 200 na lan-sa e na aliada, 3m/s de bônus de movimento, 70% da cura excedente convertida em vida bônus com teto de 100, custo de energia 3700 e recarga de 15s — números superados pela ficha de 08/12/2026: 4300 de energia, 100% da cura excedente convertida e teto de 150; a ficha não publica recarga, ultimate usa energia.',
         'Natural Anger: consumo de 1 Life Orb, bônus de dano de 12% por 8s, sem acúmulo.',
         'Healing Flower: alvo selecionado, cura única de 55, cura ao longo do tempo de 20/s na ficha, consumo de 1 Life Orb, duração de 8s sem acúmulo.',
         'Nature’s Favor: velocidade fora de combate de 7,5m/s após 3s sem levar dano, e cura de 12,5 por segundo por 8s ao consumir Life Orb. A autocura foi superada pelo balance 20261113 (8/s); a IGN não reflete o patch.',
