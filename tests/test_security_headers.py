@@ -102,6 +102,15 @@ class TestSecurityHeaders(unittest.TestCase):
         for pattern in ("/assets/*", "/heroes/*", "/teamups/*", "/rankings/*", "/sw.js"):
             self.assertIn(pattern, self.sections, f"bloco {pattern} sumiu do _headers")
 
+    def test_sw_nao_cacheavel(self) -> None:
+        sw = self.sections.get("/sw.js", {})
+        cache = sw.get("cache-control", "")
+        # `no-cache` é reescrito para `max-age=14400` pelo Pages (Browser Cache
+        # TTL da zona); `no-store` não deixa max-age para elevar.
+        self.assertIn("no-store", cache, f"/sw.js precisa de Cache-Control no-store (hoje: {cache!r})")
+        self.assertNotIn("max-age", cache, "max-age em /sw.js é sobrescrito pelo Pages")
+        self.assertEqual(sw.get("service-worker-allowed"), "/")
+
 
 class TestWorkflowPins(unittest.TestCase):
     def setUp(self) -> None:

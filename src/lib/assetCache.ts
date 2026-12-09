@@ -2,7 +2,9 @@
  * Cache e pré-carga de imagens.
  *
  * - `registerServiceWorker()` liga o `public/sw.js` (só em produção): imagens e
- *   GIFs ficam em cache-first e o app abre offline.
+ *   GIFs ficam em cache-first e o app abre offline. O registro usa
+ *   `sw.js?v=<hash do conteúdo>` porque o Pages serve `.js` sem hash com
+ *   `max-age=14400` e o `no-cache` do `_headers` não sobrevive.
  * - `preloadImage()` baixa e decodifica uma imagem em memória — chamado em sinal
  *   de intenção (hover, item ativo na busca) para o GIF/banner aparecer sem piscar.
  * - `warmMedia()` pede ao service worker para aquecer uma lista em idle, sem
@@ -64,7 +66,7 @@ export function registerServiceWorker() {
 
   window.addEventListener('load', () => {
     navigator.serviceWorker
-      .register(`${import.meta.env.BASE_URL}sw.js`, { scope: import.meta.env.BASE_URL })
+      .register(`${import.meta.env.BASE_URL}sw.js?v=${__SW_VERSION__}`, { scope: import.meta.env.BASE_URL })
       .catch((error) => console.warn('[sw] registro falhou', error))
   })
 }

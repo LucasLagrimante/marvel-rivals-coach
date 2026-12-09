@@ -12,8 +12,14 @@
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
 
 # O service worker precisa ser sempre revalidado para novas versões entrarem.
+# `no-store` em vez de `no-cache`: o Pages serve .js sem hash no nome com
+# `Cache-Control: max-age=14400` (Browser Cache TTL da zona) e sobrescreve o
+# `no-cache` declarado aqui — medido em 09/12/2026 (`/assets/*`, que tem hash,
+# mantém o valor). Sem cacheável no header, não há max-age para o Pages elevar;
+# e o registro usa `sw.js?v=<hash>` (ver `vite.config.ts`), então um SW alterado
+# chega por uma URL nova mesmo se o edge insistir no TTL.
 /sw.js
-  Cache-Control: no-cache
+  Cache-Control: no-store
   Service-Worker-Allowed: /
 
 # Cabeçalhos de segurança em toda a superfície. Fica por último: o Cloudflare
