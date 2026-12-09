@@ -21,9 +21,9 @@ export const rocketRaccoon: HeroGuide = {
     surfaceRgb: '22, 8, 6',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-27',
+  lastVerified: '2026-12-09',
   confidenceSummary:
-    'Rocket é um dos poucos heróis cujo kit inteiro está documentado por nota oficial de balance, e o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) mexeu em três pontos do kit base: a cura do orbe do Repair Mode ao atravessar um aliado caiu de 55 para 50, a auto-cura contínua caiu de 30 por segundo para 20 por segundo, a queda de dano do Bombard Mode passou a começar em 15 metros e a chegar a 55% aos 30 metros (antes começava em 10 metros e chegava a 40% aos 20) e cada uso do Jetpack Dash agora concede 25 de vida bônus ao próprio Rocket. O resto dos números vem da ficha oficial do herói, relida em 27/11/2026, e das notas que a Season 9 consolidou: 16 de dano por projétil no Bombard Mode, 8 de munição no Repair Mode, 8 m e 10 s por carga no Jetpack Dash, 40% de aumento de dano no C.Y.A. e um amplificador com 800 de vida, além dos 4300 de energia e da queda por distância a partir de 8 metros. A vida de 250 aparece igual na wiki.gg, na IGN e na base rivalstracker, e nenhum balance post de 2026 mudou a vida do Rocket. Duas divergências ficaram registradas em vez de escondidas. A primeira é a tecla do Jetpack Dash e do B.R.B.: a IGN e a ficha de habilidades listam Jetpack Dash em Shift e B.R.B. em E, enquanto a base rivalstracker inverte os dois; o guia segue a IGN, mas a troca é o primeiro ponto a checar se o seu controle remapear diferente. A segunda é a cura do Repair Mode: a IGN ainda traz 70 por segundo, número anterior ao balance de abril de 2026, que cortou a área para 50 por segundo e criou a cura instantânea ao acertar o aliado; o guia usa as notas de balance. A terceira é numérica e nasceu da releitura de hoje: o balance de 15/05/2026 registrou o Bombard Mode de 16 para 17 e o Repair Mode de 8 para 10 cargas, mas a ficha vigente imprime 16 e 8; o histórico de 2025 registra a C.Y.A. de 40% para 25%, mas a ficha vigente imprime 40%. Onde a ficha e o histórico divergem, o guia segue a ficha e o conflito fica registrado nos takeaways das fontes. A taxa de escolha de 30,4% do Rocket na Season 10 vem de base agregada de partidas, não de medida controlada de linha: ela descreve popularidade, não eficácia.',
+    'Rocket é um dos poucos heróis cujo kit inteiro está documentado por nota oficial de balance, e o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) mexeu em três pontos do kit base: a cura do orbe do Repair Mode ao atravessar um aliado caiu de 55 para 50, a auto-cura contínua caiu de 30 por segundo para 20 por segundo, a queda de dano do Bombard Mode passou a começar em 15 metros e a chegar a 55% aos 30 metros (antes começava em 10 metros e chegava a 40% aos 20) e cada uso do Jetpack Dash agora concede 25 de vida bônus ao próprio Rocket. O resto dos números vem da ficha oficial do herói, relida em 09/12/2026, e das notas que a Season 9 consolidou: 17 de dano por projétil no Bombard Mode, 10 de munição no Repair Mode, 8 m e 10 s por carga no Jetpack Dash, 40% de aumento de dano no C.Y.A. e um amplificador com 800 de vida, além dos 4300 de energia e da queda por distância a partir de 8 metros. A vida de 250 aparece igual na wiki.gg, na IGN e na base rivalstracker, e nenhum balance post de 2026 mudou a vida do Rocket. Duas divergências ficaram registradas em vez de escondidas. A primeira é a tecla do Jetpack Dash e do B.R.B.: a IGN e a ficha de habilidades listam Jetpack Dash em Shift e B.R.B. em E, enquanto a base rivalstracker inverte os dois; o guia segue a IGN, mas a troca é o primeiro ponto a checar se o seu controle remapear diferente. A segunda é a cura do Repair Mode: a IGN ainda traz 70 por segundo, número anterior ao balance de abril de 2026, que cortou a área para 50 por segundo e criou a cura instantânea ao acertar o aliado; o guia usa as notas de balance. A terceira é numérica e nasceu da releitura de hoje: o balance de 15/05/2026 registrou o Bombard Mode de 16 para 17 e o Repair Mode de 8 para 10 cargas, e a ficha de 09/12/2026 finalmente passou a imprimir 17 e 10, então os valores do post agora estão ativos; o histórico de 2025 registra a C.Y.A. de 40% para 25%, mas a ficha vigente imprime 40%. Onde a ficha e o histórico divergem, o guia segue a ficha e o conflito fica registrado nos takeaways das fontes. A taxa de escolha de 30,4% do Rocket na Season 10 vem de base agregada de partidas, não de medida controlada de linha: ela descreve popularidade, não eficácia.',
   coreRead: [
     'Rocket é o Strategist que não fica atrás: a parede é o lugar dele, e subir por ela é o jeito de sobreviver sem gastar o Jetpack Dash.',
     'A cura por orbe reseta a cada quique. Quicar dentro do time vale mais do que acertar o aliado parado na linha de frente.',
@@ -78,9 +78,9 @@ export const rocketRaccoon: HeroGuide = {
       input: 'LMB / Space / Space',
       heading: 'A arma que ganha o que o Space te dá',
       facts: [
-        'O Bombard Mode é o único dano do Rocket, e ele é projétil com queda: o balance de 14 de novembro de 2025 aumentou a velocidade de 150 para 180 m/s, o que reduz o quanto o inimigo consegue desviar em distâncias médias. A ficha vigente imprime 16 de dano por projétil, 45 de munição e 12,05 tiros por segundo; o balance de 15/05/2026 chegou a registrar 16 para 17, mas o valor atual da ficha é 16 e prevalece. A queda de dano foi redistribuída no patch 20261113: começa em 15 metros e chega a 55% aos 30 metros, contra 10 metros e 40% aos 20 antes — você perde menos em distância média e perde mais no fundo do mapa.',
+        'O Bombard Mode é o único dano do Rocket, e ele é projétil com queda: o balance de 14 de novembro de 2025 aumentou a velocidade de 150 para 180 m/s, o que reduz o quanto o inimigo consegue desviar em distâncias médias. A ficha vigente imprime 17 de dano por projétil, 45 de munição e 12,05 tiros por segundo; o balance de 15/05/2026 registrou 16 para 17 e a ficha só acompanhou em 09/12/2026, quando passou a imprimir 17 — o valor do post está ativo agora. A queda de dano foi redistribuída no patch 20261113: começa em 15 metros e chega a 55% aos 30 metros, contra 10 metros e 40% aos 20 antes — você perde menos em distância média e perde mais no fundo do mapa.',
         'Wild Crawl e Flying Ace dividem a mesma tecla [key:Space] e são mutuamente exclusivas: segurar Space encosta o Rocket na parede quando existe uma e o faz cair devagar quando não existe. O ponto é o que isso faz com a sua postura, não com a sua locomoção: você consegue atravessar a face de um muro que a equipe inteira achou que era cobertura.',
-        'A ficha vigente imprime 8 de munição no Repair Mode, com 2 tiros por segundo e campo de 5 s; o balance de 15/05/2026 chegou a registrar 8 para 10 cargas, mas a ficha e a wiki.gg imprimem 8. Essa é a habilidade que decide quantos curtos você aguenta numa briga, e ela é a razão de o Rocket não precisar da C.Y.A. para sobreviver.',
+        'A ficha vigente imprime 10 de munição no Repair Mode, com 2 tiros por segundo e campo de 5 s; o balance de 15/05/2026 registrou 8 para 10 cargas e a ficha de 09/12/2026 acompanhou o post, então as 10 cargas estão ativas. Essa é a habilidade que decide quantos curtos você aguenta numa briga, e ela é a razão de o Rocket não precisar da C.Y.A. para sobreviver.',
       ],
       meter: [
         { label: 'Vida', value: '250' },
@@ -94,7 +94,7 @@ export const rocketRaccoon: HeroGuide = {
       input: 'RMB / E / Q',
       heading: 'Curar, reviver e o amplificador que o time inteiro persegue',
       facts: [
-        'O Repair Mode não é cura de área contínua e sim um orbe que viaja, quica em até dez vezes, desacelera ao se aproximar de aliado ferido e cria um campo de 5 metros que dura 5 segundos. Cada quique reinicia a cura instantânea, então jogar o orbe na parede antes de jogar na frente faz mais cura chegar do que um tiro bem mirado. São 8 cargas de munição, com recarga de 2 tiros por segundo.',
+        'O Repair Mode não é cura de área contínua e sim um orbe que viaja, quica em até dez vezes, desacelera ao se aproximar de aliado ferido e cria um campo de 5 metros que dura 5 segundos. Cada quique reinicia a cura instantânea, então jogar o orbe na parede antes de jogar na frente faz mais cura chegar do que um tiro bem mirado. São 10 cargas de munição, com recarga de 2 tiros por segundo.',
         'O balance de 10 de julho de 2026 subiu a cura de um orbe ao atravessar um aliado de 50 para 55, e o patch 20261113 devolveu parte disso: agora são 50 por aliado atravessado, e a auto-cura contínua do Rocket caiu de 30 por segundo para 20 por segundo. Na prática, curar o time continua valendo o mesmo e curar a si mesmo no foco ficou pior: o Rocket depende mais de parede e menos de sustain próprio.',
         'O B.R.B. revive um aliado a até 50 metros, gera Armor Pack e Rocket Boots a cada 3 segundos durante 300 segundos, dá 25 de Bonus Health por item e, se você pressionar E de novo em cima do farol, recupera a estrutura e reduz a próxima recarga conforme a vida que sobrou, com o mínimo de 5 segundos. Isso é o que transforma o farol em objeto tático: deixar ele no meio do mapa é uma decisão, e não descuido.',
         'O C.Y.A. invoca o amplificador com 800 de vida e 4300 de energia, dura 12 segundos num raio de 20 metros e dá 40% de aumento de dano: cada aliado ligado recebe 100 de vida bônus por segundo, com teto de 150, e esse excedente cai 75 por segundo depois de 1 s sem vínculo. O balance de 10 de julho de 2026 adicionou a regra que decide a sua vida: o bônus começa a decair a partir de 8 metros e chega a 60% de redução em 20 metros. Ultimate Launcher é a única janela em que esse herói cria dano, e ela se perde por estar longe.',
@@ -144,9 +144,9 @@ export const rocketRaccoon: HeroGuide = {
           spellNumber: 2,
           ability: 'Bombard Mode',
           label: 'Dano por projétil',
-          baseEffect: '16 de dano por projétil, 45 de munição e 12,05 tiros por segundo.',
+          baseEffect: '17 de dano por projétil, 45 de munição e 12,05 tiros por segundo.',
           upgradeEffect: 'Aumenta o dano por projétil e a taxa de acerto pela carga.',
-          why: 'Com 16 de dano base, a melhoria transforma o Bombard Mode em uma arma capaz de fechar um inimigo com vida baixa, que é a forma mais barata de não gastar a ultimate.',
+          why: 'Com 17 de dano base, a melhoria transforma o Bombard Mode em uma arma capaz de fechar um inimigo com vida baixa, que é a forma mais barata de não gastar a ultimate.',
           swapWhen: 'Troque quando o seu time já tem dano suficiente e o gargalo é a sobrevivência do Vanguard.',
           sourceIds: ['balance-20260515', 'patchdelta'],
         },
@@ -211,7 +211,7 @@ export const rocketRaccoon: HeroGuide = {
             'Identifique a parede mais próxima do ponto que o seu time vai segurar e positione-se atrás dela, com o ângulo de visão do inimigo do lado oposto.',
             'Atire o Repair Mode na parede à sua frente, com um ângulo raso, para que o orbe quique uma vez e só depois siga até o aliado ferido.',
             'Fique no segundo e terceiro quique, porque cada quique reinicia a cura instantânea de 50 e o campo de 50 por segundo acompanha o orbe.',
-            'Repita em ciclo curto: o Repair Mode tem 8 cargas, e o limite real é a sua exposição, não o recurso.',
+            'Repita em ciclo curto: o Repair Mode tem 10 cargas, e o limite real é a sua exposição, não o recurso.',
           ],
         },
         {
@@ -233,7 +233,7 @@ export const rocketRaccoon: HeroGuide = {
         },
       ],
       mistakes: [
-        'Ficar no fundo da linha e curar só. O Bombard Mode a 16 de dano por projétil e 180 m/s derruba inimigo de vida baixa antes de você precisar gastar a ultimate, e a cura pura devolve o jogo para o inimigo.',
+        'Ficar no fundo da linha e curar só. O Bombard Mode a 17 de dano por projétil e 180 m/s derruba inimigo de vida baixa antes de você precisar gastar a ultimate, e a cura pura devolve o jogo para o inimigo.',
         'Gastar o Jetpack Dash na fuga depois de já ter sido visto. Quando o dive já conecta, o dash só estende a perseguição; a resposta é a parede.',
         'Lançar o C.Y.A. no centro da briga. Com o decaimento a partir de 8 metros, a maior parte do efeito acontece fora do raio de quem está atirando.',
         'Deixar o B.R.B. plantado e não recolher. A recarga de 40 segundos só vira 5 se você voltar e recuperar a estrutura inteira.',
@@ -244,7 +244,7 @@ export const rocketRaccoon: HeroGuide = {
         'Balance post Version 20261113 (Temporada 11), 10/11/2026: a cura do Repair Mode ao atravessar um aliado caiu de 55 para 50 e a auto-cura contínua de 30/s para 20/s; a queda de dano do Bombard Mode passou de 10 metros com 40% aos 20 para 15 metros com 55% aos 30; cada uso do Jetpack Dash agora concede 25 de vida bônus ao Rocket.',
         'Balance post Version 20260710, 06/07/2026: a cura do orbe ao atravessar aliado subiu de 50 para 55, o custo de energia do C.Y.A. subiu de 4000 para 4300 e a Ultimate ganhou decaimento por distância a partir de 8 metros, chegando a 60% de redução em 20 metros.',
         'Balance post Version 20260711, 11/07/2026: com o time-up do Groot, a cura de área de um esporo subiu de 15 para 20; com o da Squirrel Girl, a cura de um acorn subiu de 20 para 30.',
-        'Balance post Version 20260515, 12/05/2026: dano do Bombard Mode subiu de 16 para 17 por projétil, o Repair Mode foi de 8 para 10 cargas e o custo da C.Y.A. caiu de 4300 para 4000, voltando a subir no patch seguinte. A ficha vigente hoje imprime 16 de dano e 8 de munição, então esses dois valores não estão ativos: prevalece a ficha.',
+        'Balance post Version 20260515, 12/05/2026: dano do Bombard Mode subiu de 16 para 17 por projétil, o Repair Mode foi de 8 para 10 cargas e o custo da C.Y.A. caiu de 4300 para 4000, voltando a subir no patch seguinte. A ficha de 09/12/2026 passou a imprimir 17 de dano e 10 cargas, então os dois valores agora estão ativos e o guia os adota.',
         'Base agregada de partidas, Season 10: Rocket Raccoon com 52,55% de vitória em 178.986 partidas e 30,40% de taxa de escolha. Planet X Pals com Groot medido em 56,33% (9.293 partidas) e Mammalian Bond com Squirrel Girl em 43,36% (9.701 partidas).',
         'Lista de Team-Ups de Diamonds ou mais, Season 10: Planet X Pals com 58,30% de vitória e 1,15% de escolha, Mammalian Bond com 47,82% e 0,62%.',
         'Histórico de patches do Rocket: 21 mudanças em 10 patches, sendo 12 melhorias e 8 reduções, com a última em 11 de julho de 2026. O balance removeu também o Team-Up Anchor de 5% de aumento de cura, ou seja, o bônus de cura do Rocket agora vem só das habilidades, não do slot de time-up.',
@@ -276,10 +276,10 @@ export const rocketRaccoon: HeroGuide = {
       published: 'consulta em 2026-11-27',
       confidence: 'alta',
       takeaways: [
-        'Ficha relida em 27/11/2026: 250 de vida e 6 m/s. Bombard Mode com 16 de dano por tiro, 180 m/s, 12,05 tiros por segundo, 45 de munição e queda de 15 m a 55% aos 30 m.',
-        'Repair Mode com 50/s de cura de área, 50 de cura pontual, 20/s de auto-cura, 8 de munição e recarga de 2 tiros por segundo; Jetpack Dash com 8 m e 2 cargas de 10 s cada.',
+        'Ficha relida em 09/12/2026: 250 de vida e 6 m/s. Bombard Mode com 17 de dano por tiro, 180 m/s, 12,05 tiros por segundo, 45 de munição e queda de 15 m a 55% aos 30 m.',
+        'Repair Mode com 50/s de cura de área, 50 de cura pontual, 20/s de auto-cura, 10 de munição e recarga de 2 tiros por segundo; Jetpack Dash com 8 m e 2 cargas de 10 s cada.',
         'C.Y.A.: 4300 de energia, 12 s, raio de 20 m, 40% de aumento de dano, 100/s de vida bônus por aliado ligado até o teto de 150 e invocação com 800 de vida.',
-        'Conflitos registrados: o balance 20260515 registrou Bombard 16 para 17 e Repair 8 para 10 cargas, e o histórico de 2025 registra a C.Y.A. de 40% para 25% — a ficha vigente imprime 16, 8 e 40%, e prevalece. A wiki.gg ainda publica 25% de aumento de dano.',
+        'Conflitos registrados: o balance 20260515 registrou Bombard 16 para 17 e Repair 8 para 10 cargas, e o histórico de 2025 registra a C.Y.A. de 40% para 25% — a ficha de 09/12/2026 imprime 17, 10 e 40% — os dois primeiros valores agora batem com o post de 20260515. A wiki.gg ainda publica 25% de aumento de dano.',
       ],
     },
     {
@@ -347,7 +347,7 @@ export const rocketRaccoon: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'Dano por projétil do Bombard Mode subiu de 16 para 17.',
-        'O Repair Mode foi de 8 para 10 cargas (a ficha vigente imprime 8 e prevalece).',
+        'O Repair Mode foi de 8 para 10 cargas; a ficha de 09/12/2026 passou a imprimir 10 e o valor está ativo.',
         'O custo de energia da C.Y.A. caiu de 4300 para 4000, valor que voltou a 4300 no patch de 10 de julho de 2026.',
         'O texto do patch descreve o Rocket como quem está aumentando dano, cura e frequência de ultimate, o que confirma a direção da janela atual do herói.',
       ],
@@ -446,7 +446,7 @@ export const rocketRaccoon: HeroGuide = {
       kind: 'official',
       label: 'Oficiais (ficha do herói, bundle de Team-Up e notas de balance)',
       count: 6,
-      status: 'Ficha oficial relida em 27/11/2026 (16 de dano, 45 de munição, 8 no Repair Mode, C.Y.A. com 40% e 800 de vida do amplificador, Jetpack de 8 m/10 s), bundle de Team-Up e as quatro notas de balance que tocam o Rocket (20260515, 20260710, 20260711 e 20261113), lidas na íntegra.',
+      status: 'Ficha oficial relida em 09/12/2026 (17 de dano, 45 de munição, 10 no Repair Mode, C.Y.A. com 40% e 800 de vida do amplificador, Jetpack de 8 m/10 s), bundle de Team-Up e as quatro notas de balance que tocam o Rocket (20260515, 20260710, 20260711 e 20261113), lidas na íntegra.',
     },
     {
       kind: 'database',

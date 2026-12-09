@@ -2271,7 +2271,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 8
     },
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-09",
     "hook": "Rocket é o Strategist que não fica atrás: a parede é o lugar dele, e subir por ela é o jeito de sobreviver sem gastar o Jetpack Dash.",
     "sourceCount": 13,
     "nicknames": {
@@ -2751,7 +2751,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 14
     },
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-12-09",
     "hook": "A janela de Mjölnir energizado dura 5s: depois de gastar Thorforce, acerte um Mjölnir Bash antes que expire para recuperar 1 carga. Dica prática: não gaste o próximo recurso antes de confirmar esse acerto — a habilidade seguinte reinicia a janela e pode desperdiçar o ciclo.",
     "sourceCount": 13,
     "nicknames": {
@@ -2915,9 +2915,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 10
     },
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2026-12-09",
     "hook": "Spirit Tail é o recurso que alimenta todo o kit: o LMB gera, o Spectral Surge gasta 1 carga por uso e a Fox Form Awakening drena continuamente. Ficar sem Spirit Tail é ficar sem kit.",
-    "sourceCount": 9,
+    "sourceCount": 10,
     "nicknames": {
       "strategist": "a Curandeira de Dive"
     },

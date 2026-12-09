@@ -21,13 +21,13 @@ export const thor: HeroGuide = {
     surfaceRgb: '10, 15, 30',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-11-16',
+  lastVerified: '2026-12-09',
   confidenceSummary:
-    'Revalidado em 16/11/2026 contra a ficha oficial da temporada (window.__HERO_DATA__): 300 de vida base + 300 de Regenerative Shield, Storm Surge de 10 a 20 m com 40 a 60 de dano, Lightning Realm com 40 de dano na borda em 12 s de recarga, Awakening Rune com 70 por raio e 15/s de contato, Hammer Throw 50 na ida e 25 na volta, e Divine Armory em 20 s. Os buffs do balance 20260911 (325 de vida, 50 na borda, 15 s no Team-Up) não constam mais da ficha vigente e foram revertidos; prevalece a ficha atual. Thor não aparece na lista de heróis do balance 20261113. Team-Ups Ragnarok Rebirth e Divine Armory conferidos no bundle oficial e medidos na Batru da Season 10.5 (Ragnarok/Hela 60,64% em 813 partidas; Divine Armory/Angela 55,19% em 424); a medição é da dupla inteira e não isola o efeito do Team-Up.',
+    'Revalidado em 16/11/2026 contra a ficha oficial da temporada (window.__HERO_DATA__): 325 de vida base + 300 de Regenerative Shield (625 combinados), Storm Surge de 10 a 20 m com 40 a 60 de dano, Lightning Realm com 50 de dano na borda em 12 s de recarga, Awakening Rune com 70 por raio e 15/s de contato, Hammer Throw 50 na ida e 25 na volta, e Divine Armory em 15 s. A releitura de 09/12/2026 mostra a ficha oficial voltando a imprimir os três valores do balance 20260911 — 325 de vida base + 300 de shield, 50 de dano na borda do Lightning Realm e 15 s no Divine Armory —, que ela havia revertido para 300/40/20 s em 16/11/2026; os três agora estão vigentes e não são buff novo. Thor não aparece na lista de heróis do balance 20261113. Team-Ups Ragnarok Rebirth e Divine Armory conferidos no bundle oficial e medidos na Batru da Season 10.5 (Ragnarok/Hela 60,64% em 813 partidas; Divine Armory/Angela 55,19% em 424); a medição é da dupla inteira e não isola o efeito do Team-Up.',
   coreRead: [
     'A janela de Mjölnir energizado dura 5s: depois de gastar Thorforce, acerte um Mjölnir Bash antes que expire para recuperar 1 carga. Dica prática: não gaste o próximo recurso antes de confirmar esse acerto — a habilidade seguinte reinicia a janela e pode desperdiçar o ciclo.',
     'Storm Surge só cobra 1 Thorforce: carregue atrás da cobertura e mire o trajeto para capturar o alvo no ponto de chegada aliado; não atravesse a linha inimiga sem follow-up.',
-    'Lightning Realm: use a habilidade para pegar inimigos; ao ativar, cada inimigo dentro da esfera gera 1 Thorforce. A borda causa 40 de dano, 30% slow e bloqueia habilidades aéreas por 2s na ficha atual; o valor 50 do patch 20260911 não está mais vigente.',
+    'Lightning Realm: use a habilidade para pegar inimigos; ao ativar, cada inimigo dentro da esfera gera 1 Thorforce. A borda causa 50 de dano, 30% slow e bloqueia habilidades aéreas por 2s na ficha atual — o valor do patch 20260911, que voltou a aparecer na releitura de 09/12/2026 depois de a ficha imprimir 40 por semanas.',
     'Entre no Awakening Rune já com Thorforce sobrando para o plano seguinte: custa 3, dura 5s e devolve 1 ao terminar. O dano em área de contato é 15/s no guia atualizado (wiki.gg conserva 30/s).',
     'God of Thunder ([key:Q]) tem aviso e preparação: use quando aliados conseguem manter os alvos no raio, não como engage solo contra inimigos espalhados. Reserve o Unstoppable do charge para atravessar controle, mas procure cobertura/apoio porque ficar suspenso e imóvel ainda permite ser eliminado.',
   ],
@@ -60,13 +60,13 @@ export const thor: HeroGuide = {
         partnerRole: 'Vanguarda',
         input: 'C',
         baseEffect:
-          'Base de Divine Armory: Thunder Spear causa 30 de dano em área de 5m, depois o salto causa 45 de dano em área de 5m, concede HP bônus e recupera 1 Thorforce por acerto inimigo, no máximo 1. Cooldown de 20 s na ficha oficial atual.',
+          'Base de Divine Armory: Thunder Spear causa 30 de dano em área de 5m, depois o salto causa 45 de dano em área de 5m, concede HP bônus e recupera 1 Thorforce por acerto inimigo, no máximo 1. Cooldown de 15 s na ficha oficial atual.',
         enhancedEffect:
           'Enhanced com Angela: saltar até a Thunder Spear concede 100 HP bônus (não restaura todo Thorforce).',
         bestFor:
           'Divine Armory gera lança, dano em área e até 1 Thorforce por acerto; Angela potencializa a sobrevivência com 100 HP bônus no salto, mas não devolve todo o recurso.',
         easySetup:
-          'Angela aliada e espaço seguro para saltar até a lança. O efeito base funciona sem Angela; com ela, o salto concede 100 HP bônus. Cooldown da habilidade: 20 s.',
+          'Angela aliada e espaço seguro para saltar até a lança. O efeito base funciona sem Angela; com ela, o salto concede 100 HP bônus. Cooldown da habilidade: 15 s.',
         iconUrl: publicAsset('teamups/thor-divine-armory-icon.png'),
         partnerPortraitUrl: publicAsset('teamups/thor-divine-armory-partner.png'),
       },
@@ -109,7 +109,7 @@ export const thor: HeroGuide = {
       key: 'vanguard',
       label: 'Vanguarda',
       nickname: 'Deus do Trovão',
-      health: '300 HP + 300 Regenerative Shield (600 combinados)',
+      health: '325 HP + 300 Regenerative Shield (625 combinados)',
       difficulty: 'Média (3/5): exige gestão de Thorforce, timing de Storm Surge e posicionamento de Lightning Realm',
       job: 'Acumule Thorforce com segurança, entre no combate com Storm Surge, converta cada dash em Mjölnir Bash energizado e sustente a pressão com HP bônus e controle de área — crie espaço para seus Duelistas eliminarem alvos.',
       verdict:
@@ -157,7 +157,7 @@ export const thor: HeroGuide = {
           input: 'E',
           ability: 'Lightning Realm',
           label: 'Zona de controle + geração de Thorforce',
-          why: 'CD 12s, duração 4s: aplique Lightning Realm em rota de saída/chokepoint; inimigos que cruzam a borda tomam 40 de dano, recebem slow 30% e Grounded por 2s. Cada inimigo na área ao ativar gera 1 Thorforce.',
+          why: 'CD 12s, duração 4s: aplique Lightning Realm em rota de saída/chokepoint; inimigos que cruzam a borda tomam 50 de dano, recebem slow 30% e Grounded por 2s. Cada inimigo na área ao ativar gera 1 Thorforce.',
           swapWhen: 'Se está em CD, não force a zona; use Storm Surge para isolar com follow-up ou Bash energizado para devolver recurso.',
           sourceIds: ['wiki-thor', 'neuralboost-thor'],
         },
@@ -203,7 +203,7 @@ export const thor: HeroGuide = {
           'Storm Surge ([key:Shift]) não tem recarga própria: custa 1 Thorforce e carrega por até 2 s (a wiki.gg ainda lista 3 s). Se colidir com inimigo, carrega o alvo; use para isolar ou reposicionar, não para iniciar sem apoio.',
           'Após Storm Surge, o martelo energiza por 5s. Acerte o Bash nessa janela para recuperar a carga consumida; então decida se mantém pressão ou recua.',
           'Mjölnir Bash: 45 de dano por golpe e intervalo ~0,6s; alcance melee. O Bash energizado recarrega Thorforce ao acertar.',
-          'Lightning Realm ([key:E]) tem CD de 12s e duração de 4s. Aplica Slowdown e Grounded (impede habilidades aéreas por 2s) a quem cruza a fronteira. Causa 40 de dano na ficha atual (o buff para 50 do patch 20260911 foi revertido) e gera +1 Thorforce por inimigo na esfera ao ativar.',
+          'Lightning Realm ([key:E]) tem CD de 12s e duração de 4s. Aplica Slowdown e Grounded (impede habilidades aéreas por 2s) a quem cruza a fronteira. Causa 50 de dano na ficha atual (valor do patch 20260911, reimpresso na ficha em 09/12/2026) e gera +1 Thorforce por inimigo na esfera ao ativar.',
         ],
         drills: [
           'Treino 1: use uma habilidade que gaste Thorforce, acerte o dummy com Bash energizado dentro de 5s e confira o reembolso de 1 carga; compare com Hammer Throw acertando de 20–24m.',
@@ -426,7 +426,7 @@ export const thor: HeroGuide = {
       published: '2026-09-08',
       confidence: 'alta',
       takeaways: [
-        'O post alterou a saúde-base de Thor de 300 para 325, Lightning Realm de 40 para 50 na fronteira e Divine Armory de 20s para 15s; a ficha oficial de 16/11/2026 voltou a 300, 40 e 20s, então os três valores estão revertidos na temporada atual.',
+        'O post alterou a saúde-base de Thor de 300 para 325, Lightning Realm de 40 para 50 na fronteira e Divine Armory de 20s para 15s. A ficha de 16/11/2026 havia revertido os três para 300/40/20s; a releitura de 09/12/2026 voltou a imprimir 325+300, 50 e 15s, então os valores do post estão de novo vigentes e o guia segue a ficha.',
         'Página oficial de Thor, consultada em 13/10/2026, lista HP base 600, Hammer Throw 45/20 e Lightning Realm 40: valores legados corrigidos por posts oficiais posteriores.',
         'Patch oficial 20261009 não altera as habilidades de Thor diretamente, mas fortalece o lado de Iron Man no Team-Up compartilhado: Unibeam externo passa de 70/s para 80/s e a variante enhanced de 85/s para 90/s.',
       ],
