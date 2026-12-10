@@ -21,9 +21,9 @@ export const magneto: HeroGuide = {
     surfaceRgb: '20, 24, 34',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-12-01',
+  lastVerified: '2026-12-10',
   confidenceSummary:
-    'Revisão em 22/11/2026: a ficha oficial marca Meteor M em 350 de dano na carga máxima (o guia dizia 300), Metallic Chaos com 45 no acerto direto e 35 no campo em 18s, e a projeção da Magnetic Resonance com 300 de absorção, 50% de devolução, 6s e 15s de recarga. O patch oficial de 11/09 reduziu Magneto a 600 HP, bolhas de 200 e Metallic Chaos (18s; 80 de dano total). Em 06/10, Magnetic Resonance ganhou 50% de dano e duração máxima de 6s; o texto do bundle ainda diz que dura indefinidamente, divergência registrada. A página wiki.gg também marca incorretamente as duas opções atuais como indisponíveis e omite Royal Blade (Gambit), portanto não é fonte de Team-Up vigente. Dados Batru são observacionais, não causais. Revisão de 01/12/2026: a ficha vigente (heroes/0wgpqtfwmiobl) foi relida inteira — Iron Volley tem 10 cargas, 80 m/s e intervalo de 0,8s, Mag-Cannon voa a 120 m/s, Meteor M dura até 5s e expande de 5m para 8m após 4s de carga. O guia também foi consolidado em dois sistemas, porque o layout só renderiza os dois primeiros.',
+    'Revisão em 22/11/2026: a ficha oficial marca Meteor M em 350 de dano na carga máxima (o guia dizia 300), Metallic Chaos com 45 no acerto direto e 35 no campo em 18s, e a projeção da Magnetic Resonance com 300 de absorção, 50% de devolução, 6s e 15s de recarga. O patch oficial de 11/09 reduziu Magneto a 600 HP, bolhas de 200 e Metallic Chaos (18s; 80 de dano total). Em 06/10, Magnetic Resonance ganhou 50% de dano e duração máxima de 6s; o texto do bundle ainda diz que dura indefinidamente, divergência registrada. A página wiki.gg também marca incorretamente as duas opções atuais como indisponíveis e omite Royal Blade (Gambit), portanto não é fonte de Team-Up vigente. Dados Batru são observacionais, não causais. Revisão de 01/12/2026: a ficha vigente (heroes/0wgpqtfwmiobl) foi relida inteira — Iron Volley tem 10 cargas, 80 m/s e intervalo de 0,8s, Mag-Cannon voa a 120 m/s, Meteor M dura até 5s e expande de 5m para 8m após 4s de carga. O guia também foi consolidado em dois sistemas, porque o layout só renderiza os dois primeiros. Releitura em 10/12/2026: a ficha mede a sobrecarga da Meteor M por dano absorvido — cada ponto soma 0,125 de potência, com teto de 800 de dano de projétil —, e não por contagem de projéteis (~100), como o guia afirmava.',
   coreRead: [
     'Magneto fica bom quando você para de usar bolha como pânico e começa a usá-la como economia: cada 100 de dano absorvido por Metal Bulwark ou Iron Bulwark vira Iron Ring. Bolhar um dive aliado no começo do burst geralmente entrega 2 anéis instantâneos e libera Mag-Cannon cheio na mesma troca.',
     'Iron Volley parece fraco quando você mira só no corpo. O macete é jogar no fim dos 25m: a área cresce de 1m para 3m, pega canto de cover e ainda entra no cancel Iron Volley → melee → Mag-Cannon cheio → Iron Volley para eliminar 275 HP quando todos os impactos conectam.',
@@ -94,8 +94,8 @@ export const magneto: HeroGuide = {
       name: 'Meteor M e Team-Ups',
       input: 'Q / C',
       facts: [
-        'Meteor M absorve projéteis inimigos em raio de 15m; a sobrecarga ocorre por contagem de projéteis individuais (limite ~100), não por dano total. Punisher com shotgun chega ao limite em 2-3s — solte cedo contra ele.',
-        'Escala de dano: 100 base no centro até 350 a carga máxima (teto de 800 de dano absorvido; 3400 de energia para carregar). Raio de explosão: 5m base, até 8m depois de 4s de carga, e o campo dura até 5s. A versão atual arremessa a 45m/s, buff do balance post de 2026-03-20.',
+        'Meteor M absorve projéteis inimigos em raio de 15m e a sobrecarga é medida por dano absorvido, não por contagem de projéteis: cada ponto absorvido soma 0,125 de potência e o teto é 800 de dano de projétil. Punisher com shotgun chega ao teto em poucos segundos — solte cedo contra ele.',
+        'Escala de dano: 100 base no centro até 350 a carga máxima (teto de 800 de dano absorvido, a 0,125 de potência por ponto; 3400 de energia para carregar). Raio de explosão: 5m base, até 8m depois de 4s de carga, e o campo dura até 5s. A versão atual arremessa a 45m/s, buff do balance post de 2026-03-20.',
         'Ordem de prioridade como counter-ult: 1º Iron Man (Invincible Pulse), 2º Hela (barrage), 3º Punisher (fogo sustentado), 4º Star-Lord (Galactic Barrage). Solte em ~70-80% de absorção para garantir o arremesso sem risco de overload.',
         'Depois de ultar, use Magnetic Descent (descida a 3,5m/s) imediatamente para reposicionar em cobertura. Cair no aberto sem cooldowns disponíveis é eliminação certa.',
         'Metallic Chaos (C, com a Feiticeira Escarlate) invoca a Chaos Greatsword: 45 no acerto direto e 35 no campo, com 18s de recarga. Com ela no time, o Mag-Cannon vira carregado e cada segmento de energia passiva dispara uma Greatsword (10 no projétil e 25 no campo).',
@@ -570,12 +570,12 @@ export const magneto: HeroGuide = {
       title: 'MAGNETO — ficha oficial de heróis (__HERO_DATA__, heroes/0wgpqtfwmiobl)',
       url: 'https://www.marvelrivals.com/heroes/0wgpqtfwmiobl/index.html',
       author: 'Marvel Rivals / NetEase',
-      published: '2026-12-01',
+      published: '2026-12-10 (releitura)',
       confidence: 'alta',
       takeaways: [
         'Ficha relida em 01/12/2026: 600 HP, 6 m/s e Iron Ring a 3s por carga.',
         'Iron Volley: 10 cargas, 80 m/s, 25m, intervalo de 0,8s, 40 no projétil e 40 no campo caindo a 50% em 3m. Mag-Cannon: 120 m/s, 40/65/90 por anel e 6m de knockback na carga cheia. Metal Bulwark 200/2,5s/20m/15s e Iron Bulwark 200/2,5s/10s.',
-        'Meteor M: 100 de dano base no centro subindo para 350 na carga máxima, teto de 800 de dano absorvido, custo de 3400 de energia, 45 m/s, explosão de 5m que vai a 8m após 4s de carga e campo de até 5s.',
+        'Meteor M: 100 de dano base no centro subindo para 350 na carga máxima, teto de 800 de dano absorvido a 0,125 de potência por ponto absorvido, custo de 3400 de energia, 45 m/s, explosão de 5m que vai a 8m após 4s de carga e campo de até 5s.',
         'Metallic Chaos: 18s, 45 no acerto direto e 35 no campo; aprimorado com 10 no projétil e 25 no campo a cada 0,33s. Magnetic Resonance: 300 de absorção, 50% de devolução, 6s, 15s; +150 de absorção com Emma Frost.',
       ],
     },

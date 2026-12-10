@@ -158,7 +158,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 11,
       "y": -11
     },
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-10",
     "hook": "Magneto fica bom quando você para de usar bolha como pânico e começa a usá-la como economia: cada 100 de dano absorvido por Metal Bulwark ou Iron Bulwark vira Iron Ring. Bolhar um dive aliado no começo do burst geralmente entrega 2 anéis instantâneos e libera Mag-Cannon cheio na mesma troca.",
     "sourceCount": 21,
     "nicknames": {
@@ -622,7 +622,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     "bannerUrl": "heroes/banners/cyclops.png",
     "selectionPortraitUrl": "heroes/select/cyclops.png",
     "selectionHoverUrl": "heroes/select/cyclops_champion.gif",
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-10",
     "hook": "Ricochet Force ([key:E]) é o finalizador: auto-rastreia inimigos atrás de cobertura e devolve Bonus Health. Carregue-o disparando os primários — quem usa [key:E] no engage está jogando o kit ao contrário.",
     "sourceCount": 18,
     "nicknames": {
@@ -1831,9 +1831,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 16
     },
-    "lastVerified": "2026-12-08",
+    "lastVerified": "2026-12-10",
     "hook": "Life Orb é a moeda real: cada um rende 4 segundos de recarga, mas desde o balance 20261113 o Allied Inspiration custa 2 orbes — buffar o time deixou de ser barato.",
-    "sourceCount": 11,
+    "sourceCount": 12,
     "nicknames": {
       "strategist": "A curadora que se cura de graça"
     },
