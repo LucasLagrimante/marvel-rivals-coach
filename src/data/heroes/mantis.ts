@@ -27,7 +27,7 @@ export const mantis: HeroGuide = {
   coreRead: [
     'Life Orb é a moeda real: cada um rende 4 segundos de recarga, mas desde o balance 20261113 o Allied Inspiration custa 2 orbes — buffar o time deixou de ser barato.',
     'Spore Slumber dorme por 1,5 segundo (era 3,5 s antes do balance 20261113) e nos primeiros 0,5 s o dano não acorda: a janela existe, mas só vale se o time já estiver atirando.',
-    'Allied Inspiration virou velocidade, não dano: use para reposicionar o time, não para fechar a troca de tiro.',
+    'Allied Inspiration dá 8% de dano e +1 m/s ao aliado escolhido: use para reposicionar o time, não só para fechar a troca de tiro.',
     'A conversão de energia de ultimate das Strategists caiu na Season 10: cura rende 65% (antes 70%) e dano 50% (antes 55%).',
     'Acertos não críticos do Life Energy Blast agora geram 0,3 Life Orb: disparar de forma sustentada virou economia de recurso, não só esperar headshot.',
     'Soul Resurgence custa 4300 de energia (não 3700), cura 150/s e converte 100% da cura excedente em vida bônus, com teto de 150 na ficha: ativar cedo em ponto de captura é o que aproveita o acúmulo.',
@@ -117,7 +117,7 @@ export const mantis: HeroGuide = {
       nickname: 'A curadora que se cura de graça',
       health: '250',
       difficulty: 'Gestão de recurso: o kit inteiro depende de 4 Life Orb, e errar o momento de um orbe custa mais sustain do que uma ultimate.',
-      job: 'Sustentar a linha de frente com cura contínua e dar ao time a velocidade que o buff de dano não dá mais.',
+      job: 'Sustentar a linha de frente com cura contínua e entregar 8% de dano e velocidade ao aliado certo, em vez de tratar o buff como mobilidade pura.',
       verdict:
         'A Mantis voltou a ser o curador mais forte em team fight e ao mesmo tempo o mais frágil em solo: 250 de vida, sem escudo nativo, e um kit que depende de estar com gente. Quem escolhe ela aceita curar de longe e usar o Spore Slumber como arma principal, porque o disparo dela não derruba ninguém sozinho.',
       playstyle: [
