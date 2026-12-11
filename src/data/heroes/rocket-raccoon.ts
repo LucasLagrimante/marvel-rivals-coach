@@ -21,7 +21,7 @@ export const rocketRaccoon: HeroGuide = {
     surfaceRgb: '22, 8, 6',
   },
   roles: ['strategist'],
-  lastVerified: '2026-12-09',
+  lastVerified: '2026-12-11',
   confidenceSummary:
     'Rocket é um dos poucos heróis cujo kit inteiro está documentado por nota oficial de balance, e o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) mexeu em três pontos do kit base: a cura do orbe do Repair Mode ao atravessar um aliado caiu de 55 para 50, a auto-cura contínua caiu de 30 por segundo para 20 por segundo, a queda de dano do Bombard Mode passou a começar em 15 metros e a chegar a 55% aos 30 metros (antes começava em 10 metros e chegava a 40% aos 20) e cada uso do Jetpack Dash agora concede 25 de vida bônus ao próprio Rocket. O resto dos números vem da ficha oficial do herói, relida em 09/12/2026, e das notas que a Season 9 consolidou: 17 de dano por projétil no Bombard Mode, 10 de munição no Repair Mode, 8 m e 10 s por carga no Jetpack Dash, 40% de aumento de dano no C.Y.A. e um amplificador com 800 de vida, além dos 4300 de energia e da queda por distância a partir de 8 metros. A vida de 250 aparece igual na wiki.gg, na IGN e na base rivalstracker, e nenhum balance post de 2026 mudou a vida do Rocket. Duas divergências ficaram registradas em vez de escondidas. A primeira é a tecla do Jetpack Dash e do B.R.B.: a IGN e a ficha de habilidades listam Jetpack Dash em Shift e B.R.B. em E, enquanto a base rivalstracker inverte os dois; o guia segue a IGN, mas a troca é o primeiro ponto a checar se o seu controle remapear diferente. A segunda é a cura do Repair Mode: a IGN ainda traz 70 por segundo, número anterior ao balance de abril de 2026, que cortou a área para 50 por segundo e criou a cura instantânea ao acertar o aliado; o guia usa as notas de balance. A terceira é numérica e nasceu da releitura de hoje: o balance de 15/05/2026 registrou o Bombard Mode de 16 para 17 e o Repair Mode de 8 para 10 cargas, e a ficha de 09/12/2026 finalmente passou a imprimir 17 e 10, então os valores do post agora estão ativos; o histórico de 2025 registra a C.Y.A. de 40% para 25%, mas a ficha vigente imprime 40%. Onde a ficha e o histórico divergem, o guia segue a ficha e o conflito fica registrado nos takeaways das fontes. A taxa de escolha de 30,4% do Rocket na Season 10 vem de base agregada de partidas, não de medida controlada de linha: ela descreve popularidade, não eficácia.',
   coreRead: [
@@ -100,7 +100,7 @@ export const rocketRaccoon: HeroGuide = {
         'O C.Y.A. invoca o amplificador com 800 de vida e 4300 de energia, dura 12 segundos num raio de 20 metros e dá 40% de aumento de dano: cada aliado ligado recebe 100 de vida bônus por segundo, com teto de 150, e esse excedente cai 75 por segundo depois de 1 s sem vínculo. O balance de 10 de julho de 2026 adicionou a regra que decide a sua vida: o bônus começa a decair a partir de 8 metros e chega a 60% de redução em 20 metros. Ultimate Launcher é a única janela em que esse herói cria dano, e ela se perde por estar longe.',
       ],
       meter: [
-        { label: 'Cargas do Repair Mode', value: '8' },
+        { label: 'Cargas do Repair Mode', value: '10' },
         { label: 'Cura por orbe', value: '50' },
         { label: 'Auto-cura', value: '20/s' },
         { label: 'Recarga do B.R.B.', value: '40s' },
@@ -132,9 +132,9 @@ export const rocketRaccoon: HeroGuide = {
         {
           rank: 3,
           ability: 'Repair Mode',
-          label: 'Recarga por carga',
-          baseEffect: 'Carga do Repair Mode em 2 segundos por carga; cada orbe cura 50 ao atravessar um aliado (era 55) e o campo cura 50 por segundo.',
-          upgradeEffect: 'Reduz o tempo de recarga de cada carga.',
+          label: 'Munição e cadência',
+          baseEffect: 'A ficha imprime 10 de munição e 2 orbes por segundo no Repair Mode; cada orbe cura 50 ao atravessar um aliado (era 55) e o campo cura 50 por segundo.',
+          upgradeEffect: 'Cada orbe extra é uma cura a mais na mesma janela: manter a munição cheia vale mais que guardar o botão.',
           why: 'É a primeira terceira melhoria útil para um suporte que precisa voltar a curar imediatamente depois de usar a área.',
           swapWhen: 'Troque quando o seu problema for rotação entre dois cantos e não sustain em um só ponto.',
           sourceIds: ['fandom-hero', 'patchdelta'],
