@@ -19,6 +19,7 @@ Exemplos:
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import urllib.request
@@ -156,7 +157,8 @@ HEROES: dict[str, tuple[str, list[tuple[str, str | None]]]] = {
         "WHITE FOX",
         [("lucky-loan", "LUCKY LOAN"), ("psionic-fox", "PSIONIC FOX")],
     ),
-    "nightcrawler": ("NIGHTCRAWLER", [("time-crystal", "TIME CRYSTAL"), ("demon-magic", "DEMON MAGIC")]),
+    "nightcrawler": ("NIGHTCRAWLER", [("time-crystal", "TIME CRYSTAL"), ("demon-magic", "HOPE & SOUL")]),
+    "dracula": ("DRACULA", [("vampiric-verses", "VAMPIRIC VERSES"), ("feast-of-fangs", "FEAST OF FANGS")]),
     "wolverine": ("WOLVERINE", [("blast-slash", "BLAST SLASH"), ("pair-of-threes", "PAIR OF THREES")]),
     "winter-soldier": ("WINTER SOLDIER", [("timeless-veterans", "TIMELESS VETERANS"), ("expert-instinct", "EXPERT INSTINCT")]),
 }
@@ -180,18 +182,48 @@ def parse_inline_teamups(page: str) -> tuple[dict[str, list[dict]], str]:
     if not base_match:
         raise SystemExit("Public path dos assets não encontrado no HTML da página.")
 
-    hero_ids = {entry["name"].strip().upper(): entry["heroId"] for entry in data}
-    hero_ids.update({k.replace(" ", ""): v for k, v in list(hero_ids.items())})
-
-    folders: dict[tuple[str, str], str] = {}
-    for found in re.finditer(
-        r"img/teamups/([A-Za-z0-9]+)-([A-Za-z0-9]+)/(icon_[0-9a-f]+\.png)", page
-    ):
-        folders.setdefault((found.group(1), found.group(2)), f"img/teamups/{found.group(1)}-{found.group(2)}")
+    # Cada herói tem um slide por opção de Team-Up, na mesma ordem do __TEAMUP_DATA__.
+    # O slide carrega a pasta do par e os dois assets com alt = nome do header:
+    #   <img class="teamup-skill-icon" src=".../icon_x.png" alt="SAVAGE SLAM">
+    #   <img class="header-img" src=".../small_x.png" alt="SAVAGE SLAM">
+    # Casar por alt do header evita depender do nome do parceiro no texto do `enhanced`
+    # (o data usa nome real — BRUCE BANNER — e o texto usa o de exibição — Hulk).
+    slides = re.findall(r'<a href="javascript:;" class="swiper-slide teamup-slide".*?</a>', page, re.S)
+    if len(slides) != len(data):
+        raise SystemExit(
+            f"slides ({len(slides)}) e __TEAMUP_DATA__ ({len(data)}) fora de sincronia."
+        )
 
     heroes: dict[str, list[dict]] = {}
-    for entry in data:
-        hid = entry["heroId"]
+    for entry, slide in zip(data, slides):
+        # Cada opção tem um `.teamup-header-item` com data-icon + o retrato do parceiro
+        # (`header-img`), ambos identificados pelo alt = nome do header. O
+        # `teamup-skill-icon` do slide é só o ícone da opção ativa.
+        icons: dict[str, str] = {}
+        smalls: dict[str, str] = {}
+
+        def relative(src: str) -> str:
+            """Mantém o caminho relativo (img/teamups/...); a auditoria concatena base_url."""
+            marker = "img/teamups/"
+            position = src.find(marker)
+            return src[position:] if position >= 0 else src
+
+        for item in re.finditer(
+            r'<div class="teamup-header-item[^"]*"(?P<attrs>[^>]*)>(?P<body>.*?)</div>',
+            slide,
+            re.S,
+        ):
+            body = item.group("body")
+            alt = re.search(r'class="header-img"[^>]*alt="([^"]*)"', body)
+            if not alt:
+                continue
+            key = html.unescape(alt.group(1)).strip().upper()
+            icon = re.search(r'data-icon="([^"]+)"', item.group("attrs"))
+            if icon:
+                icons[key] = relative(icon.group(1))
+            small = re.search(r'class="header-img"[^>]*src="([^"]+)"', body)
+            if small:
+                smalls[key] = relative(small.group(1))
         headers = []
         for header in entry.get("headers", []):
             enhanced = header.get("enhanced") or ""
@@ -202,28 +234,15 @@ def parse_inline_teamups(page: str) -> tuple[dict[str, list[dict]], str]:
             )
             if who:
                 partner = who.group(1).strip()
-            folder = None
-            pid = None
-            if partner:
-                key = partner.strip().upper()
-                pid = hero_ids.get(key) or hero_ids.get(key.replace(" ", ""))
-            if pid:
-                folder = folders.get((hid, pid))
-            icon = None
-            partner_img = None
-            if folder:
-                icon_match = re.search(re.escape(folder) + r"/icon_[0-9a-f]+\.png", page)
-                small_match = re.search(re.escape(folder) + r"/small_[0-9a-f]+\.png", page)
-                icon = icon_match.group(0) if icon_match else None
-                partner_img = small_match.group(0) if small_match else None
+            name = str(header.get("name") or "").strip().upper()
             headers.append(
                 {
                     "name": header.get("name"),
                     "key": header.get("key"),
                     "base_effect": header.get("base"),
                     "enhanced_effect": header.get("enhanced"),
-                    "partner_img": partner_img,
-                    "icon": icon,
+                    "partner_img": smalls.get(name),
+                    "icon": icons.get(name),
                     "declared_partner": partner,
                 }
             )
@@ -343,7 +362,7 @@ def parse_heroes(bundle: str) -> dict[str, list[dict]]:
     return heroes
 
 
-EXPECTED_BUNDLE_HERO_COUNT = 55
+EXPECTED_BUNDLE_HERO_COUNT = 56
 
 
 def audit_partners(heroes: dict[str, list[dict]]) -> list[str]:

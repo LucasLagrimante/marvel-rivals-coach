@@ -273,7 +273,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     "bannerUrl": "heroes/banners/cloak_and_dagger.png",
     "selectionPortraitUrl": "heroes/select/cloak_and_dagger.png",
     "selectionHoverUrl": "heroes/select/cloak_and_dagger_champion.gif",
-    "lastVerified": "2026-11-23",
+    "lastVerified": "2026-12-12",
     "hook": "A troca de forma recarrega Lightforce Dagger. Esvazie as 12 facas enquanto cura, use [key:Shift] para entrar em Cloak, solte Terror Cape no alvo já focado e volte: você aplica 20% de vulnerabilidade, evita a animação de reload e retoma cura com munição cheia.",
     "sourceCount": 25,
     "nicknames": {
@@ -962,7 +962,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -20
     },
-    "lastVerified": "2026-11-24",
+    "lastVerified": "2026-12-12",
     "hook": "Troca de arma é o macete: a Hunter's Shotgun ([key:RMB]) entrega o burst de 45 mais 11 estilhaços de 8 a partir de 8m, e a redução de cura mora no segundo golpe de espada do Daywalker Dash. Volte à Ancestral Sword ([key:LMB]) antes do corpo a corpo para alimentar Bloodline Awakening e subir a velocidade de ataque.",
     "sourceCount": 8,
     "nicknames": {
@@ -1173,7 +1173,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 20
     },
-    "lastVerified": "2026-11-19",
+    "lastVerified": "2026-12-12",
     "hook": "Cartas são decisões, não munição: gaste Hearts para salvar e limpar, Spades para negar cura e criar o abate, sempre preservando uma carga de Sleight of Hand para a próxima virada.",
     "sourceCount": 11,
     "nicknames": {
@@ -1557,8 +1557,8 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-24",
-    "hook": "A janela de tiro da Hela tem 18m limpos: o Nightsword Thorn perde 25% de dano a partir daí e chega a 75% do valor em 35m. Ficar a 22m não é quase-perto do alvo, é atirar no vazio.",
+    "lastVerified": "2026-12-12",
+    "hook": "A janela de tiro da Hela tem 18m limpos: o Nightsword Thorn perde 25% de dano a partir daí e chega a 75% do valor em 30m. Ficar a 22m não é quase-perto do alvo, é atirar no vazio.",
     "sourceCount": 18,
     "nicknames": {
       "duelist": "A Rainha de Hel"
@@ -1831,7 +1831,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 16
     },
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-12",
     "hook": "Life Orb é a moeda real: cada um rende 4 segundos de recarga, mas desde o balance 20261113 o Allied Inspiration custa 2 orbes — buffar o time deixou de ser barato.",
     "sourceCount": 12,
     "nicknames": {
@@ -1967,6 +1967,63 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     ]
   },
   {
+    "id": "dracula",
+    "name": "Dracula",
+    "aliases": [
+      "Vlad Tepes",
+      "Vlad Tepes Dracula",
+      "Conde Dracula",
+      "Vampiro",
+      "Lord of the Vampires"
+    ],
+    "game": "Marvel Rivals",
+    "roles": [
+      "vanguard"
+    ],
+    "theme": {
+      "primary": "#b3122c",
+      "primaryRgb": "179, 18, 44",
+      "secondary": "#d8b06a",
+      "secondaryRgb": "216, 176, 106",
+      "surface": "#0b0608",
+      "surfaceRgb": "11, 6, 8"
+    },
+    "portraitUrl": "heroes/banners/dracula.png",
+    "bannerUrl": "heroes/banners/dracula.png",
+    "selectionPortraitUrl": "heroes/select/dracula.png",
+    "selectionHoverUrl": "heroes/select/dracula_champion.gif",
+    "selectionHoverFit": {
+      "scale": 1.2,
+      "x": 0,
+      "y": 0
+    },
+    "lastVerified": "2026-12-12",
+    "hook": "Dracula é um Vanguard de 600 de vida que se cura batendo: dano vira lifesteal de 25%, parte da cura vira Sangue e 125 de Sangue viram 1 Cristal de Sangue, num teto de 5 cristais.",
+    "sourceCount": 4,
+    "nicknames": {
+      "vanguard": "o Lorde do Sangue"
+    },
+    "abilities": [
+      "Vampiric Thirst + Alchemical Cleave",
+      "Crimson Surge + Phantom Cloud + Blood Shield",
+      "Scarlet Sacrament",
+      "Crimson Surge",
+      "Blood Shield",
+      "Phantom Cloud",
+      "Eternal Night"
+    ],
+    "teamUps": [
+      {
+        "name": "Vampiric Verses",
+        "partner": "Doutor Estranho"
+      },
+      {
+        "name": "Feast of Fangs",
+        "partner": "Wolverine"
+      }
+    ]
+  },
+  {
     "id": "nightcrawler",
     "name": "Nightcrawler",
     "aliases": [
@@ -1995,7 +2052,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-13",
+    "lastVerified": "2026-12-12",
     "hook": "Nightcrawler é um Strategist de 275 de vida cujos três teleportes produzem cura e não são só mobilidade: Swift Intervention ([key:Shift]) leva você até um aliado, Smoke Shift ([key:E]) marca o ponto e volta para ele no terceiro estágio, e Tandem Teleport ([key:F]) leva você até o aliado e traz o aliado de volta para o seu ponto original.",
     "sourceCount": 3,
     "nicknames": {

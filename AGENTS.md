@@ -128,25 +128,36 @@ referenciar tecla em prosa sem `[key:...]`.
 
 ## Rotina diária automatizada (cron) e rumores
 
-A rodada diária canônica é o cronjob `marvel-rivals-coach-daily` (08:00, America/Sao_Paulo). Ele opera no repo WSL `/home/lucas/projects/marvel-rivals-coach` e só publica em `main` depois de todos os gates verdes.
+A rodada canônica é o cronjob `rivals-coach-daily`, que roda **uma vez por dia** (08:00, America/Sao_Paulo) e **escala a profundidade pelo evento**, não pelo relógio. Ele opera no repo WSL `/home/lucas/projects/marvel-rivals-coach` e só publica em `main` depois de todos os gates verdes. <!-- secret-scan:allow (caminho do repo do projeto, não credencial) -->
 
-### Cadência obrigatória por ciclo
-- **Guias:** atualizar de forma substantiva **três guias de heróis diferentes** por dia.
+### Cadência por evento (o painel muda pouco)
+Temporada dura ~2 meses (S11 Doomsday em 14/11/2026, S12 em 8/1/2027) e a ficha de um herói só muda em patch/balance (~2–4 semanas). Rodar 3x/dia era custo sem retorno: a maioria dos ciclos não tinha nada para atualizar. A regra agora é:
+
+| Evento detectado | Trabalho no ciclo |
+| --- | --- |
+| diff = 0 e nenhum patch novo | só ranking (+ rumores se vencer a semana); responde `[SILENT]`, sem commit |
+| 1–4 heróis divergentes | corrige exatamente esses guias |
+| patch/balance novo com 5+ heróis citados | rodada extensa de até **6 guias**, priorizando os citados |
+| herói novo na ficha | guia completo no mesmo ciclo (prioridade absoluta, fora do orçamento) |
+| virada de temporada | rodada de temporada: heróis novos, balance de virada, rótulo do ranking e top-3 de cada role |
+
 - **Critério de seleção — divergência, não patch.** O sinal primário é o guia **divergir da ficha oficial** (vida/escudo, carga, cooldown, alcance, nomes e efeitos de Team-Up, teclas). Um herói pode estar fora do balance post e mesmo assim defasado em dados administrativos: no ciclo de 15/11/2026, Namor, Mister Fantastic e Psylocke não estavam entre os 29 heróis do balance 20261113 e ainda assim tinham vida, cargas e Team-Ups errados.
-- **Como levantar a fila:** comparar `src/data/heroes/<slug>.ts` com o JSON oficial (`window.__HERO_DATA__` da página de heróis) e com o bundle de Team-Up; divergência de valor ou de texto = candidato de prioridade máxima. A data de commit (`git log -1 --format=%cs -- src/data/heroes/<slug>.ts`) serve **apenas como desempate** entre guias sem divergência detectada — nunca como critério principal.
+- **Como levantar a fila:** `python3 scripts/diff_sheets.py <dump-ontem> <dump-hoje>` compara número, descrição e Team-Up em segundos; divergência = candidato de prioridade máxima. A data de commit (`git log -1 --format=%cs -- src/data/heroes/<slug>.ts`) serve **apenas como desempate** entre guias sem divergência detectada — nunca como critério principal.
 - "Patch novo" só antecipa a checagem de um herói que ele citou; não substitui a comparação com a ficha oficial.
-- **Rankings:** atualizar **todos os dias** pelo Counterwatch, uma única vez, dentro do pipeline.
-- **Rumores:** passada dedicada **a cada 7 dias ou mais** desde o último arquivo em `.rumor-research/` e **sempre** que houver anúncio oficial ou lançamento de personagem nos próximos 7 dias.
-- **Auditorias completas** (matriz visual do radar, hover dos 54 heróis, cobertura integral de fontes, todos os links de rumores, assets de Team-Up) são **sob demanda**, não diárias.
-- A rodada não termina como `[NO_CHANGE]` antes da rolagem. Só cabe bloqueio (`[BLOCKED_NO_VERIFIABLE_UPDATE]`) quando a fila real de guias estiver esgotada ou a fonte falhar de verdade.
-- **Bloqueio exige diagnóstico explícito.** `[BLOCKED_NO_VERIFIABLE_UPDATE]` só é legítimo se: (a) o commit do dia já contém três guias diferentes, e (b) a comparação com a ficha oficial foi executada para os candidatos, e (c) nenhum deles divergiu. "Nenhum patch novo" e "o balance atual já foi coberto" não são motivo de bloqueio — a fila é de divergência de ficha, não de novidade de patch.
-- **Nunca confunda "o commit de hoje já rodou" com "não há trabalho".** A execução das 08:00 e a execução manual são ciclos distintos; se a manual rodar no mesmo dia, ela continua a rolagem a partir dos próximos heróis da fila, não repete os três anteriores.
+- **Rankings:** atualizar **todos os dias**, uma única vez, dentro do pipeline, e **somente da temporada atual**. A janela é resolvida pelo índice do Counterwatch (`settings.defaultWindow` + `windows` com `endsOn: null`); `season`, `seasonName` e `seasonStart` vêm dessa janela e o script aborta com `[RANKING_FORA_DA_TEMPORADA]` se a fonte servir histórico (`last_season` ou janela fechada). Nunca publicar acumulado de temporadas anteriores.
+- **Rumores:** passada dedicada quando o último arquivo em `.rumor-research/` tiver **7 dias ou mais**, e **sempre** que houver anúncio oficial ou lançamento de personagem nos próximos 7 dias.
+- **Auditorias completas** (matriz visual do radar, hover de todos os heróis, cobertura integral de fontes, todos os links de rumores, assets de Team-Up) são **sob demanda**, não diárias.
+- **Sem diff real não há pipeline.** Dia sem divergência e sem mudança de ranking não roda `daily_run.sh`, não cria commit e responde `[SILENT]`. Commit diário vazio é ruído no histórico.
+- A rodada não termina como `[NO_CHANGE]` antes de checar a fila. Só cabe bloqueio (`[BLOCKED_NO_VERIFIABLE_UPDATE]`) quando a comparação com a ficha foi executada e nenhum candidato divergiu, ou a fonte falhar de verdade.
+- **Bloqueio exige diagnóstico explícito.** `[BLOCKED_NO_VERIFIABLE_UPDATE]` só é legítimo se: (a) o diff do dia foi rodado, e (b) os candidatos foram comparados com a ficha oficial, e (c) nenhum divergiu. "Nenhum patch novo" não é motivo de bloqueio — a fila é de divergência de ficha, não de novidade de patch.
+- **Nunca confunda "o commit de hoje já rodou" com "não há trabalho".** O ciclo diário e a execução manual são independentes; um ciclo que encontra o dia já publicado continua a fila a partir dos próximos heróis divergentes.
 - **Ranking preservado não é falha.** `update_rankings.py` não reescreve `rankings.ts` quando só o `fetchedAt` mudaria; a ausência de diff é o comportamento correto, não regressão de dados.
 
 ### Fecho e publicação
 - Fecho único do ciclo: `bash scripts/daily_run.sh --incremental` — rankings, validação de roster, testes, ESLint e build; pula a matriz completa do radar e a auditoria completa de Team-Up. A execução manual completa é `bash scripts/daily_run.sh`.
 - O script usa `git add -A`: começar com checkout limpo e confirmar que só existem arquivos desta execução antes de rodá-lo.
 - Publicação só é declarada com: SHA local igual a `origin/main`, GitHub Actions verde para esse SHA e deployment de produção do Cloudflare Pages com o mesmo `commit_hash`, além da verificação das rotas alteradas em `https://rivals.lagrimante.com.br`.
+- **Resposta do cron sem screenshots e sem diff.** O formato é uma lista curta do que foi atualizado (slug + número/Team-Up corrigido), o estado do ranking, os rumores e o status de publicação. Prints são registro de sessão manual para o Lucas, nunca saída de cron.
 
 ### Orçamento de pesquisa (evita loop de buscas)
 - Até **6 chamadas `web_search`** planejadas por ciclo e teto absoluto de **12**, contando retries; até **18 URLs** em `web_extract`.

@@ -34,7 +34,7 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -192,7 +192,121 @@ def extract_hero_rows(payload: str) -> list[dict]:
     return list(rows.values())
 
 
-def extract_meta(html: str) -> dict:
+def extract_index(payload: str) -> dict | None:
+    """Extrai o índice da página (settings, cuts, windows) embutido no RSC."""
+    start = payload.find('{"settings"')
+    if start < 0:
+        return None
+    try:
+        index, _ = json.JSONDecoder().raw_decode(payload, start)
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(index, dict) or not index.get("windows"):
+        return None
+    return index
+
+
+# Janelas que representam a temporada em andamento. `last_season` e qualquer
+# janela fechada (endsOn preenchido) são histórico e nunca podem ser publicadas.
+CURRENT_WINDOW_KINDS = ("half_season", "patch", "season")
+
+
+def resolve_current_window(index: dict, today: date | None = None) -> dict:
+    """Resolve a janela da temporada/mid-season atual e nunca devolve histórico antigo.
+
+    Regra do produto: o ranking cobre da última mid-season (ou do início da temporada)
+    até hoje. A fonte (Counterwatch) recorta isso na janela default; quando ela abre a
+    janela da mid-season, o `startsOn` sobe e o recorte acompanha sozinho.
+
+    Se a fonte ainda não abriu a janela nova (caso de 12/12/2026: a Season 11 fechou em
+    11/12 e a 11.5 não apareceu), usamos a janela mais recente e devolvemos `stale_days`
+    para o relatório avisar que o dado tem atraso — em vez de travar o pipeline.
+    """
+    today = today or date.today()
+    settings = index.get("settings") or {}
+    default_kind = settings.get("defaultWindow")
+    if default_kind not in CURRENT_WINDOW_KINDS:
+        raise ValueError(
+            f"Counterwatch serve a janela {default_kind!r}, que não é a temporada atual; "
+            "abortando para não publicar ranking histórico."
+        )
+
+    candidates = [
+        window
+        for window in index.get("windows") or []
+        if window.get("kind") == default_kind and window.get("startsOn")
+    ]
+    if not candidates:
+        raise ValueError(
+            "Nenhuma janela da temporada atual no índice do Counterwatch; "
+            "abortando para não publicar ranking histórico."
+        )
+
+    candidates.sort(key=lambda window: window.get("startsOn") or "", reverse=True)
+
+    def covers_today(window: dict) -> bool:
+        ends_on = window.get("endsOn")
+        return not ends_on or ends_on >= today.isoformat()
+
+    current = next((window for window in candidates if covers_today(window)), candidates[0])
+    ends_on = current.get("endsOn")
+    stale_days = 0
+    if ends_on:
+        stale_days = max(0, (today - date.fromisoformat(ends_on)).days)
+
+    return {"kind": current.get("kind"), "window": current, "stale_days": stale_days}
+
+
+def resolve_active_cut(index: dict, today: date | None = None) -> dict | None:
+    """Cut (temporada ou mid-season) mais recente que já começou."""
+    today = today or date.today()
+    active = None
+    for cut in index.get("cuts") or []:
+        starts_on = cut.get("startsOn")
+        if not starts_on or starts_on > today.isoformat():
+            continue
+        if active is None or starts_on > (active.get("startsOn") or ""):
+            active = cut
+    return active
+
+
+_MONTHS = {
+    name: index
+    for index, name in enumerate(
+        ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"),
+        start=1,
+    )
+}
+
+
+def extract_page_range(plain: str, year: int | None = None) -> tuple[str, str]:
+    """Lê o range impresso na página ("Nov 14 to Dec 11").
+
+    O índice do Counterwatch pode continuar com `endsOn: null` depois de fechar a
+    janela (caso de 12/12/2026: prosa dizia "Nov 14 to Dec 11", índice dizia aberta).
+    A prosa é o sinal de que o recorte terminou e permite medir o atraso da fonte.
+    """
+    match = re.search(
+        r"\b([A-Z][a-z]{2})\s+(\d{1,2})\s+to\s+([A-Z][a-z]{2})\s+(\d{1,2})\b", plain
+    )
+    if not match:
+        return "", ""
+    year = year or date.today().year
+    start_month = _MONTHS.get(match.group(1))
+    end_month = _MONTHS.get(match.group(3))
+    if not start_month or not end_month:
+        return "", ""
+    end_year = year + 1 if end_month < start_month else year
+    try:
+        start = date(year, start_month, int(match.group(2)))
+        end = date(end_year, end_month, int(match.group(4)))
+    except ValueError:
+        return "", ""
+    return start.isoformat(), end.isoformat()
+
+
+def extract_meta(html: str, index: dict | None = None, today: date | None = None) -> dict:
+    today = today or date.today()
     plain = re.sub(r"<!-- -->", "", html)
     season = re.search(r"\bIn\s+Season\s+(\d+(?:\.\d+)?)", plain, flags=re.I)
     if not season:
@@ -211,11 +325,58 @@ def extract_meta(html: str) -> dict:
         rank_label = {"all ranks": "todos os ranks"}.get(scope.group(2), scope.group(2))
         scope_text = f"{scope.group(1)}, {rank_label}"
 
+    # A temporada vem do índice da fonte (janela + cut), não da prosa da página:
+    # o texto pode continuar dizendo "Season 11" depois de um patch de meio de temporada.
+    season_text = f"Season {season.group(1)}" if season else "Temporada atual"
+    season_name = ""
+    season_start = ""
+    season_end = ""
+    window_kind = ""
+    stale_days = 0
+    if index:
+        resolved = resolve_current_window(index, today)
+        window = resolved["window"]
+        stale_days = resolved.get("stale_days", 0)
+        if window.get("seasonNumber"):
+            season_text = f"Season {window['seasonNumber']}"
+        season_name = str(window.get("name") or "")
+        season_start = str(window.get("startsOn") or "")
+        season_end = str(window.get("endsOn") or "")
+        window_kind = str(resolved["kind"] or "")
+
+        # A prosa da página fecha o range mesmo quando o índice segue com endsOn null.
+        page_start, page_end = extract_page_range(
+            plain, int(updated_iso[:4]) if updated_iso else None
+        )
+        if page_end:
+            season_end = page_end
+            stale_days = max(0, (today - date.fromisoformat(page_end)).days)
+            if not season_start:
+                season_start = page_start
+
+        # Mid-season ativa (ex.: "Season 11.5") nomeia o recorte quando ela já começou
+        # depois do início da janela publicada — é o "da última mid até hoje" do produto.
+        active_cut = resolve_active_cut(index, today)
+        if (
+            active_cut
+            and active_cut.get("kind") == "midseason"
+            and season_start >= (active_cut.get("startsOn") or "")
+            and active_cut.get("name")
+        ):
+            season_text = str(active_cut["name"])
+            season_name = str(active_cut.get("name") or season_name)
+
     return {
-        "season": f"Season {season.group(1)}" if season else "Temporada atual",
+        "season": season_text,
+        "seasonName": season_name,
+        "seasonStart": season_start,
+        "seasonEnd": season_end,
+        "windowKind": window_kind,
+        "staleDays": stale_days,
         "scope": scope_text,
         "updatedAt": updated_iso,
     }
+
 
 
 def compute_rating(shrunk_win_rate: float) -> int:
@@ -402,6 +563,11 @@ def render_ts(data: dict) -> str:
         "",
         "export const rankings: RankingsData = {",
         f"  season: {ts_string(data['season'])},",
+        f"  seasonName: {ts_string(data.get('seasonName') or '')},",
+        f"  seasonStart: {ts_string(data.get('seasonStart') or '')},",
+        f"  seasonEnd: {ts_string(data.get('seasonEnd') or '')},",
+        f"  windowKind: {ts_string(data.get('windowKind') or '')},",
+        f"  staleDays: {int(data.get('staleDays') or 0)},",
         f"  scope: {ts_string(data['scope'])},",
         f"  updatedAt: {ts_string(data['updatedAt'])},",
         f"  fetchedAt: {ts_string(data['fetchedAt'])},",
@@ -469,12 +635,33 @@ def main() -> int:
         print("Nenhum personagem encontrado no payload. A fonte pode ter mudado de formato.")
         return 1
 
-    meta = extract_meta(html)
+    index = extract_index(payload)
+    if index is None:
+        print("Índice de temporadas não encontrado no payload; abortando para não publicar ranking sem janela verificada.")
+        return 1
+
+    try:
+        meta = extract_meta(html, index)
+    except ValueError as error:
+        print(f"[RANKING_FORA_DA_TEMPORADA] {error}")
+        return 1
+
+    if meta.get("staleDays", 0) > 7:
+        print(
+            f"[RANKING_FORA_DA_TEMPORADA] fonte parada em {meta.get('seasonEnd')} "
+            f"({meta['staleDays']} dias de atraso); recorte não cobre a temporada atual."
+        )
+        return 1
     app_heroes = load_app_heroes()
     categories = build_categories(rows, app_heroes, args.skip_images, args.force_images)
 
     data = {
         "season": meta["season"],
+        "seasonName": meta.get("seasonName", ""),
+        "seasonStart": meta.get("seasonStart", ""),
+        "seasonEnd": meta.get("seasonEnd", ""),
+        "windowKind": meta.get("windowKind", ""),
+        "staleDays": meta.get("staleDays", 0),
         "scope": meta["scope"],
         "updatedAt": meta["updatedAt"],
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -494,6 +681,11 @@ def main() -> int:
     linked = sum(1 for category in categories for entry in category["entries"] if entry.get("guideId"))
     total = sum(len(category["entries"]) for category in categories)
     print(f"{meta['season']} · {meta['scope']} · atualizado em {meta['updatedAt'] or 'desconhecido'}")
+    if meta.get("staleDays"):
+        print(
+            f"[MID_SEASON_LAG] fonte ainda sem janela nova: dados até {meta.get('seasonEnd')} "
+            f"({meta['staleDays']} dia(s) de atraso)"
+        )
     for category in categories:
         top = category["entries"][0]
         print(f"  {ROLE_LABELS[category['role']]}: {len(category['entries'])} heróis | #1 {top['name']} ({top['rating']})")

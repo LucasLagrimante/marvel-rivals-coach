@@ -21,11 +21,11 @@ export const hela: HeroGuide = {
     surfaceRgb: '4, 16, 15',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-24',
+  lastVerified: '2026-12-12',
   confidenceSummary:
-    'Vida (250), teclas e números do kit foram conferidos em 24/11/2026 contra a ficha oficial vigente (window.__HERO_DATA__ de /heroes/2ggfqgft8uagz/) e contra a página de habilidades (41360_1195676.html), já com o buff de 10/07/2026 (Nightsword Thorn de 70 para 80). A wiki.gg está stale de forma relevante: ainda traz Nightsword Thorn em 70, Piercing Night com 30 de dano por rodada (atual 35), Crowstorm sem o delay de 1,8s e marca Queen of Hel e Death Knell como Team-Ups da temporada, quando as duas opções atuais são Hel Tendrils e Deep Wrath. Quatro divergências ficam registradas em vez de escondidas: (1) o Fandom imprime 75 de dano no Nightsword Thorn e 80% de falloff a 30m, número que nenhum balance post produz — a página oficial e o patch de 10/07/2026 mandam (80, 75% a 35m); (2) o Undead Monstro aparece com 12 de dano no Fandom, 15 em bases de 9.5 e 10 na página oficial e no patch de 07/08/2026 — o valor 10 é o atual, confirmado pelo nerf; (3) o Astral Flock aparece com 25 de bonus health na página oficial, mas esse bônus só é concedido se a transformação for cancelada antes do fim, o que a própria ficha descreve em texto e nenhuma base destaca. (4) a página de habilidades de 2024, que era a base do guia, imprime 1000 de vida de corvo, 125 de dano de explosão, 80 de Crowstorm e 3s de delay no Piercing Night; a ficha vigente do site imprime 1200, 140, 90 e 2s, valores adotados aqui. A saúde da Hela é 250 desde 10/01/2025 e nunca foi mexida; ela nunca recebeu Regenerative Shield, ao contrário de Daredevil, Psylocke e Storm.',
+    'Vida (250), teclas e números do kit foram conferidos em 24/11/2026 contra a ficha oficial vigente (window.__HERO_DATA__ de /heroes/2ggfqgft8uagz/) e contra a página de habilidades (41360_1195676.html), já com o buff de 10/07/2026 (Nightsword Thorn de 70 para 80). A wiki.gg está stale de forma relevante: ainda traz Nightsword Thorn em 70, Piercing Night com 30 de dano por rodada (atual 35), Crowstorm sem o delay de 1,8s e marca Queen of Hel e Death Knell como Team-Ups da temporada, quando as duas opções atuais são Hel Tendrils e Deep Wrath. Quatro divergências ficam registradas em vez de escondidas: (1) o Fandom imprime 75 de dano no Nightsword Thorn e 80% de falloff a 30m, número que nenhum balance post produz — a página oficial e o patch de 10/07/2026 mandam (80, 75% a 30m); (2) o Undead Monstro aparece com 12 de dano no Fandom, 15 em bases de 9.5 e 10 na página oficial e no patch de 07/08/2026 — o valor 10 é o atual, confirmado pelo nerf; (3) o Astral Flock aparece com 25 de bonus health na página oficial, mas esse bônus só é concedido se a transformação for cancelada antes do fim, o que a própria ficha descreve em texto e nenhuma base destaca. (4) a página de habilidades de 2024, que era a base do guia, imprime 1000 de vida de corvo, 125 de dano de explosão, 80 de Crowstorm e 3s de delay no Piercing Night; a ficha vigente do site imprime 1200, 140, 90 e 2s, valores adotados aqui. A saúde da Hela é 250 desde 10/01/2025 e nunca foi mexida; ela nunca recebeu Regenerative Shield, ao contrário de Daredevil, Psylocke e Storm.',
   coreRead: [
-    'A janela de tiro da Hela tem 18m limpos: o Nightsword Thorn perde 25% de dano a partir daí e chega a 75% do valor em 35m. Ficar a 22m não é quase-perto do alvo, é atirar no vazio.',
+    'A janela de tiro da Hela tem 18m limpos: o Nightsword Thorn perde 25% de dano a partir daí e chega a 75% do valor em 30m. Ficar a 22m não é quase-perto do alvo, é atirar no vazio.',
     'Astral Flock ([key:Shift]) é invencibilidade de 18m, não um botão de rotação: guarde-o para dive ou risco real; atravesse o inimigo só se terminar numa linha de tiro segura.',
     'A Goddess of Death ([key:Q]) dá 1200 de vida separada por 10s e enxerga através das paredes, mas só mira até a linha dos olhos: o alvo acima de você existe para ela, e quem não voa é o alvo dela.',
   ],
@@ -78,14 +78,14 @@ export const hela: HeroGuide = {
       heading: 'A janela limpa acaba em 18m',
       facts: [
         'Hitscan de 80 de dano, 2 por segundo, munição de 10 e acerto crítico confirmado. Por ser hitscan, você não precisa liderar o tiro — mas também não tem forgiveness de projétil que erre por 5m.',
-        'A queda de dano começa em 18m e chega a 75% do valor em 35m. A 22m você ainda está no corte, a 30m já perdeu 15% do dano base. O número importa porque 80 vira 60 sem que nada na tela avise.',
+        'A queda de dano começa em 18m e chega a 75% do valor em 30m — o piso encurtou no balance 20261211. A 22m você perdeu cerca de 8% do dano base; a 26m, cerca de 17%. O número importa porque 80 vira 60 sem que nada na tela avise.',
         'Trate como arma semiautomática: 10 de munição a 2 por segundo são 5s de tiro contínuo, e cada tiro errado no intervalo longo é 40 de dano perdido contra um alvo de 250.',
         'O acerto crítico é o único momento em que mirar a cabeça compensa. O jogo não marca a cabeça de forma confiável a 20m em movimento, então a leitura honesta é mirar o centro do torso e aceitar o crítico como bônus, não como plano.',
       ],
       meter: [
         { label: 'Até 18m', value: '80 por thorn' },
         { label: '30m', value: '~65 por thorn' },
-        { label: '35m ou mais', value: '60 por thorn (piso de 75%)' },
+        { label: '30m ou mais', value: '60 por thorn (piso de 75%)' },
       ],
     },
     {
@@ -162,7 +162,7 @@ export const hela: HeroGuide = {
           input: 'E',
           ability: 'Soul Drainer',
           label: 'Puxa, agrupa e atordoa por 0,3s',
-          why: 'Orbe em arco a 40 m/s, 3m de raio, 40 de dano no campo e 0,3s de stun, com 10s de cooldown. Os 0,3s são o recurso inteiro: é a janela para o inimigo não escapar do Piercing Night e para você tirar o primeiro thorn depois do stun. Sem Hel Tendrils, é um botão de controle, não de dano.',
+          why: 'Orbe em arco a 40 m/s, 3m de raio, 40 de dano no campo e 0,3s de stun, com 12s de cooldown (o balance 20261211 subiu de 10s para 12s). Os 0,3s são o recurso inteiro: é a janela para o inimigo não escapar do Piercing Night e para você tirar o primeiro thorn depois do stun. Sem Hel Tendrils, é um botão de controle, não de dano.',
           swapWhen:
             'Use quando o alvo está a um thorn de sair da sua vida. O stun de 0,3s é o suficiente para inverter um contra-ataque, e não o suficiente para prometer um abate sozinho — com Hel Tendrils equipado ele vira outro botão, com gravidade e cura.',
           sourceIds: ['official-abilities-hela', 'balance-20260411', 'wiki-hela'],

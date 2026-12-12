@@ -5,6 +5,7 @@ import io
 import sys
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 from unittest.mock import patch
 
@@ -23,6 +24,99 @@ class UpdateRankingsMetadataTests(unittest.TestCase):
         self.assertEqual(rankings.extract_meta(html)['updatedAt'], '2026-11-05')
 
 
+class RankingsSeasonWindowTests(unittest.TestCase):
+    def _index(self, default_window: str, windows: list[dict]) -> dict:
+        return {"settings": {"defaultWindow": default_window}, "windows": windows}
+
+    def test_janela_aberta_da_temporada_atual_e_aceita(self) -> None:
+        index = self._index(
+            "half_season",
+            [
+                {"kind": "half_season", "startsOn": "2026-11-14", "endsOn": None, "name": "Doomsday", "seasonNumber": 11},
+                {"kind": "last_season", "startsOn": "2026-09-12", "endsOn": "2026-11-14", "name": "Butcher's Blasphemy", "seasonNumber": 10},
+            ],
+        )
+        resolved = rankings.resolve_current_window(index)
+        self.assertEqual(resolved["kind"], "half_season")
+        self.assertEqual(resolved["window"]["startsOn"], "2026-11-14")
+        self.assertIsNone(resolved["window"]["endsOn"])
+
+    def test_fonte_servindo_historico_aborta(self) -> None:
+        index = self._index(
+            "last_season",
+            [{"kind": "last_season", "startsOn": "2026-09-12", "endsOn": "2026-11-14", "name": "Butcher's Blasphemy", "seasonNumber": 10}],
+        )
+        with self.assertRaises(ValueError):
+            rankings.resolve_current_window(index)
+
+    def test_janela_fechada_usa_a_mais_recente_e_marca_atraso(self) -> None:
+        index = self._index(
+            "half_season",
+            [{"kind": "half_season", "startsOn": "2026-11-14", "endsOn": "2026-12-11", "name": "Doomsday", "seasonNumber": 11}],
+        )
+        resolved = rankings.resolve_current_window(index, today=date(2026, 12, 12))
+        self.assertEqual(resolved["window"]["startsOn"], "2026-11-14")
+        self.assertEqual(resolved["stale_days"], 1)
+
+    def test_midseason_ativa_nomeia_o_recorte(self) -> None:
+        index = self._index(
+            "half_season",
+            [{"kind": "half_season", "startsOn": "2026-12-11", "endsOn": None, "name": "Doomsday", "seasonNumber": 11}],
+        )
+        index["cuts"] = [
+            {"startsOn": "2026-11-14", "kind": "season", "name": "Doomsday", "seasonNumber": 11},
+            {"startsOn": "2026-12-11", "kind": "midseason", "name": "Season 11.5", "seasonNumber": None},
+        ]
+        meta = rankings.extract_meta("<p>In Season 11</p>", index, today=date(2026, 12, 12))
+        self.assertEqual(meta["season"], "Season 11.5")
+        self.assertEqual(meta["seasonStart"], "2026-12-11")
+
+    def test_midseason_nao_rotula_janela_que_nao_a_cobre(self) -> None:
+        index = self._index(
+            "half_season",
+            [{"kind": "half_season", "startsOn": "2026-11-14", "endsOn": None, "name": "Doomsday", "seasonNumber": 11}],
+        )
+        index["cuts"] = [
+            {"startsOn": "2026-11-14", "kind": "season", "name": "Doomsday", "seasonNumber": 11},
+            {"startsOn": "2026-12-11", "kind": "midseason", "name": "Season 11.5", "seasonNumber": None},
+        ]
+        meta = rankings.extract_meta("<p>In Season 11</p>", index, today=date(2026, 12, 12))
+        self.assertEqual(meta["season"], "Season 11")
+
+    def test_range_da_prosa_fecha_a_janela_e_marca_atraso(self) -> None:
+        index = self._index(
+            "half_season",
+            [{"kind": "half_season", "startsOn": "2026-11-14", "endsOn": None, "name": "Doomsday", "seasonNumber": 11}],
+        )
+        html = "<p>Nov 14 to Dec 11. Updated Dec 11, 2026. In Season 11.</p>"
+        meta = rankings.extract_meta(html, index, today=date(2026, 12, 12))
+        self.assertEqual(meta["seasonEnd"], "2026-12-11")
+        self.assertEqual(meta["staleDays"], 1)
+
+    def test_escolhe_a_janela_aberta_mais_recente(self) -> None:
+        index = self._index(
+            "season",
+            [
+                {"kind": "season", "startsOn": "2026-09-12", "endsOn": None, "name": "Antiga", "seasonNumber": 10},
+                {"kind": "season", "startsOn": "2026-11-14", "endsOn": None, "name": "Doomsday", "seasonNumber": 11},
+            ],
+        )
+        resolved = rankings.resolve_current_window(index)
+        self.assertEqual(resolved["window"]["seasonNumber"], 11)
+
+    def test_meta_usa_o_numero_da_janela_e_nao_a_prosa_da_pagina(self) -> None:
+        index = self._index(
+            "half_season",
+            [{"kind": "half_season", "startsOn": "2026-11-14", "endsOn": None, "name": "Doomsday", "seasonNumber": 11}],
+        )
+        html = "<p>In Season 9, the meta changed.</p>"
+        meta = rankings.extract_meta(html, index)
+        self.assertEqual(meta["season"], "Season 11")
+        self.assertEqual(meta["seasonName"], "Doomsday")
+        self.assertEqual(meta["seasonStart"], "2026-11-14")
+        self.assertEqual(meta["windowKind"], "half_season")
+
+
 class UpdateRankingsOutputPathTests(unittest.TestCase):
     def test_external_output_path_does_not_fail_after_writing(self) -> None:
         categories = [
@@ -37,6 +131,7 @@ class UpdateRankingsOutputPathTests(unittest.TestCase):
                 patch.object(rankings, "fetch_html", return_value="fixture html"),
                 patch.object(rankings, "extract_page_payload", return_value="fixture payload"),
                 patch.object(rankings, "extract_hero_rows", return_value=[{"heroId": 1}]),
+                patch.object(rankings, "extract_index", return_value={"windows": []}),
                 patch.object(rankings, "extract_meta", return_value={
                     "season": "Season 10",
                     "scope": "Standard, todos os ranks",

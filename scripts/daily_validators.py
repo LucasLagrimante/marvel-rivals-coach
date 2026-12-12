@@ -200,7 +200,12 @@ def compare_rankings(before: list[dict], after: list[dict]) -> list[dict]:
 
 
 EXPECTED_ROLES = ("vanguard", "duelist", "strategist")
-EXPECTED_ROLE_COUNTS = {"vanguard": 15, "duelist": 28, "strategist": 13}
+# Pisos de sanidade por role: pegam parse truncado/quebrado sem travar o pipeline quando
+# a fonte adiciona herói novo (Dracula em 11/12/2026 ficou fora do tier list por amostra
+# mínima) ou uma role extra (Deadpool ocupa as três categorias). Contagem exata é frágil:
+# ela muda sem mudar código, e scripts/ é somente leitura no ciclo do cron.
+MIN_ROLE_ENTRIES = {"vanguard": 12, "duelist": 20, "strategist": 10}
+TOTAL_ENTRIES_RANGE = (50, 70)
 ROLE_LABELS = {"vanguard": "Vanguarda", "duelist": "Duelista", "strategist": "Estrategista"}
 
 
@@ -214,10 +219,10 @@ def validate_rankings_categories(categories: list[dict], project_root: Path) -> 
     for category in categories:
         role = category["role"]
         entries = category["entries"]
-        expected_count = EXPECTED_ROLE_COUNTS.get(role)
-        if expected_count is not None and len(entries) != expected_count:
+        minimum = MIN_ROLE_ENTRIES.get(role)
+        if minimum is not None and len(entries) < minimum:
             problems.append(
-                f"{ROLE_LABELS.get(role, role)}: esperados {expected_count} herois, recebidos {len(entries)}"
+                f"{ROLE_LABELS.get(role, role)}: esperados pelo menos {minimum} herois, recebidos {len(entries)}"
             )
         if not entries:
             problems.append(f"{ROLE_LABELS.get(role, role)}: categoria vazia")
@@ -261,6 +266,11 @@ def validate_rankings_categories(categories: list[dict], project_root: Path) -> 
                 portrait_path = project_root / "public" / portrait.lstrip("/")
                 if not portrait_path.is_file():
                     problems.append(f"{label}: retrato inexistente ({portrait})")
+
+    total = sum(len(category["entries"]) for category in categories)
+    low, high = TOTAL_ENTRIES_RANGE
+    if not low <= total <= high:
+        problems.append(f"total de entradas {total} fora da faixa de sanidade {low}–{high}")
     return problems
 
 

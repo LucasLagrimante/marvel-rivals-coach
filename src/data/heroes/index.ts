@@ -35,6 +35,7 @@ import { lunaSnow } from './luna-snow'
 import { mantis } from './mantis'
 import { misterFantastic } from './mister-fantastic'
 import { moonKnight } from './moon-knight'
+import { dracula } from './dracula'
 import { nightcrawler } from './nightcrawler'
 import { namor } from './namor'
 import { peniParker } from './peni-parker'
@@ -92,6 +93,7 @@ export const heroes: HeroGuide[] = [
   mantis,
   misterFantastic,
   moonKnight,
+  dracula,
   nightcrawler,
   namor,
   peniParker,

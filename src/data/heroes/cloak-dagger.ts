@@ -20,9 +20,9 @@ export const cloakDagger: HeroGuide = {
     surfaceRgb: '20, 20, 29',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-23',
+  lastVerified: '2026-12-12',
   confidenceSummary:
-    'Revalidado em 23/11/2026 contra a ficha oficial da temporada (window.__HERO_DATA__, variantes Cloak e Dagger) e o balance post Version 20261113 (publicado em 10/11/2026). O patch mudou seis números do kit: Dagger Storm subiu de 12s para 15s de recarga e a autocura caiu de 50/s para 35/s; Darkforce Cloak subiu de 80/s para 85/s; Terror Cape caiu de 1,5s para 1s de blind; as duas veils passaram de 20 m/s para 35 m/s; e cada aliado ou inimigo atingido por veil reduz a recarga do Dagger Storm em 0,6s. O Oblivion Shroud também ganhou knockback nos inimigos atingidos pela veil. A ficha vigente fixa Lightforce Dagger em 18 de dano, 15 de cura por acerto e 20 em área de 8m, Veil of Lightforce em 50 de cura e 20% de healing boost, Dagger Storm em 50/s de cura para aliados com 60 na criação, e Eternal Bond em 250/s de cura e 30/s de dano em trilhas de 4m por 15m. Fica registrado o conflito da ultimate: o balance de 17/04/2026 reduziu a duração de 13s para 11s, mas a ficha vigente marca 13s na variante Adaga e 11s na variante Manto — publicamos os dois valores em vez de escolher um. Team-Ups conferidos no bundle oficial: Oblivion Shroud (The Hood) e Frozen Haven (Luna Snow).',
+    'Revalidado em 23/11/2026 contra a ficha oficial da temporada (window.__HERO_DATA__, variantes Cloak e Dagger) e o balance post Version 20261113 (publicado em 10/11/2026). O patch mudou seis números do kit: Dagger Storm subiu de 12s para 15s de recarga e a autocura caiu de 50/s para 35/s; Darkforce Cloak subiu de 80/s para 85/s; Terror Cape caiu de 1,5s para 1s de blind; as duas veils passaram de 20 m/s para 35 m/s; e cada aliado ou inimigo atingido por veil reduz a recarga do Dagger Storm em 0,6s. O Oblivion Shroud também ganhou knockback nos inimigos atingidos pela veil. A ficha vigente fixa Lightforce Dagger em 18 de dano, 15 de cura por acerto e 20 em área de 8m, Veil of Lightforce em 50 de cura e 20% de healing boost, Dagger Storm em 50/s de cura para aliados com 60 na criação, e Eternal Bond em 250/s de cura e 45/s de dano em trilhas de 4m por 15m. Fica registrado o conflito da ultimate: o balance de 17/04/2026 reduziu a duração de 13s para 11s, mas a ficha vigente marca 13s na variante Adaga e 11s na variante Manto — publicamos os dois valores em vez de escolher um. Team-Ups conferidos no bundle oficial: Oblivion Shroud (The Hood) e Frozen Haven (Luna Snow).',
   coreRead: [
     'A troca de forma recarrega Lightforce Dagger. Esvazie as 12 facas enquanto cura, use [key:Shift] para entrar em Cloak, solte Terror Cape no alvo já focado e volte: você aplica 20% de vulnerabilidade, evita a animação de reload e retoma cura com munição cheia.',
     'Lightforce Dagger ainda procura alvo depois do ricochete. Mire em chão, teto ou parede perto do aliado fora de linha de visão; o impacto cria 20 de cura em área num raio de 8m e permite salvar flanker ou high ground sem se expor no choke.',
@@ -81,7 +81,7 @@ export const cloakDagger: HeroGuide = {
         'Trocar de forma com [key:Shift] é instantâneo e recarrega a primária ao voltar. No PC, muitos mains vinculam a troca ao scroll do mouse para reduzir atraso de mão; no guia, trate isso como ajuste opcional de conforto, não como requisito.',
         'Veil of Lightforce e Terror Cape compartilham 2 cargas com 10s de recarga e 2s de trava curta entre usos; desde o patch 20261113, cada aliado ou inimigo atingido por uma veil reduz a recarga do Dagger Storm em 0,6s. O HUD exibe cooldowns da forma inativa, então dá para monitorar quando Terror Cape estará pronto enquanto ainda joga como Dagger.',
         'A pergunta da fight é: meu time ainda precisa de cura direta agora ou já posso usar Cloak para negar a resposta inimiga? Dagger é a forma padrão; Cloak entra para oportunidade concreta de pick, blind, fase ou counter-ult.',
-        'Eternal Bond exige encontro agrupado: são quatro dashes com trilhas de 250/s de cura para aliados e 30/s de dano em inimigos, raio de 4m e 15m de comprimento, custo de 4500 de energia. As trilhas não empilham no mesmo ponto — espalhe os dashes em diagonal.',
+        'Eternal Bond exige encontro agrupado: são quatro dashes com trilhas de 250/s de cura para aliados e 45/s de dano em inimigos, raio de 4m e 15m de comprimento, custo de 4500 de energia. As trilhas não empilham no mesmo ponto — espalhe os dashes em diagonal.',
       ],
       meter: [
         { label: 'Dagger', value: 'vida e setup' },
@@ -183,7 +183,7 @@ export const cloakDagger: HeroGuide = {
           ability: 'Eternal Bond',
           label: 'trilha de cura, não chase',
           why:
-            'Com 250/s de cura e 30/s de dano, o valor é sustentar área e contestar, não perseguir kill. Espalhe as trilhas e termine em lugar seguro.',
+            'Com 250/s de cura e 45/s de dano (o balance 20261211 subiu o dano de 30/s), o valor é sustentar área e contestar, não perseguir kill. Espalhe as trilhas e termine em lugar seguro.',
           swapWhen:
             'Se Hawkeye, Magneto ou outro burst grande ainda está livre, espere cobertura ou use Dark Teleportation antes/depois; a ultimate ainda pode morrer para dano instantâneo.',
           sourceIds: ['official-cloak-dagger', 'official-cloak-dagger-s75', 'mobalytics-cloak-dagger'],
@@ -295,7 +295,7 @@ export const cloakDagger: HeroGuide = {
       takeaways: [
         'A ficha oficial antiga confirma 275 HP, Darkforce Cloak 80/s, Lightforce Dagger 18 de dano e 16 de cura direta; os números de cura em área e vulnerabilidade foram atualizados por balance post posterior.',
         'Snapshot da ficha registra Terror Cape com 28% de vulnerabilidade e cura em área antiga; o balance 20260911 prevalece: 20% de vulnerabilidade e 20 de cura em área após Lightforce Dagger. Veil mantém 45 de cura + 15% healing boost.',
-        'Confirma Eternal Bond como quatro dashes com trilhas de 250/s de cura, 30/s de dano, raio de 4m, 15m de comprimento e custo 4500.',
+        'Confirma Eternal Bond como quatro dashes com trilhas de 250/s de cura, 45/s de dano, raio de 4m, 15m de comprimento e custo 4500.',
       ],
     },
     {
@@ -543,7 +543,7 @@ export const cloakDagger: HeroGuide = {
       takeaways: [
         'Variante Dagger: Lightforce Dagger com 18 de dano, 15 de cura por acerto e 20 de cura em área de 8m, 12 munições e 2,27 acertos por segundo; Dagger Storm com 50/s para aliados, 60 de cura única na criação, 6s, raio de 5m e 15s de recarga; Veil of Lightforce com 50 de cura, 20% de healing boost por 4s, 35 m/s e 25m, mais a redução de 0,6s no Dagger Storm por alvo atingido.',
         'Variante Cloak: Darkforce Cloak 85/s em 20m; Terror Cape 55 de dano, 1s de blind, 20% de vulnerabilidade por 3s, 35 m/s e 25m; Dark Teleportation 2s de invisibilidade/intangibilidade em raio de 10m com 12s de recarga.',
-        'Eternal Bond: 250/s de cura e 30/s de dano, cilindro de 4m de raio por 15m de comprimento, 4500 de energia; a ficha marca 13s na variante Dagger e 11s na variante Cloak.',
+        'Eternal Bond: 250/s de cura e 45/s de dano, cilindro de 4m de raio por 15m de comprimento, 4500 de energia; a ficha marca 13s na variante Dagger e 11s na variante Cloak.',
       ],
     },
     {

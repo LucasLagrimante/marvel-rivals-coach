@@ -105,6 +105,14 @@
   grid-area: sections;
   display: flex;
   min-width: 0;
+  /* A nav tem width:max-content; sem overflow ela transborda por baixo do campo de
+     busca (que tem fundo opaco) e o item "Rumores" fica coberto em ~1100px. */
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.topbar-sections::-webkit-scrollbar {
+  display: none;
 }
 
 .topbar-center {
@@ -392,13 +400,25 @@ a.meta-pill:hover {
 }
 
 /* ── Ajustes de tela estreita ───────────────────────────── */
+/* Entre 1080px e 1280px a navegação divide a linha com a busca: aperta o campo
+   antes que a coluna das seções fique sem espaço (o overflow acima é a rede). */
+@media (max-width: 1280px) {
+  .topbar-row {
+    column-gap: clamp(8px, 1.2vw, 20px);
+  }
+
+  .topbar .search-trigger {
+    width: clamp(150px, 17vw, 240px);
+  }
+}
+
 @media (max-width: 1180px) {
   .topbar .meta-pill {
     display: none;
   }
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   /* As seções descem para uma segunda linha rolável antes que o topbar aperte. */
   .topbar-row {
     grid-template-columns: auto minmax(0, 1fr);

@@ -6,9 +6,14 @@ const publicAsset = (path: string) => /^https?:\/\//i.test(path) ? path : `${imp
 
 export const rankings: RankingsData = {
   season: 'Season 11',
+  seasonName: 'Doomsday',
+  seasonStart: '2026-11-14',
+  seasonEnd: '2026-12-12',
+  windowKind: 'half_season',
+  staleDays: 0,
   scope: 'Standard, todos os ranks',
   updatedAt: '2026-12-11',
-  fetchedAt: '2026-12-11T11:08:38Z',
+  fetchedAt: '2026-12-12T05:07:14Z',
   source: {
     name: 'Counterwatch',
     url: 'https://www.counterwatch.gg/stats/marvel-rivals/tier-list',

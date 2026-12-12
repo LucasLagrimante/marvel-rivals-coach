@@ -72,7 +72,7 @@ class ValidateRankingsCategoriesTests(unittest.TestCase):
 
         problems = validate_rankings_categories(categories, Path("/unused"))
 
-        self.assertTrue(any("esperados 15 herois" in problem for problem in problems), problems)
+        self.assertTrue(any("esperados pelo menos 12 herois" in problem for problem in problems), problems)
         self.assertTrue(any("guideId ausente" in problem for problem in problems), problems)
 
     def test_rejeita_rating_fora_da_faixa(self) -> None:

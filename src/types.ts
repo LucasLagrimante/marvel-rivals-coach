@@ -204,6 +204,16 @@ export interface RankingCategory {
 
 export interface RankingsData {
   season: string
+  /** Nome oficial da temporada na fonte (ex.: "Doomsday"). */
+  seasonName?: string
+  /** Primeiro dia da janela de dados (ISO, ex.: "2026-11-14"). */
+  seasonStart?: string
+  /** Último dia coberto pela fonte (ISO); vazio quando a janela ainda está aberta. */
+  seasonEnd?: string
+  /** Janela de dados servida pela fonte: patch, half_season ou season. */
+  windowKind?: string
+  /** Dias de atraso quando a fonte ainda não abriu a janela da mid-season. */
+  staleDays?: number
   scope: string
   updatedAt: string
   fetchedAt: string
