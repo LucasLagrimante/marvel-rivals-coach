@@ -135,11 +135,14 @@ Temporada dura ~2 meses (S11 Doomsday em 14/11/2026, S12 em 8/1/2027) e a ficha 
 
 | Evento detectado | Trabalho no ciclo |
 | --- | --- |
-| diff = 0 e nenhum patch novo | só ranking (+ rumores se vencer a semana); responde `[SILENT]`, sem commit |
+| diff = 0, mas há guias divergentes da ficha (backlog) | corrige até **4 guias** por ciclo até zerar a fila |
+| diff = 0 e fila zerada | só ranking (+ rumores se vencer a semana); responde `[SILENT]`, sem commit |
 | 1–4 heróis divergentes | corrige exatamente esses guias |
 | patch/balance novo com 5+ heróis citados | rodada extensa de até **6 guias**, priorizando os citados |
 | herói novo na ficha | guia completo no mesmo ciclo (prioridade absoluta, fora do orçamento) |
 | virada de temporada | rodada de temporada: heróis novos, balance de virada, rótulo do ranking e top-3 de cada role |
+
+**Backlog não espera patch.** Em 12/12/2026 o patch 20261211 deixou 21 guias divergentes; o diff do dump do dia seguinte é zero, mas a fila continua existindo. A comparação é sempre guia × ficha atual, não só dump de ontem × hoje.
 
 - **Critério de seleção — divergência, não patch.** O sinal primário é o guia **divergir da ficha oficial** (vida/escudo, carga, cooldown, alcance, nomes e efeitos de Team-Up, teclas). Um herói pode estar fora do balance post e mesmo assim defasado em dados administrativos: no ciclo de 15/11/2026, Namor, Mister Fantastic e Psylocke não estavam entre os 29 heróis do balance 20261113 e ainda assim tinham vida, cargas e Team-Ups errados.
 - **Como levantar a fila:** `python3 scripts/diff_sheets.py <dump-ontem> <dump-hoje>` compara número, descrição e Team-Up em segundos; divergência = candidato de prioridade máxima. A data de commit (`git log -1 --format=%cs -- src/data/heroes/<slug>.ts`) serve **apenas como desempate** entre guias sem divergência detectada — nunca como critério principal.

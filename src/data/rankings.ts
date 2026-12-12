@@ -12,8 +12,8 @@ export const rankings: RankingsData = {
   windowKind: 'half_season',
   staleDays: 0,
   scope: 'Standard, todos os ranks',
-  updatedAt: '2026-12-11',
-  fetchedAt: '2026-12-12T05:07:14Z',
+  updatedAt: '2026-12-12',
+  fetchedAt: '2026-12-12T05:55:45Z',
   source: {
     name: 'Counterwatch',
     url: 'https://www.counterwatch.gg/stats/marvel-rivals/tier-list',
