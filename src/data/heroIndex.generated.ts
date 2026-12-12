@@ -567,9 +567,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -8,
       "y": -44
     },
-    "lastVerified": "2026-12-08",
+    "lastVerified": "2026-12-12",
     "hook": "Orb Projection é o guia inteiro em uma frase: mire no chão ou na parede atrás do alvo para encurtar a volta da esfera e fazer o mesmo disparo curar/dar dano duas vezes. Se a esfera só acerta na ida, você está jogando metade da personagem fora.",
-    "sourceCount": 17,
+    "sourceCount": 18,
     "nicknames": {
       "strategist": "Âncora de Zona"
     },
@@ -1015,9 +1015,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -13
     },
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-12",
     "hook": "Escudo é rota, não bunker: use Leading Dash para atravessar a linha de frente e chegar ao estrategista; a vitória vem de separar o alvo, não de trocar dano parado.",
-    "sourceCount": 9,
+    "sourceCount": 10,
     "nicknames": {
       "vanguard": "O Primeiro Vingador"
     },
@@ -1068,9 +1068,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -15
     },
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-12",
     "hook": "Sem Hulk, não deixe Dark Magic atingir o teto: Maelstrom limpa o recurso antes do anti-heal; com Gamma Maelstrom, o efeito base remove essa maldição e o buff de 11/09/2026 elimina a queda de dano do campo.",
-    "sourceCount": 15,
+    "sourceCount": 16,
     "nicknames": {
       "vanguard": "O Arquiteto do Choke"
     },
@@ -2163,9 +2163,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-12-12",
     "hook": "Peni não é tanque que absorve dano: ela empilha vida extra em cima da própria base enquanto pisa na Cyber-Web.",
-    "sourceCount": 12,
+    "sourceCount": 13,
     "nicknames": {
       "vanguard": "A guarda que se cura de pé"
     },
@@ -2220,9 +2220,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 22
     },
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-12",
     "hook": "Acumule Sparks no alvo prioritário; detone quando inimigos se aproximarem.",
-    "sourceCount": 10,
+    "sourceCount": 11,
     "nicknames": {
       "duelist": "Sparks em área"
     },
@@ -2646,9 +2646,9 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-12",
     "hook": "Demonic Energy é o recurso central: cada acerto de Accursed Pistols gera +2 de energia, e ao atingir 100 de energia você entra automaticamente no Half-Demon State com rifles de munição infinita e lifesteal. Nunca entre no combate com energia zerada.",
-    "sourceCount": 8,
+    "sourceCount": 9,
     "nicknames": {
       "vanguard": "Senhor do Crime"
     },

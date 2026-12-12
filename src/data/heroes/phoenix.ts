@@ -21,9 +21,9 @@ export const phoenix: HeroGuide = {
     surfaceRgb: '20, 10, 8',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-29',
+  lastVerified: '2026-12-12',
   confidenceSummary:
-    'Revisão em 29/11/2026: a página oficial confirma habilidades e Team-Ups e o bundle confirma opções e textos. O balance post 20261113 reverteu parte do ganho de 20261009 na detonação de Sparks: o dano direto voltou de 45 para 40 e o dano de área de 20 para 15; a onda de Endsong Inferno passou a aplicar 1 Spark em vez de 2, então campo + onda somam 3 Sparks. O nome RMB atual é Telekinesis Burst, mas o texto do Circle of Life ainda chama a habilidade de Psionic Detonation. Telepathic Illusion não tem invulnerabilidade indicada na página. Dados Fandom/Batru de 05/10 são snapshots pré-10.5; a recomendação de Team-Up é tática e não uma conclusão estatística. A leitura de 29/11/2026 acrescentou o SUMMONS\' HEALTH 500 que a ficha imprime na Endsong Inferno (vida da Fênix invocada) e o registro de que a ficha ainda carrega a passiva legada MIND\'S GRACE.',
+    'Revisão em 29/11/2026: a página oficial confirma habilidades e Team-Ups e o bundle confirma opções e textos. O balance post 20261113 reverteu parte do ganho de 20261009 na detonação de Sparks: o dano direto voltou de 45 para 40 e o dano de área de 20 para 15; a onda de Endsong Inferno passou a aplicar 1 Spark em vez de 2, então campo + onda somam 3 Sparks. O nome RMB atual é Telekinesis Burst, mas o texto do Circle of Life ainda chama a habilidade de Psionic Detonation. Telepathic Illusion não tem invulnerabilidade indicada na página. Dados Fandom/Batru de 05/10 são snapshots pré-10.5; a recomendação de Team-Up é tática e não uma conclusão estatística. A leitura de 29/11/2026 acrescentou o SUMMONS\' HEALTH 500 que a ficha imprime na Endsong Inferno (vida da Fênix invocada) e o registro de que a ficha ainda carrega a passiva legada MIND\'S GRACE. O balance post Version 20261211 (08/12) removeu a Healing Reduction do Circle of Life, subiu o primeiro golpe de 15 para 20 e passou a baixar a recarga da habilidade para 8s com Hela no time.',
   coreRead: [
     'Acumule Sparks no alvo prioritário; detone quando inimigos se aproximarem.',
     'Headshot vale 2 Sparks. Com 1 Spark por acerto, o acerto na cabeça dobra a pilha e a explosão chega na metade do tempo.',
@@ -33,10 +33,10 @@ export const phoenix: HeroGuide = {
   ],
   teamUps: {
     summary:
-      'Telekinetic Beatdown oferece entrada e autocura: a tabela oficial lista 55 de dano direto e por ricochete, 50 de cura e até três ricochetes; Rogue amplia para quatro, com 65 de cura e 2 Sparks por acerto. Circle of Life é a opção de controle contra cura alta: 15 no primeiro golpe, 20 nos dois seguintes e Healing Reduction de 40% por 3s; Hela acrescenta 2 Sparks por acerto. Batru é snapshot pré-10.5, não medida de força atual.',
+      'Telekinetic Beatdown oferece entrada e autocura: a tabela oficial lista 55 de dano direto e por ricochete, 50 de cura e até três ricochetes; Rogue amplia para quatro, com 65 de cura e 2 Sparks por acerto. Circle of Life é a opção de controle e dano: 20 no primeiro golpe e 20 nas duas explosões seguintes, stun de 0,3s e recarga de 8s com Hela; a Healing Reduction de 40% por 3s foi removida no balance 20261211 e Hela acrescenta 2 Sparks por acerto. Batru é snapshot pré-10.5, não medida de força atual.',
     recommended: 'Telekinetic Beatdown',
     recommendedReason:
-      'Telekinetic Beatdown fica como padrão provisório: 55 de dano direto e por ricochete, cura 50 e até três ricochetes; Rogue aprimora para quatro ricochetes, cura 65 e 2 Sparks por acerto. Circle of Life troca Telekinesis Burst por três explosões, com stun de 0,3s e Healing Reduction de 40% por 3s; Hela adiciona 2 Sparks por acerto, e a recarga é 10s. Não há comparação pós-10.5 verificada para afirmar superioridade competitiva.',
+      'Telekinetic Beatdown fica como padrão provisório: 55 de dano direto e por ricochete, cura 50 e até três ricochetes; Rogue aprimora para quatro ricochetes, cura 65 e 2 Sparks por acerto. Circle of Life troca Telekinesis Burst por três explosões de 20, com stun de 0,3s; Hela adiciona 2 Sparks por acerto e baixa a recarga de 10s para 8s. A Healing Reduction de 40% por 3s foi removida no balance 20261211. Não há comparação pós-10.5 verificada para afirmar superioridade competitiva.',
     options: [
       {
         name: 'Telekinetic Beatdown',
@@ -60,13 +60,13 @@ export const phoenix: HeroGuide = {
         partnerRole: 'Duelista',
         input: 'RMB',
         baseEffect:
-          'O texto do bundle usa o nome legado "Psionic Detonation"; a página oficial atual chama a habilidade de Telekinesis Burst. Circle of Life substitui esse slot por Phoenix Netherfire, que aplica uma Telekinetic Mark no local mirado. Ao acertar, dispara uma explosão pequena que atordoa, seguida de duas maiores que aplicam Healing Reduction; cada explosão aplica Sparks.',
+          'O texto do bundle usa o nome legado "Psionic Detonation"; a página oficial atual chama a habilidade de Telekinesis Burst. Circle of Life substitui esse slot por Phoenix Netherfire, que aplica uma Telekinetic Mark no local mirado. Ao acertar, dispara uma explosão pequena que atordoa, seguida de duas maiores; cada explosão aplica Sparks. A Healing Reduction que a sequência aplicava foi removida no balance 20261211.',
         enhancedEffect:
           'Ao formar dupla com Hela, cada explosão da sequência aplica múltiplas pilhas de Sparks nos inimigos atingidos.',
         bestFor:
-          'Escolha contra cura alta: o perfil oficial lista 15 de dano no primeiro golpe, 20 nos dois seguintes, stun de 0,3s e Healing Reduction de 40% por 3s; a recarga é 10s. Com Hela, a página lista 2 Sparks por acerto. Prefira Beatdown se entrada e autocura forem mais valiosas.',
+          'Escolha quando controle e dano em área valem mais que a entrada do Beatdown: a ficha lista 20 de dano em cada uma das três explosões (o primeiro golpe subiu de 15 para 20 no balance 20261211) e stun de 0,3s; a recarga cai de 10s para 8s com Hela, que também acrescenta 2 Sparks por acerto. A Healing Reduction de 40% por 3s deixou de existir. Prefira Beatdown se entrada e autocura forem mais valiosas.',
         easySetup:
-          'O efeito base de três explosões, stun e Healing Reduction funciona sem Hela. Com Hela, a página oficial detalha 2 Sparks por acerto; o bundle descreve isso como múltiplas pilhas.',
+          'O efeito base de três explosões e stun funciona sem Hela; a redução de cura não existe mais desde o balance 20261211. Com Hela, a página oficial detalha 2 Sparks por acerto; o bundle descreve isso como múltiplas pilhas.',
         iconUrl: publicAsset('teamups/phoenix-circle-of-life-icon.png'),
         partnerPortraitUrl: publicAsset('teamups/phoenix-circle-of-life-partner.png'),
       },
@@ -190,7 +190,7 @@ export const phoenix: HeroGuide = {
       ],
       adaptations: [
         'Inimigos com vida bônus e escudo (Venom, Adam Warlock, Capitão América, a ult da Storm, Doctor Strange com o escudo de barreira): Endsong Inferno não é ultimate de dano aqui, é remoção de defesa. Use antes que o inimigo entre em sustain.',
-        'Composição com cura pesada (Adam Warlock, Luna Snow, Mantis, Capitão América com a flag): Circle of Life troca Telekinesis Burst por Healing Reduction de 40% por 3s; com Hela, cada acerto da sequência aplica 2 Sparks.',
+        'Composição com cura pesada (Adam Warlock, Luna Snow, Mantis, Capitão América com a flag): Circle of Life troca Telekinesis Burst por três explosões de 20 com stun de 0,3s e, com Hela, recarga de 8s e 2 Sparks por acerto. A redução de cura foi removida no balance 20261211, então contra cura alta o valor agora é o stun — não conte mais com o debuff.',
         'Voadores e alvos muito móveis: a duração da Spark não foi confirmada nesta revisão. O primeiro golpe da Telekinesis Burst atordoa por 0,3s, criando uma janela para atirar.',
         'Alvo escondido atrás de tanque (Doutor Estranho com escudo, Invisible Woman, Groot com parede): Cosmic Flames é hitscan e atravessa, mas a explosão de 4m não atravessa o muro do Groot. Um muro entre você e o alvo custa a explosão inteira.',
         'Mapa aberto e centro de ponto largo: a Phoenix perde o teto sem agrupamento. Nesses mapas ela vira poking de 65 por tiro com queda a partir de 10m, e vale trocar por um Duelist de alcance que não dependa de pilha.',
@@ -270,6 +270,7 @@ export const phoenix: HeroGuide = {
       evidence: [
         'balance-20261009',
         'balance-20261113',
+        'balance-20261211-phx',
         'official-phoenix-page',
         'teamup-bundle',
         'fandom-phoenix',
@@ -310,6 +311,19 @@ export const phoenix: HeroGuide = {
       ],
     },
     {
+      id: 'balance-20261211-phx',
+      kind: 'official',
+      title: 'Marvel Rivals Version 20261211 Balance Post — Phoenix',
+      url: 'https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html',
+      author: 'NetEase Games',
+      published: '2026-12-08 (patch efetivo em 2026-12-11)',
+      confidence: 'alta',
+      takeaways: [
+        'Circle of Life com Hela: removeu a Healing Reduction aplicada aos inimigos e subiu o dano do primeiro golpe de 15 para 20.',
+        'Novo efeito: com Hela no time, a recarga do Phoenix Netherfire (o Telekinesis Burst substituído) cai de 10s para 8s.',
+      ],
+    },
+    {
       id: 'official-phoenix-page',
       kind: 'official',
       title: 'Phoenix — página oficial de habilidades',
@@ -324,7 +338,7 @@ export const phoenix: HeroGuide = {
         'Dark Ascent: recarga de 1s, aumento de movimento de 50%, reserva de 1200, consumo de 400/s e regeneração de 120/s.',
         'Endsong Inferno: custo de 3100, impacto de 150 e onda de 50; quando campo e onda acertam o mesmo inimigo, aplicam 3 Sparks no total (2 do campo, 1 da onda, após o patch 20261113). Remove invocações, escudos e vida bônus; autocura listada de 250, sem janela especificada; a ficha também lista SUMMONS\' HEALTH 500, a vida da Fênix invocada, e não publica a duração máxima do voo.',
         'A ficha ainda carrega MIND\'S GRACE como passiva (TEAM-UP BONUS de 10% de dano, texto sobre imbuir o Wolverine com a Força Fênix): é resíduo de temporada anterior, fora das duas opções do bundle vigente (Circle of Life e Telekinetic Beatdown).',
-        'Circle of Life: recarga 10s, dano de 15 no primeiro golpe e 20 nos dois seguintes, stun de 0,3s e Healing Reduction de 40% por 3s; com Hela, 2 Sparks por acerto.',
+        'Circle of Life: dano de 20 nas três explosões (o primeiro golpe subiu de 15 para 20 no balance 20261211) e stun de 0,3s; a recarga é 10s e cai para 8s com Hela, que acrescenta 2 Sparks por acerto. A Healing Reduction de 40% por 3s saiu no mesmo patch.',
         'Telekinetic Beatdown: recarga 10s, 55 de dano direto e por ricochete, detecção em 8m, cura 50 e até 3 ricochetes; com Rogue, 2 Sparks por acerto, até 4 ricochetes e cura 65.',
       ],
     },
@@ -377,6 +391,7 @@ export const phoenix: HeroGuide = {
         'Texto-base do Telekinetic Beatdown: "Fire a telekinetic shockwave forward. If it lands, the Phoenix Force rushes the enemy and delivers a powerful punch. If there are other targets nearby, the Phoenix Force rapidly blinks between them to strike them as well, inflicting Sparks on each victim while healing Phoenix."',
         'Aprimoramento do Telekinetic Beatdown: "When teaming up with Rogue, the width of the telekinetic shockwave expands, and the Phoenix Force\'s target detection range is increased."',
         'Os 4 PNGs dos dois Team-Ups já estavam no disco com magic bytes válidos; nenhuma reordenação entre as duas opções foi necessária.',
+        'Texto do Circle of Life conferido na ficha em 12/12/2026: o efeito não aplica mais Healing Reduction (removida no balance 20261211) e a recarga com Hela caiu de 10s para 8s.',
       ],
     },
     {
@@ -444,7 +459,7 @@ export const phoenix: HeroGuide = {
     },
   ],
   sourceCoverage: [
-    { kind: 'official', label: 'Oficial', count: 4, status: 'Página atual de habilidades e Team-Ups, balance posts de 20261009 e 20261113 e bundle vivo; a página fornece números que o texto do bundle não detalha' },
+    { kind: 'official', label: 'Oficial', count: 5, status: 'Página atual de habilidades e Team-Ups, balance posts de 20261009, 20261113 e 20261211 (que removeu a Healing Reduction do Circle of Life) e bundle vivo; a página fornece números que o texto do bundle não detalha' },
     { kind: 'database', label: 'Wiki e base de dados', count: 3, status: 'Fandom e wiki.gg são snapshots de habilidades pré-10.5; Batru traz métricas históricas pré-patch, não recomendação atual' },
     { kind: 'guide', label: 'Guias escritos', count: 2, status: 'Guias pré-patch: táticas conservadas apenas quando não dependem de número; coaching atualizado pós-10.5 pendente' },
     { kind: 'forum', label: 'Fórum e comunidade', count: 1, status: 'um snippet de busca, sem leitura integral e sem data exibida' },

@@ -29,12 +29,12 @@ export const invisibleWoman: HeroGuide = {
     surfaceRgb: '7, 19, 27',
   },
   roles: ['strategist'],
-  lastVerified: '2026-12-08',
+  lastVerified: '2026-12-12',
   confidenceSummary:
-    'Force Physics continua em 50 de dano e empurrão de 10m segundo o balance post de 15/05/2026. O balance post oficial de 11/09 reduziu a cura de retorno de Orb Projection de 45 para 40 e deu a Veiled Step uma janela inicial de 1s em que dano não quebra stealth; o patch de 29/10 corrigiu o bug que deixava outras habilidades manterem stealth após Veiled Step. Esses posts prevalecem sobre a ficha estática e relatos comunitários antigos. Revisão de 22/11/2026 contra a ficha oficial e o balance 20261113: Veiled Step agora tem 8s de recarga (era 6s), o slow do Psionic Vortex caiu para 40% no centro e subiu para 20% na borda (era 50%/0%), a cura de saída da Orb Projection é 50 (não 45), o Guardian Shield cura Sue em 20/s (não 15/s) e a Invisible Boundary cura 200/s com custo de 4300 de energia (não 180/s e 4500). Team-Ups e nomes conferidos no bundle oficial vivo em 02/11/2026. Releitura da ficha em 08/12/2026: o dano do campo do Psionic Vortex caiu de 35/s para 25/s, confirmado no __HERO_DATA__ por HTTP direto; o patch 20261203 nao cita a Mulher Invisivel, entao o valor entra pela ficha vigente, nao por balance post.',
+    'Force Physics continua em 50 de dano e empurrão de 10m segundo o balance post de 15/05/2026. O balance post oficial de 11/09 reduziu a cura de retorno de Orb Projection de 45 para 40 e deu a Veiled Step uma janela inicial de 1s em que dano não quebra stealth; o patch de 29/10 corrigiu o bug que deixava outras habilidades manterem stealth após Veiled Step. Esses posts prevalecem sobre a ficha estática e relatos comunitários antigos. Revisão de 22/11/2026 contra a ficha oficial e o balance 20261113: Veiled Step agora tem 8s de recarga (era 6s), o slow do Psionic Vortex caiu para 40% no centro e subiu para 20% na borda (era 50%/0%), a cura de saída da Orb Projection é 50 (não 45), o Guardian Shield cura Sue em 20/s (não 15/s) e a Invisible Boundary cura 200/s com custo de 4300 de energia (não 180/s e 4500). Team-Ups e nomes conferidos no bundle oficial vivo em 02/11/2026. Releitura da ficha em 08/12/2026: o dano do campo do Psionic Vortex caiu de 35/s para 25/s, confirmado no __HERO_DATA__ por HTTP direto; o patch 20261203 nao cita a Mulher Invisivel, entao o valor entra pela ficha vigente, nao por balance post. O balance post Version 20261211 (08/12) nerfou os escudos: Guardian Shield de 200 para 150, recuperacao de 34 para 30/s e cooldown apos destruicao de 6s para 5s; o Flame Shield do United Siblings caiu de 300 para 225, com o aprimorado indo de 400 para 300, e o boost de projeteis de 20% para 12%; o First Family encurtou a reentrada em stealth de 1s para 0,6s.',
   coreRead: [
     'Orb Projection é o guia inteiro em uma frase: mire no chão ou na parede atrás do alvo para encurtar a volta da esfera e fazer o mesmo disparo curar/dar dano duas vezes. Se a esfera só acerta na ida, você está jogando metade da personagem fora.',
-    'Guardian Shield não é escudo de pânico. Reposicione em quem está abrindo ângulo, use a parede para cortar linha de cura inimiga e pressione [key:F] antes de quebrar; escudo recolhido volta a regenerar, escudo destruído vira 6s sem o seu melhor botão de tempo.',
+    'Guardian Shield não é escudo de pânico. Reposicione em quem está abrindo ângulo, use a parede para cortar linha de cura inimiga e pressione [key:F] antes de quebrar; escudo recolhido volta a regenerar, escudo destruído vira 5s sem o seu melhor botão de tempo.',
     'Psionic Vortex ([key:Shift]) é o macete anti-voador e anti-dive: detone no pé de Iron Man, Storm ou Star-Lord para derrubá-los, ou no caminho de Wolverine/Spider-Man para cancelar a entrada antes que seu suporte morra.',
     'Force Physics ([key:E]) agora vale menos por dano e mais por geometria. Depois de ativar, [key:LMB] empurra e [key:RMB] puxa; use quando o alvo pula, cai ou inicia dash, porque a comunidade reporta deslocamento muito maior em alvos no ar.',
     'Invisible Boundary ([key:Q]) é contra-ult e reset de fight, não invulnerabilidade. Solte depois que o inimigo comprometer recursos, no objetivo ou sobre o time agrupado; aliados dentro ainda tomam dano se o inimigo entrar ou usar área suficiente.',
@@ -52,9 +52,9 @@ export const invisibleWoman: HeroGuide = {
         partnerRole: 'Duelista',
         input: 'RMB',
         baseEffect:
-          'Gera um Flame Shield em um aliado: bloqueia dano, fornece cura contínua a todos ao redor, dá Damage Boost aos projéteis aliados disparados através dele e aplica Slow nos inimigos que o atravessam. O escudo base vale 300 e o Damage Boost aos projéteis que o atravessam é de 20%.',
+          'Gera um Flame Shield em um aliado: bloqueia dano, fornece cura contínua a todos ao redor, dá Damage Boost aos projéteis aliados disparados através dele e aplica Slow nos inimigos que o atravessam. O escudo base vale 225 e o Damage Boost aos projéteis que o atravessam é de 12%, valores do balance 20261211.',
         enhancedEffect:
-          'Com a Tocha Humana no time, o Flame Shield ganha raio maior e sobe de 300 para 400 de escudo.',
+          'Com a Tocha Humana no time, o Flame Shield ganha raio maior e sobe de 225 para 300 de escudo (eram 300/400 antes do balance 20261211).',
         bestFor:
           'Padrão no geral: proteger dive e frontline, amplificar o dano do time em choke e cortar a aproximação inimiga.',
         easySetup:
@@ -70,7 +70,7 @@ export const invisibleWoman: HeroGuide = {
         baseEffect:
           'A Mulher Invisível e os aliados ao redor entram em estado Invisível, ganhando cura e Speed Boost. O efeito termina ao tomar dano ou quando a duração expira; ficar fora de combate por um período reinicia o estado. São 20s de recarga, 4s de duração, cura de 25/s e +1,2 m/s de velocidade.',
         enhancedEffect:
-          'Com o Sr. Fantástico no time, a duração sobe de 4s para 6s e o Speed Boost de 1,2 m/s para 1,8 m/s, com a cura mantida em 25/s.',
+          'Com o Sr. Fantástico no time, a duração sobe de 4s para 6s e o Speed Boost de 1,2 m/s para 1,8 m/s, com a cura mantida em 25/s; a reentrada em stealth depois de quebrar a invisibilidade cai de 1s para 0,6s.',
         bestFor:
           'Reposicionamento coletivo: engajar e desengajar, atravessar choke sob fogo e salvar aliados de foco concentrado.',
         easySetup:
@@ -102,7 +102,7 @@ export const invisibleWoman: HeroGuide = {
       input: 'RMB/F/Shift/E',
       heading: 'Prepare a defesa antes do dive fechar a distância',
       facts: [
-        'Guardian Shield tem 200 HP, cura aliados em 50/s e Sue em 20/s; inimigos que atravessam sofrem slow de 35% por 3s. Reprojete antes de quebrar; recolher com [key:F] inicia recuperação de 34 HP/s, enquanto a destruição gera 6s de cooldown.',
+        'Guardian Shield tem 150 HP (era 200 até o balance 20261211), cura aliados em 50/s e Sue em 20/s; inimigos que atravessam sofrem slow de 35% por 3s. Reprojete antes de quebrar; recolher com [key:F] inicia recuperação de 30 HP/s, enquanto a destruição gera 5s de cooldown.',
         'Psionic Vortex cria campo de 5m por 4s, causa 25/s e desacelera 40% no centro e 20% na borda; detone manualmente sob fliers ou na rota de dive. Force Physics alcança 35m, tem 10s de cooldown, 50 de dano, empurrão de 10m e puxão de 7m — priorize deslocar/cancelar, não causar burst.',
         'Covert Advance ativa stealth após alguns segundos fora de combate e cura 30/s; Veiled Step é o salto duplo de 8s que inicia stealth. Atacar ou usar outra habilidade encerra o stealth; após Veiled Step, o patch 29/10 corrigiu o bug que impedia essa quebra. Dano não quebra stealth durante o primeiro segundo após Veiled Step, pelo ajuste de 11/09.',
         'Relatos antigos dizem que recarregar ou recolher Guardian Shield mantém Sue invisível; a exceção do recolhimento não foi revalidada depois da correção oficial. Não planeje a rotação contando com esse comportamento.',
@@ -121,7 +121,7 @@ export const invisibleWoman: HeroGuide = {
         'Escolha quando seu time joga agrupado, tem Vanguard que quer ocupar choke ou precisa de resposta a dive, fliers e ultimates de auto-target. Evite se o time aliado insiste em jogar aberto em três ângulos sem cruzar suas linhas de Orb Projection.',
       playstyle: [
         'A Mulher Invisível é suporte de linha, não healer de tela cheia. O ponto ideal é ficar perto o suficiente da frontline para que Orb Projection atravesse aliados e inimigos no mesmo corredor, mas longe o suficiente para Veiled Step continuar sendo escape real. Se você está curando apenas um aliado por disparo, reposicione antes de culpar a mira.',
-        'O primeiro botão que muda a luta é Guardian Shield. Coloque no aliado que vai receber foco ou que está criando off-angle, mas não abandone o escudo até quebrar. Reprojetar e recolher são parte da rotação. Escudo quebrado cria 6s de janela para o inimigo entrar; escudo recolhido mantém tempo e ainda permite usar [key:F] como autoproteção se nenhum escudo estiver no campo.',
+        'O primeiro botão que muda a luta é Guardian Shield. Coloque no aliado que vai receber foco ou que está criando off-angle, mas não abandone o escudo até quebrar. Reprojetar e recolher são parte da rotação. Escudo quebrado cria 5s de janela para o inimigo entrar; escudo recolhido mantém tempo e ainda permite usar [key:F] como autoproteção se nenhum escudo estiver no campo.',
         'A ameaça da Sue não vem de matar sozinha, vem de negar o caminho certo do inimigo. Psionic Vortex impede voadores e divers de executarem a rota planejada; Force Physics decide se o inimigo sai da fight ou entra no seu time sem recursos. Após o nerf de 15/05/2026, trate [key:E] como deslocamento de 50 de dano, não como burst.',
         'Invisible Boundary deve ser guardado para fight que já começou. Soltar cedo demais dá tempo para o inimigo esperar fora do campo. Soltar tarde demais deixa um aliado morrer antes dos 200/s de cura valerem. A janela ideal é depois da ultimate ou dive inimiga ser comprometida, quando todos precisam continuar no objetivo e o campo força o inimigo a entrar no seu território.',
       ],
@@ -145,7 +145,7 @@ export const invisibleWoman: HeroGuide = {
           input: 'RMB/F',
           ability: 'Guardian Shield',
           label: 'Escudo móvel, cura e corte de linha',
-          why: 'O valor está em manter o escudo vivo: 200 HP, cura 50/s para aliados, 20/s para Sue e slow de 35% por 3s em quem atravessa. Reposicione para aliado em off-angle ou use [key:F] antes de quebrar para recuperar valor.',
+          why: 'O valor está em manter o escudo vivo: 150 HP (200 até o balance 20261211), cura 50/s para aliados, 20/s para Sue e slow de 35% por 3s em quem atravessa. Reposicione para aliado em off-angle ou use [key:F] antes de quebrar para recuperar valor.',
           swapWhen: 'Se o inimigo está prestes a usar burst em um alvo específico, aceite deixar quebrar para salvar esse alvo; fora disso, recolha antes da destruição.',
           sourceIds: ['official-invisible-woman', 'fandom-invisible-woman', 'aimlabs-invisible-woman', 'reddit-advice-iw'],
         },
@@ -275,7 +275,7 @@ export const invisibleWoman: HeroGuide = {
       ],
       mistakes: [
         'Jogar como sniper de cura. Orb Projection tem valor máximo quando atravessa vários corpos; ficar longe demais transforma Sue em suporte de tiro único com alcance desperdiçado.',
-        'Deixar Guardian Shield quebrar em toda fight. Se o escudo morre, você perde reprojeção, cura e ferramenta de slow por 6s; recolher cedo é melhor que esperar o inimigo decidir por você.',
+        'Deixar Guardian Shield quebrar em toda fight. Se o escudo morre, você perde reprojeção, cura e ferramenta de slow por 5s; recolher cedo é melhor que esperar o inimigo decidir por você.',
         'Usar Force Physics como botão de dano. Depois do nerf da Temporada 8, 50 de dano não justifica gastar [key:E]; use para mapa, cancelamento, peel ou pick confirmado.',
         'Abrir Invisible Boundary antes da luta. O inimigo só espera do lado de fora. O campo ganha fight quando o adversário já está comprometido e precisa atravessar sua zona para continuar.',
         'Entrar em Veiled Step e tentar continuar a rotação com outras habilidades: desde a correção de 29/10, essas ações encerram o stealth. Prepare escudo e munição enquanto ainda está visível; use a janela para reposicionar e retome a rotação depois.',
@@ -285,6 +285,7 @@ export const invisibleWoman: HeroGuide = {
         'official-season8-balance',
         'official-20260911-iw-balance',
         'official-20261029-iw-fix',
+        'balance-20261211-iw',
         'fandom-invisible-woman',
         'aimlabs-invisible-woman',
         'reddit-tech-iw',
@@ -303,7 +304,7 @@ export const invisibleWoman: HeroGuide = {
       takeaways: [
         'Role oficial: Strategist; HP 275; velocidade 6 m/s.',
         'Orb Projection: [key:LMB], 30 de dano na ida, 15 na volta, cura 50/40, 0,5s por disparo, 150 m/s, 35m, 10 munições, sem crítico.',
-        'Guardian Shield: [key:RMB], cura 50/s para aliados e 20/s para Sue, raio 3m, slow 35% por 3s, 200 HP, recuperação 34/s e 6s de cooldown se destruído.',
+        'Guardian Shield: [key:RMB], cura 50/s para aliados e 20/s para Sue, raio 3m, slow 35% por 3s, 150 HP, recuperação 30/s e 5s de cooldown se destruído — valores do balance 20261211 confirmados na ficha relida em 12/12/2026.',
         'Psionic Vortex: [key:Shift], campo de 5m por 4s, 25/s na leitura de 08/12/2026 (a página de 2025 imprimia 35/s), 80 m/s, slow de 40% no centro e 20% na borda, 12s de cooldown.',
         'Invisible Boundary: [key:Q], 200/s, 8s, 10m de raio, 40m de altura, slow de passagem 55% por 1s, slow interno de 20%, custo 4300.',
       ],
@@ -343,7 +344,7 @@ export const invisibleWoman: HeroGuide = {
       takeaways: [
         'Confirma a função de Strategist, 275 HP, dificuldade 4/5 e lançamento na Season 1: Eternal Night Falls; para dados alterados depois, prevalecem os balance posts oficiais.',
         'A ficha estática lista Orb Projection com dano 30/15 e valores antigos de cura; o balance post oficial de 11/09/2026 prevalece para a cura de retorno, agora 40.',
-        'Lista Guardian Shield com 200 HP, cura 50/s para aliados, 20/s para Sue, recuperação 34/s e slow de 35% por 3s.',
+        'Lista Guardian Shield com 200 HP, cura 50/s para aliados, 20/s para Sue, recuperação 34/s e slow de 35% por 3s — números anteriores ao balance 20261211, que fixou 150 HP, 30/s e 5s de cooldown.',
         'Registra que Covert Advance cura 30/s durante invisibilidade e que Veiled Step tem cooldown de 8s.',
         'Observação: a seção de habilidade ainda mostra Force Physics com 55 de dano/12m, mas a própria página de balance changes e o post oficial da Season 8 atualizam esse valor para 50/10m.',
       ],
@@ -528,13 +529,27 @@ export const invisibleWoman: HeroGuide = {
         'Psionic Vortex: o slow no centro caiu de 50% para 40% e o da borda subiu de 0% para 20%.',
       ],
     },
+    {
+      id: 'balance-20261211-iw',
+      kind: 'official',
+      title: 'Marvel Rivals Version 20261211 Balance Post — Invisible Woman',
+      url: 'https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html',
+      author: 'Marvel Rivals / NetEase',
+      published: '2026-12-08 (patch efetivo em 2026-12-11)',
+      confidence: 'alta',
+      takeaways: [
+        'Guardian Shield: valor de 200 para 150, recuperação de 34/s para 30/s e cooldown após destruição de 6s para 5s.',
+        'United Siblings (Tocha Humana): Flame Shield cai de 300 para 225 e o aprimorado de 400 para 300; o boost de dano dos projéteis que atravessam cai de 20% para 12%; o cooldown após destruição também vai para 5s.',
+        'First Family (Sr. Fantástico): a espera para reentrar em stealth depois de quebrar a invisibilidade cai de 1s para 0,6s.',
+      ],
+    },
   ],
   sourceCoverage: [
     {
       kind: 'official',
       label: 'Oficial',
-      count: 7,
-      status: 'Página oficial, balance posts de 15/05, 11/09, 29/10 e 13/11, além do bundle de Team-Up vivo e da ficha oficial lida em 22/11/2026; cura de retorno, regra de stealth, cooldown do Veiled Step e slow do Psionic Vortex atualizados.',
+      count: 8,
+      status: 'Página oficial, balance posts de 15/05, 11/09, 29/10, 13/11 e 20261211 (que nerfou os dois escudos), além do bundle de Team-Up vivo e da ficha oficial relida em 12/12/2026; cura de retorno, regra de stealth, cooldown do Veiled Step, slow do Psionic Vortex e valores de escudo atualizados.',
     },
     {
       kind: 'database',

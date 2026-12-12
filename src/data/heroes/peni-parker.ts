@@ -21,12 +21,12 @@ export const peniParker: HeroGuide = {
     surfaceRgb: '13, 10, 28',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-11-26',
+  lastVerified: '2026-12-12',
   confidenceSummary:
-    'A vida de 650 e a role de Vanguard vieram da wiki.gg, da Liquipedia e da base marvelrivals.gg, que concordam entre si, e o patchdelta explica a origem do número: 650 para 750 em 11/04/2025, de volta a 700 em 12/12/2025 e 650 em 17/04/2026, sem alteração posterior. Os números de habilidade vieram da base marvelrivals.gg, que já reflects o balance de 11/09/2026, e foram cruzados com a página de balance changes do Fandom e com o patchdelta: o Cyber-Web Cluster está com 4 disparos por segundo e 150 m/s porque o intervalo caiu de 0,3s para 0,25s e a velocidade do projétil subiu de 120 para 150 m/s no mesmo patch; a wiki.gg ainda imprime os 3,33 por segundo e os 120 m/s pré-patch. Três divergências ficaram registradas em vez de escondidas. O Cyber-Web Snare aparece como imobilização direta de 0,7s na wiki.gg e na Liquipedia, mas desde 07/08/2026 ele virou habilidade de 2 cargas que aplica Web-Tracer de 5s com lentidão de 30% por 1s, e a imobilização de 0,7s só acontece quando o inimigo já marcado é atingido de novo; mantido o valor pós-patch. O teto de vida extra da Cyber-Web aparece como 200 em parte da documentação e como 150 em outra, porque subiu de 150 para 200 em 17/04/2026 e voltou para 150 em 07/08/2026; mantido 150. A lista de Team-Up da wiki.gg e da Liquipedia ainda traz o Armor Explosion com o Venom, que é da temporada anterior e não existe no bundle atual. A leitura de número de meta vem do Counterwatch e da base marvelrivals.gg, e elas discordam entre si na janela: o Counterwatch marca 57,2% de win rate em 49.313 partidas e a página de herói do mesmo site marca 55,6% em 62.988 partidas com dados de 02/09/2026; os dois números foram declarados e nenhum foi tratado como fonte primária. O Counterwatch é o único lugar que traz taxa de escolha e tier, e ele a coloca como Vanguard tier S, o que é o dado usado no texto. O balance da Season 11 (10/11/2026) traz dois ajustes finos: a explosão do Cyber-Web Cluster cai de 15 para 12 e o atraso de detonação da Arachno-Mine após o gatilho sobe de 0,6s para 0,7s, o que torna a mina um pouco mais fácil de destruir antes de explodir. A ficha oficial foi relida em 26/11/2026 e fechou os números das duas estruturas: o Bionic Spider-Nest base tem 350 de vida, 15 s de recarga, raio de 12 m e 2 Spider-Drones a cada 3 s com 40 de dano cada; o Armored Spider-Nest do Team-Up com Rocket tem 250 de vida, 30 s de recarga, 2 drones a cada 3 s e um Armor Pack a cada 3 s com 50 de vida bônus.',
+    'A vida de 650 e a role de Vanguard vieram da wiki.gg, da Liquipedia e da base marvelrivals.gg, que concordam entre si, e o patchdelta explica a origem do número: 650 para 750 em 11/04/2025, de volta a 700 em 12/12/2025 e 650 em 17/04/2026, sem alteração posterior. Os números de habilidade vieram da base marvelrivals.gg, que já reflects o balance de 11/09/2026, e foram cruzados com a página de balance changes do Fandom e com o patchdelta: o Cyber-Web Cluster está com 4 disparos por segundo e 150 m/s porque o intervalo caiu de 0,3s para 0,25s e a velocidade do projétil subiu de 120 para 150 m/s no mesmo patch; a wiki.gg ainda imprime os 3,33 por segundo e os 120 m/s pré-patch. Três divergências ficaram registradas em vez de escondidas. O Cyber-Web Snare aparece como imobilização direta de 0,7s na wiki.gg e na Liquipedia, mas desde 07/08/2026 ele virou habilidade de 2 cargas que aplica Web-Tracer de 5s com lentidão de 30% por 1s, e a imobilização de 0,7s só acontece quando o inimigo já marcado é atingido de novo; mantido o valor pós-patch. O teto de vida extra da Cyber-Web aparece como 200 em parte da documentação e como 150 em outra, porque subiu de 150 para 200 em 17/04/2026 e voltou para 150 em 07/08/2026; mantido 150. A lista de Team-Up da wiki.gg e da Liquipedia ainda traz o Armor Explosion com o Venom, que é da temporada anterior e não existe no bundle atual. A leitura de número de meta vem do Counterwatch e da base marvelrivals.gg, e elas discordam entre si na janela: o Counterwatch marca 57,2% de win rate em 49.313 partidas e a página de herói do mesmo site marca 55,6% em 62.988 partidas com dados de 02/09/2026; os dois números foram declarados e nenhum foi tratado como fonte primária. O Counterwatch é o único lugar que traz taxa de escolha e tier, e ele a coloca como Vanguard tier S, o que é o dado usado no texto. O balance da Season 11 (10/11/2026) traz dois ajustes finos: a explosão do Cyber-Web Cluster cai de 15 para 12 e o atraso de detonação da Arachno-Mine após o gatilho sobe de 0,6s para 0,7s, o que torna a mina um pouco mais fácil de destruir antes de explodir. A ficha oficial foi relida em 26/11/2026 e fechou os números das duas estruturas: o Bionic Spider-Nest base tem 350 de vida, 15 s de recarga, raio de 12 m e 2 Spider-Drones a cada 3 s com 40 de dano cada; o Armored Spider-Nest do Team-Up com Rocket tem 250 de vida, 30 s de recarga, 2 drones a cada 3 s e um Armor Pack a cada 3 s com 50 de vida bônus. O balance post Version 20261211 (08/12) mudou o herói: o Bionic Spider-Nest caiu de 350 para 300 de vida, o Armored Spider-Nest do Rocket caiu de 250 para 200 e a Cyber-Web deixou de dar cura e velocidade aos aliados — os 25/s e o teto de 150 agora valem só para a própria Peni.',
   coreRead: [
     'Peni não é tanque que absorve dano: ela empilha vida extra em cima da própria base enquanto pisa na Cyber-Web.',
-    'A Cyber-Web não é área de controle, é fábrica de vida. Quem fica dentro dela não precisa de curandeiro.',
+    'A Cyber-Web não é área de controle, é fábrica de vida — mas desde o balance 20261211 ela só cura a própria Peni: aliados não recebem mais cura nem velocidade.',
     'O Bionic Spider-Nest pode ser destruído por você mesmo: apertar de novo derruba o ninho e devolve a recarga quase na hora.',
     'A Arachno-Mine sobre uma Cyber-Web fica indestrutível, mas desde a Season 11 leva 0,7s para detonar depois do gatilho: a armadilha é o tempo, não o dano.' ,
   ],
@@ -43,7 +43,7 @@ export const peniParker: HeroGuide = {
         partnerRole: 'Strategist',
         input: 'C',
         baseEffect:
-          'Coloca um Armored Spider-Nest (250 de vida, 30 s de recarga) que solta 2 Spider-Drones a cada 3 s — 40 de dano cada, em explosão de 1 m — e um Armor Pack a cada 3 s, cada um dando 50 de vida bônus a quem pegar.',
+          'Coloca um Armored Spider-Nest (200 de vida desde o balance 20261211, 30 s de recarga) que solta 2 Spider-Drones a cada 3 s — 40 de dano cada, em explosão de 1 m — e um Armor Pack a cada 3 s, cada um dando 50 de vida bônus a quem pegar.',
         enhancedEffect:
           'Com Rocket Raccoon no time, o Armored Spider-Nest regenera a própria vida passivamente. Além disso, o B.R.B. do Rocket passa a gerar Cyber-Webs e a criar tanto Spider-Drones quanto Arachno-Mines.',
         bestFor:
@@ -80,7 +80,7 @@ export const peniParker: HeroGuide = {
       facts: [
         'Dentro da Cyber-Web a Peni cura 25 por segundo e ganha 25% de velocidade de movimento. A cura que sobra vira vida extra, com teto de 150 acima da vida base.',
         'O teto de 150 é o número que decide a luta: são 800 de vida efetiva, e o inimigo precisa de duas vezes esse dano bruto para te derrubar. Perdeu 50 pontos de teto em 07/08/2026, então 200 que aparece em parte da documentação é número pré-nerf.',
-        'Aliados na sua Cyber-Web também recebem 25% de velocidade e 15 de cura por segundo, com 25 de vida extra convertida. Não é o seu teto, mas é a razão de a Peni ser excelente como sola de rota.',
+        'Aliados não recebem mais nada da Cyber-Web: o balance 20261211 removeu a cura de 15/s e os 25% de velocidade que ela dava ao time. O web virou recurso exclusivo da Peni, e quem conta com essa cura para segurar a rota precisa de suporte de verdade.',
         'O máximo é de 4 Cyber-Webs ativas ao mesmo tempo no campo, desde 17/04/2026. Quatro é o número que importa: dá para manter um web nos seus pés, um na saída do choke e um par em cima do flanker.',
         'Sair da Cyber-Web não apaga a vida extra na hora, mas a geração para: o que já foi convertido continua e decai com o tempo, o que transforma cada segundo dentro do web em um investimento.',
         'A armadura gerada não é escudo contra dano: é vida máxima. Ela não absorve, então ela não protege de burst, ela faz você demorar mais para morrer.',
@@ -88,7 +88,7 @@ export const peniParker: HeroGuide = {
       meter: [
         { label: 'Cura dentro da web', value: '25 por segundo' },
         { label: 'Vida extra máxima', value: '150 acima da base' },
-        { label: 'Cura de aliado', value: '15 por segundo' },
+        { label: 'Cura de aliado', value: 'removida em 20261211' },
         { label: 'Webs simultâneas', value: '4 no campo' },
         { label: 'Vida efetiva no teto', value: '800' },
       ],
@@ -128,7 +128,7 @@ export const peniParker: HeroGuide = {
       playstyle: [
         'Jogue com um pé dentro da teia e a arma apontada para fora dela. Os 15 de dano por projétil são irrisórios, mas o 25 por segundo de cura dentro da teia é o que segura a posição.',
         'Construa a vida extra antes do combate, não durante. Cada segundo parado sobre a teia no início do round é 25 de vida extra que você leva para a briga inteira.',
-        'Coloque o Bionic Spider-Nest atrás de quina, não no meio da sala. Ele tem 350 de vida, é destruível e solta 2 Spider-Drones a cada 3s cobrindo 12m de raio.',
+        'Coloque o Bionic Spider-Nest atrás de quina, não no meio da sala. Ele tem 300 de vida, é destruível e solta 2 Spider-Drones a cada 3s cobrindo 12m de raio.',
         'Ataque o choke com Arachno-Mine, não a pessoa. Uma mina de 100 de dano em cima da teia é indestrutível e vira problema de tempo, não de dano.',
         'Use o Cyber-Bond para chegar antes e para sair depois. Entrar com ele prende você sem curar e ainda consome a recarga.',
         'Quando o time precisa avançar, use a Arachno-Mine na retaguarda inimiga. Duas minas bem jogadas na linha de visão da Strategist adversária valem mais que qualquer Cyber-Web defensivo.',
@@ -153,9 +153,9 @@ export const peniParker: HeroGuide = {
           ability: 'Bionic Spider-Nest',
           label: 'A única habilidade que segura um ponto sem você',
           baseEffect:
-            'Coloca um ninho a até 10m, com 350 de vida e 15s de recarga. Ele solta 2 Spider-Drones a cada 3s, cada um com 40 de dano, cobrindo 12m de raio e criando Cyber-Webs ao redor. Os drones aplicam lentidão de 8% por 2s, que acumula até 40%.',
+            'Coloca um ninho a até 10m, com 300 de vida e 15s de recarga. Ele solta 2 Spider-Drones a cada 3s, cada um com 40 de dano, cobrindo 12m de raio e criando Cyber-Webs ao redor. Os drones aplicam lentidão de 8% por 2s, que acumula até 40%.',
           upgradeEffect:
-            'Com o aprimorado, o ninho deixa de ser um ponto de dano e vira a sua fábrica de Cyber-Web: cada teia que ele cria é 25 de cura por segundo e 150 de vida extra para você e para quem estiver junto.',
+            'Com o aprimorado, o ninho deixa de ser um ponto de dano e vira a sua fábrica de Cyber-Web: cada teia que ele cria é 25 de cura por segundo e 150 de vida extra para você (aliados perderam a cura e os 25 de vida extra no balance 20261211).',
           fightNote:
             'Aperte [key:Shift] de novo para derrubar o ninho você mesmo: isso dá recarga quase imediata, e derrubar com um inimigo atacando o ninho encurta o tempo de recarga ainda mais. É a rotação de defesa do choke.',
           why:
@@ -283,7 +283,7 @@ export const peniParker: HeroGuide = {
         'Usar o Cyber-Bond para entrar. Preso pelo fio você não cura, não gera vida extra e ainda fica sem escolher a direção. É botão de saída e de rotação, nunca de entrada em combate.',
         'Ficar fora da teia atirando. Os 15 de dano por projétil não sustentam troca contra nenhuma composição, e a vida extra de 150 só existe dentro da Cyber-Web.',
         'Plantar Arachno-Mine no meio da sala em vez de em cima da teia. Fora da teia a inimigo pode destruir a mina em dois tiros e o setup não existiu.',
-        'Deixar o Bionic Spider-Nest no centro da sala. Com 350 de vida e sendo o primeiro alvo, um ninho visível é um ninho destruído e 15s de recarga perdidos.',
+        'Deixar o Bionic Spider-Nest no centro da sala. Com 300 de vida e sendo o primeiro alvo, um ninho visível é um ninho destruído e 15s de recarga perdidos.',
         'Confundir a Web-Tracer com imobilização direta. Desde 07/08/2026 o primeiro acerto só marca e deixa lento; a imobilização de 0,7s vem do segundo acerto no mesmo alvo.',
         'Usar o Spider-Sweeper para pegar dano. A ultimate é 12s de 70% de velocidade e é nesse intervalo que o time inteiro muda de posição, não no impacto de 60.',
       ],
@@ -296,6 +296,7 @@ export const peniParker: HeroGuide = {
         'Conversão de dano em carga de ultimate de 70% para 55% e remoção dos 50 de vida extra do ancor de Team-Up em 07/10/2026: página de balance changes do Fandom.',
         'Recarga do Vibranium Mech com Black Panther de 20s para 15s em 11/09/2026: patchdelta.gg.',
         'Arachno-Mine de 100 de dano com 4 cargas e 4s por carga, duração de 60s, limite de 15 minas e comportamento indestrutível sobre teia: base marvelrivals.gg e guia escrito da DotGG.',
+        'Balance 20261211: Bionic Spider-Nest de 350 para 300 de vida, Armored Spider-Nest de 250 para 200 e remoção da cura e do boost de velocidade que a Cyber-Web dava aos aliados: balance post oficial Version 20261211.',
         'Vitória de 57,2% em 49.313 partidas com 7,7% de taxa de escolha, tier S de Vanguard, e duplas com Rocket Raccoon em 61,6%, Spider-Man em 61,5% e Magik em 61,5%: Counterwatch, com a página de herói do mesmo site marcando 55,6% em 62.988 partidas com dados de 02/09/2026.',
       ],
     },
@@ -310,8 +311,22 @@ export const peniParker: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'Ficha relida em 26/11/2026: 650 de vida, Cyber-Web Cluster 150 m/s com 15 de dano no projétil e 12 na área, Cyber-Web Snare com 2 cargas de 3 s e imobilização de 0,7 s com Web-Tracer.',
-        'Bionic Spider-Nest: 350 de vida, 15 s de recarga, raio de 12 m, 2 Spider-Drones a cada 3 s com 40 de dano e slow acumulativo de 8% até 40%.',
-        'Armorized Spider-Nest (Team-Up com Rocket): 250 de vida, 30 s de recarga, 2 Spider-Drones a cada 3 s, Armor Pack a cada 3 s com 50 de vida bônus.',
+        'Bionic Spider-Nest: 300 de vida desde o balance 20261211, 15 s de recarga, raio de 12 m, 2 Spider-Drones a cada 3 s com 40 de dano e slow acumulativo de 8% até 40%.',
+        'Armorized Spider-Nest (Team-Up com Rocket): 200 de vida desde o balance 20261211, 30 s de recarga, 2 Spider-Drones a cada 3 s, Armor Pack a cada 3 s com 50 de vida bônus.',
+      ],
+    },
+    {
+      id: 'balance-20261211-pp',
+      kind: 'official',
+      title: 'Marvel Rivals Version 20261211 Balance Post — Peni Parker',
+      url: 'https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html',
+      author: 'NetEase Games',
+      published: '2026-12-08 (patch efetivo em 2026-12-11)',
+      confidence: 'alta',
+      takeaways: [
+        'Removeu a cura e o aumento de velocidade de movimento que a Cyber-Web dava aos aliados; sobraram os 25 de cura por segundo e o teto de 150 de vida extra exclusivos da Peni.',
+        'Bionic Spider-Nest: vida de 350 para 300.',
+        'Com o Team-Up do Rocket Raccoon, o Armored Spider-Nest caiu de 250 para 200 de vida.',
       ],
     },
     {
@@ -357,8 +372,8 @@ export const peniParker: HeroGuide = {
       takeaways: [
         'Valores pós-balance da Season 11 (10/11/2026): Cyber-Web Cluster com 4 disparos por segundo, 150 m/s de projétil, 15 de dano no projétil e 12 no campo de efeito (era 15), 1,5m de raio, acerto crítico possível e sem penalidade de movimento.',
         'Cyber-Web Snare: 2 cargas com 3s cada, 5 de dano, 60 m/s, raio de 3m, Web-Tracer de 5s, lentidão de 30% por 1s e imobilização de 0,7s ao acertar um alvo já marcado.',
-        'Aliados na Cyber-Web da Peni recebem 25% de velocidade e 15 de cura por segundo, com 25 de vida extra convertida; a Peni recebe 25 de cura e teto de 150.',
-        'Bionic Spider-Nest: 15s de recarga, 350 de vida, 10m de distância máxima, 12m de raio, 2 Spider-Drones a cada 3s com 40 de dano e lentidão de 8% por 2s acumulando até 40%.',
+        'Aliados na Cyber-Web da Peni recebiam 25% de velocidade e 15 de cura por segundo, com 25 de vida extra convertida — removido pelo balance 20261211; a Peni recebe 25 de cura e teto de 150.',
+        'Bionic Spider-Nest: 15s de recarga, 350 de vida (300 desde o balance 20261211), 10m de distância máxima, 12m de raio, 2 Spider-Drones a cada 3s com 40 de dano e lentidão de 8% por 2s acumulando até 40%.',
         'Arachno-Mine: 100 de dano, 3m de raio, 4 cargas com 4s de recarga por carga.',
         'Cyber-Bond: 3s de recarga, 100 m/s, distância máxima de 19m, dash de 10m a 30m e pullback de 10m.',
         'Spider-Sweeper: 12s, custo de energia 3400, 60 de dano por varrida, 450 de vida extra e 70% de velocidade, 7 minas no máximo, intervalo de mina 0,7s e de drone 0,5s.',
@@ -495,8 +510,8 @@ export const peniParker: HeroGuide = {
     {
       kind: 'official',
       label: 'Oficial',
-      count: 5,
-      status: 'ficha oficial da temporada relida em 26/11/2026 (Bionic e Armorized Spider-Nest), bundle de Team-Up e rastros de balance (07/08/2026, 11/09/2026 e 13/11/2026) via patchdelta e página de balance changes',
+      count: 6,
+      status: 'ficha oficial da temporada relida em 12/12/2026 (Bionic e Armorized Spider-Nest), bundle de Team-Up, balance 20261211 e rastros de balance (07/08/2026, 11/09/2026 e 13/11/2026) via patchdelta e página de balance changes',
     },
     {
       kind: 'database',

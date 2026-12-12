@@ -21,9 +21,9 @@ export const theHood: HeroGuide = {
     surfaceRgb: '13, 5, 5',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-12-06',
+  lastVerified: '2026-12-12',
   confidenceSummary:
-    'Ficha vigente relida em 06/12/2026 via __HERO_DATA__: o Full Demon State da Demon of the End dura no máximo 12s e o Leaded Transformation converte 40% do dano em Vida Bônus, até o teto de 100. Role, HP e habilidades conferidos na página oficial; o balance post de 11/09/2026 prevalece sobre dados pré-patch ainda exibidos por fontes secundárias. O patch oficial Version 20261029 (29/10) não trouxe mudança de gameplay para The Hood. Team-Ups e teclas conferidos no bundle oficial vivo em 02/11/2026; a ficha individual mantém o rótulo legado New Moon\'s Shadow. Batru (dados até 31/10) favorece Chaos Collision com Scarlet Witch, mas mede a dupla inteira, não causalidade do Team-Up. Mantle bloqueia ataques, sem imunidade completa a crowd-control.',
+    'Ficha vigente relida em 12/12/2026 via __HERO_DATA__: o Full Demon State da Demon of the End dura no máximo 12s e o Leaded Transformation converte 40% do dano em Vida Bônus, até o teto de 100. Role, HP e habilidades conferidos na página oficial; os balance posts de 11/09 e de 08/12/2026 prevalecem sobre dados pré-patch ainda exibidos por fontes secundárias. O patch oficial Version 20261029 (29/10) não trouxe mudança de gameplay para The Hood. Team-Ups e teclas conferidos no bundle oficial vivo em 02/11/2026; a ficha individual mantém o rótulo legado New Moon\'s Shadow. Batru (dados até 31/10) favorece Chaos Collision com Scarlet Witch, mas mede a dupla inteira, não causalidade do Team-Up. O balance post Version 20261211 (08/12) retirou a cegueira do Abyssal Veil e as reduções de dano e cura da detonação da Lunar Barrier; o Veil agora só causa 60 de dano e corta 20% do dano e da cura dos projéteis inimigos que o atravessam. Mantle bloqueia ataques, sem imunidade completa a crowd-control.',
   coreRead: [
     'Demonic Energy é o recurso central: cada acerto de Accursed Pistols gera +2 de energia, e ao atingir 100 de energia você entra automaticamente no Half-Demon State com rifles de munição infinita e lifesteal. Nunca entre no combate com energia zerada.',
     'Mantle of Oblivion ([key:RMB]) é a sobrevivência: barreira esférica que bloqueia ataques por 1s, mas não concede imunidade completa a crowd-control. Com energia acima de 50%, o raio expande de 2m para 3m. Guarde para burst inimigo ou para negar ataques decisivos.',
@@ -58,7 +58,7 @@ export const theHood: HeroGuide = {
         partnerRole: 'Duelista',
         input: 'E',
         baseEffect:
-          'Aprimora Abyssal Veil em uma Lunar Barrier que bloqueia projéteis. Ao quebrar, detona, causando dano aos inimigos e aplicando redução de dano e cura. Inimigos que atravessam tomam dano e ficam brevemente cegos.',
+          'Aprimora Abyssal Veil em uma Lunar Barrier que bloqueia projéteis. Ao quebrar, detona causando dano aos inimigos; quem atravessa também toma dano. As reduções de dano e cura e a cegueira saíram no balance 20261211.',
         enhancedEffect:
           'Ao fazer dupla com Moon Knight, a Lunar Barrier passa de 200 para 300 HP; ataques de The Hood que a atravessam ricocheteiam, com alcance de detecção de 6m conforme o balance post de 11/09/2026.',
         bestFor:
@@ -87,7 +87,7 @@ export const theHood: HeroGuide = {
       input: 'E',
       facts: [
         'Esfera de magia negra que gera um Veil de 8m × 3.5m ao pousar. Duração de 6s, CD de 10s.',
-        'Inimigos que atravessam o Veil tomam 60 de dano e ficam cegos por 1s.',
+        'Inimigos que atravessam o Veil tomam 60 de dano; a cegueira de 1s foi removida no balance 20261211.',
         'Projéteis inimigos que atravessam o Veil têm dano e cura reduzidos em 20%.',
         'Accursed Pistols que atravessam o Veil ganham +2.75 de energia por acerto (vs +2 normal). As balas de Leaded Transformation que passam pelo Veil recebem lifesteal aumentado; a ficha oficial não esclarece se o valor é aditivo ao 10% listado para a habilidade.',
       ],
@@ -104,7 +104,7 @@ export const theHood: HeroGuide = {
       verdict:
         'Escolha The Hood quando o time precisa de um Vanguard versátil com mobilidade, sustain e dano a média distância. Funciona bem em composições com Scarlet Witch ou Moon Knight para os team-ups. Evite contra dive agressivo de melee sem Mantle de Oblivion disponível.',
       playstyle: [
-        'The Hood opera em duas fases: acúmulo e explosão. Na fase de acúmulo, mantenha distância de 10–15m e troque tiros com Accursed Pistols para encher a Demonic Energy. Use Abyssal Veil para acelerar o ganho de energia e cegar inimigos que avançam.',
+        'The Hood opera em duas fases: acúmulo e explosão. Na fase de acúmulo, mantenha distância de 10–15m e troque tiros com Accursed Pistols para encher a Demonic Energy. Use Abyssal Veil para acelerar o ganho de energia e negar 20% do dano e da cura dos projéteis inimigos que o atravessam.',
         'Na fase de explosão, ative Void Walk para entrar no combate com +20 de energia e boost de movimento. Ao atingir 100 de energia, entre no Half-Demon State com rifles de munição infinita e lifesteal. Posicione-se para maximizar o lifesteal e o HP bônus.',
         'Mantle of Oblivion é a sobrevivência: guarde para burst inimigo ou para negar ultimates. Com energia acima de 50%, o raio expande de 2m para 3m — use para proteger aliados próximos também.',
         'Demon of the End é o transformador: 6 tiros perfurantes que ignoram barreiras, concedem HP bônus a aliados próximos e restauram toda a sua vida ao terminar. Não pode se mover durante o uso — posicione-se antes de ativar.',
@@ -118,10 +118,10 @@ export const theHood: HeroGuide = {
           rank: 1,
           input: 'E',
           ability: 'Abyssal Veil',
-          label: 'Zona de dano + cegueira + boost de energia',
-          why: 'CD de 10s. Cria um Veil de 8m × 3.5m por 6s que causa 60 de dano e cega por 1s inimigos que atravessam. Accursed Pistols que atravessam ganham +2.75 de energia por acerto (vs +2 normal) — acelera o acúmulo de Demonic Energy significativamente.',
+          label: 'Zona de dano + corte de projéteis + boost de energia',
+          why: 'CD de 10s. Cria um Veil de 8m × 3.5m por 6s que causa 60 de dano em quem atravessa e corta 20% do dano e da cura dos projéteis inimigos que passam por ele (a cegueira de 1s saiu no balance 20261211). Accursed Pistols que atravessam ganham +2.75 de energia por acerto (vs +2 normal) — acelera o acúmulo de Demonic Energy significativamente.',
           swapWhen: 'Se o Veil está em CD e você precisa de energia, use Void Walk (+20 de energia) ou Mantle de Oblivion (3,75% do dano absorvido vira energia).',
-          sourceIds: ['official-the-hood', 'balance-20260911-the-hood', 'mobalytics-the-hood'],
+          sourceIds: ['official-the-hood', 'balance-20261211-the-hood', 'balance-20260911-the-hood', 'mobalytics-the-hood'],
         },
         {
           rank: 2,
@@ -129,7 +129,7 @@ export const theHood: HeroGuide = {
           ability: 'Void Walk',
           label: 'Mobilidade + entrada no combate + energia',
           why: 'CD de 15s. Voo livre por 1.2s com boost de movimento de 40% decaindo. Ao reaparecer, causa 40 de dano em área de 4.5m e concede +20 de Demonic Energy instantaneamente. Use para entrar no combate ou escapar de situações difíceis.',
-          swapWhen: 'Se Void Walk está em CD e você precisa entrar no combate, use Abyssal Veil para cegar o caminho e avance com Accursed Pistols.',
+          swapWhen: 'Se Void Walk está em CD e você precisa entrar no combate, use Abyssal Veil no caminho e avance com Accursed Pistols — o Veil ainda corta 20% do dano dos projéteis inimigos.',
           sourceIds: ['official-the-hood', 'balance-20260911-the-hood', 'mobalytics-the-hood'],
         },
         {
@@ -162,7 +162,7 @@ export const theHood: HeroGuide = {
       ],
       adaptations: [
         'Contra alvos aéreos (Iron Man, Storm, Ultron): Accursed Pistols são hitscan — The Hood os acerta com facilidade enquanto duelistas de projétil erram. Priorize manter energia alta e usar Void Walk para subir em plataformas.',
-        'Contra dive de melee agressivo (Wolverine, Blade, Black Panther): posicione Abyssal Veil na rota de entrada deles antes de avançar. A cegueira de 1s abre a janela para burst. Se eles entrarem mesmo assim, use Mantle de Oblivion para bloquear o dano inicial e Void Walk para escapar.',
+        'Contra dive de melee agressivo (Wolverine, Blade, Black Panther): posicione Abyssal Veil na rota de entrada deles antes de avançar. O Veil causa 60 de dano em quem cruza e corta 20% do dano e da cura dos projéteis inimigos, o que ainda encurta o dive à distância. Se eles entrarem mesmo assim, use Mantle de Oblivion para bloquear o dano inicial e Void Walk para escapar.',
         'Contra composições de projétil (Hawkeye, Iron Man, Storm): Abyssal Veil reduz em 20% o dano e a cura dos projéteis inimigos que o atravessam. Posicione o Veil entre você e o time inimigo para criar uma zona de segurança.',
         'Com Scarlet Witch aliada: ative Chaos Collision para criar zona de dano contínuo com redução de cura. O teleporte permite reposicionamento rápido em fights de ponto.',
         'Com Moon Knight aliado: ative No Moon\'s Shadow para criar Lunar Barrier de 300 de vida que bloqueia projéteis. A barreira detona ao quebrar, causando dano em área.',
@@ -207,7 +207,7 @@ export const theHood: HeroGuide = {
           steps: [
             'Antes da briga no objetivo, posicione Abyssal Veil ([key:E]) no centro do ponto ou na saída do chokepoint. Aguarde o Veil ficar ativo (6s de duração).',
             'Quando inimigos avançarem, dispare Accursed Pistols através do Veil para ganhar +2.75 de energia por acerto; projéteis inimigos que atravessam o campo têm dano e cura reduzidos em 20%.',
-            'Se inimigos atravessarem o Veil, eles tomam 60 de dano e ficam cegos por 1s. Aproveite a janela para burst com Leaded Transformation (se no Half-Demon State) ou Accursed Pistols.',
+            'Se inimigos atravessarem o Veil, eles tomam 60 de dano — sem cegueira desde o balance 20261211, então não conte com janela de blind para o burst.',
             'Use Mantle de Oblivion ([key:RMB]) para bloquear burst inimigo ou negar ultimates. Com energia acima de 50%, o raio de 3m protege aliados próximos também.',
           ],
         },
@@ -216,8 +216,8 @@ export const theHood: HeroGuide = {
           steps: [
             'Ao detectar dive se aproximando (Wolverine, Black Panther, Blade), posicione Abyssal Veil ([key:E]) imediatamente no caminho de entrada — não espere o contato.',
             'Ative Void Walk ([key:Shift]) perpendicular ao avanço do inimigo (dash lateral, não de recuo) para sair da linha de ataque e ganhar +20 de energia.',
-            'Se o inimigo atravessou o Veil, ele está cego por 1s — aproveite para burst com Accursed Pistols ou Leaded Transformation.',
-            'Se o inimigo continuou avançando após a cegueira, use Mantle de Oblivion ([key:RMB]) para bloquear o dano inicial e converter em energia. Depois use Void Walk para escapar se necessário.',
+            'Se o inimigo atravessou o Veil, ele já tomou 60 de dano e os projéteis dele seguem 20% mais fracos ao cruzar o campo — troque tiros com Accursed Pistols apoiado nisso.',
+            'Se o inimigo continuou avançando, use Mantle de Oblivion ([key:RMB]) para bloquear o dano inicial e converter em energia. Depois use Void Walk para escapar se necessário.',
           ],
         },
       ],
@@ -225,9 +225,9 @@ export const theHood: HeroGuide = {
         'Entrar no combate com Demonic Energy zerada: sem energia, Accursed Pistols têm attack speed reduzido e Mantle de Oblivion tem raio menor. Sempre acumule energia antes de engajar.',
         'Usar Mantle de Oblivion cedo demais: a barreira dura apenas 1s e tem CD de 12s. Guarde para burst inimigo ou para negar ataques decisivos — usar em dano comum desperdiça a janela de bloqueio.',
         'Ativar Demon of the End em posição ruim: durante o Full Demon State, The Hood não pode se mover. Ativar sem cobertura ou cercado por inimigos resulta em morte rápida. Sempre posicione-se antes de ativar.',
-        'Ignorar Abyssal Veil: o Veil é a principal fonte de acúmulo de energia (+2.75 por acerto) e controle (cegueira de 1s). Não usar o Veil significa acúmulo de energia mais lento e menos controle de área.',
+        'Ignorar Abyssal Veil: o Veil é a principal fonte de acúmulo de energia (+2.75 por acerto) e o único corte de projéteis do kit (20% de dano e cura). Não usar o Veil significa acúmulo de energia mais lento e menos controle de área.',
       ],
-      evidence: ['official-the-hood', 'balance-20260911-the-hood', 'official-patch-20261029', 'mobalytics-the-hood', 'batru-the-hood', 'marvelrivalsgg-the-hood', 'official-teamups'],
+      evidence: ['official-the-hood', 'balance-20260911-the-hood', 'official-patch-20261029', 'balance-20261211-the-hood', 'mobalytics-the-hood', 'batru-the-hood', 'marvelrivalsgg-the-hood', 'official-teamups'],
       abilityLoop: [
         { ability: 'Abyssal Veil', input: 'E' },
         { ability: 'Void Walk', input: 'Shift' },
@@ -281,11 +281,11 @@ export const theHood: HeroGuide = {
       kind: 'official',
       title: 'The Hood — ficha oficial de herói (marvelrivals.com)',
       url: 'https://www.marvelrivals.com/heroes/1bw3qyyoyzg69/index.html',
-      published: 'relida em 2026-12-06',
+      published: 'relida em 2026-12-12',
       confidence: 'alta',
       takeaways: [
         'Role Vanguard e 550 HP; Leaded Transformation causa 3,5 por projétil, tem intervalo de 0,05s, 10% lifesteal e conversão para Bonus Health de 40% até 100. A ficha também lista 10% para o efeito de lifesteal das balas ao atravessar o Abyssal Veil, mas não explicita se os valores se somam.',
-        'Abyssal Veil: 10s de cooldown, 6s de duração, 8m × 3,5m, 20% de redução de dano e cura, 60 de dano e cegueira de 1s.',
+        'Abyssal Veil: 10s de cooldown, 6s de duração, 8m × 3,5m, 20% de redução de dano e cura nos projéteis inimigos e 60 de dano; a cegueira de 1s foi removida pelo balance 20261211.',
         'Mantle of Oblivion: 12s de cooldown, 1s, raio de 2m ou 3m acima de 50% de energia.',
         'Demon of the End: conversão de dano para Bonus Health de 50%, 50 por disparo, máximo 200, raio de 8m, duração máxima de 12s e custo de 3400 de energia.',
         'A ficha individual ainda mostra o nome legado New Moon\'s Shadow; nomes e efeitos atuais de Team-Up foram confirmados pelo bundle vivo.',
@@ -303,6 +303,19 @@ export const theHood: HeroGuide = {
         'Reduziu a vida base de 600 para 550, aumentou o cooldown de Mantle of Oblivion de 10s para 12s e reduziu de 35% para 20% a redução de dano contra projéteis inimigos no Abyssal Veil.',
         'Reduziu a conversão de dano em Bonus Health durante Demon of the End de 60% para 50% e o dano por acerto de Leaded Transformation de 4 para 3,5.',
         'Com Moon Knight, aumentou de 3m para 6m o alcance de detecção dos projéteis de The Hood que ricocheteiam após atravessar a Lunar Barrier.',
+      ],
+    },
+    {
+      id: 'balance-20261211-the-hood',
+      kind: 'official',
+      title: 'Marvel Rivals Version 20261211 Balance Post — The Hood',
+      url: 'https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html',
+      author: 'Marvel Rivals / NetEase',
+      published: '2026-12-08 (patch efetivo em 2026-12-11)',
+      confidence: 'alta',
+      takeaways: [
+        'Removeu a cegueira aplicada a inimigos que passam pelo Abyssal Veil: a habilidade agora só causa 60 de dano e mantém os 20% de redução de dano e cura nos projéteis inimigos que a atravessam.',
+        'Com Moon Knight, a explosão da Lunar Barrier ao ser destruída não aplica mais redução de dano nem de cura nos inimigos ao alcance; o dano da detonação e a barreira antiprojetil continuam.',
       ],
     },
     {
@@ -343,7 +356,7 @@ export const theHood: HeroGuide = {
     },
   ],
   sourceCoverage: [
-    { kind: 'official', label: 'Oficial', count: 4, status: 'Ficha oficial relida em 06/12/2026 (__HERO_DATA__), bundle de Team-Ups, balance post de 11/09 e patch Version 20261029 sem mudança de gameplay para The Hood.' },
+    { kind: 'official', label: 'Oficial', count: 5, status: 'Ficha oficial relida em 12/12/2026 (__HERO_DATA__), bundle de Team-Ups, balance posts de 11/09 e de 08/12 (que retirou a cegueira do Veil) e patch Version 20261029 sem mudança de gameplay para The Hood.' },
     { kind: 'database', label: 'Database', count: 2, status: 'MetaBot mantido apenas como snapshot em disputa; Batru traz dados atuais de duplas, sem inferir causalidade.' },
     { kind: 'guide', label: 'Guia escrito', count: 2, status: 'MarvelRivals.gg (agosto, pré-patch) e Mobalytics consultados; táticas separadas de valores atuais.' },
     { kind: 'forum', label: 'Fórum', count: 0, status: 'Pendente: os snippets encontrados não sustentam recomendação pós-patch com leitura integral.' },
