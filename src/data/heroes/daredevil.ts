@@ -21,9 +21,9 @@ export const daredevil: HeroGuide = {
     surfaceRgb: '26, 10, 10',
   },
   roles: ['duelist'],
-  lastVerified: '2026-12-05',
+  lastVerified: '2026-12-13',
   confidenceSummary:
-    'Revalidação em 05/11/2026 com ficha oficial, patch notes e bundle vigente de Team-Ups. A ficha confirma 150 de vida + 150 de escudo regenerativo (300 no total), 10% de redução de dano durante Sonic Pursuit, marca até 40m, dash até 12m e Objection! de 1,2s. Os patches de 12/06/2026 reduziram Radar Sense de 50m para 40m, o dash de 20m para 12m e Objection! de 1,5s para 1,2s; em 10/07 trocaram 300 de vida base por 150 + 150 de escudo e removeram o bônus de dano de âncora. O patch de 05/11 não lista mudança para o Demolidor. O bundle oficial vigente oferece Comprehensive Defense e Devilish Affair; Blind Verdict ainda aparece em wiki/ficha como legado, não como opção atual. Valores de wiki.gg e guias de maio que divergem do estado oficial foram preservados apenas como histórico; vídeo segue pendente de transcrição. Releitura em 25/11/2026 na ficha vigente da temporada (window.__HERO_DATA__) completou os números do Infernal Fury: Devil\'s Chain 40 de dano (65 na esfera de 2m no fim do alcance), conversão de 0,7 e 25 de vida bônus por acerto; Devil\'s Throw 30 por projétil e 50 de vida bônus; a ativação concede 100 de vida bônus com decaimento de 30/s após 5s. A página de 2025 registrada em official-daredevil fica como snapshot; a ficha é a referência numérica. Releitura em 05/12/2026 completou os campos de movimento e alcance: Justice Jab alcança 4,5 m, o gancho de Devil\'s Latch viaja a 180 m/s, Sonic Pursuit concede 2,1 m/s de velocidade até 10 m do alvo, caindo para 0,9 m/s a 40 m, e Righteous Cross avança até 6 m causando 50 de dano.',
+    'Revalidação em 13/12/2026 com ficha oficial, patch notes e bundle vigente de Team-Ups. A ficha confirma 150 de vida + 150 de escudo regenerativo (300 no total), 10% de redução de dano durante Sonic Pursuit, marca até 40m, dash até 12m e Objection! de 1,2s. Os patches de 12/06/2026 reduziram Radar Sense de 50m para 40m, o dash de 20m para 12m e Objection! de 1,5s para 1,2s; em 10/07 trocaram 300 de vida base por 150 + 150 de escudo e removeram o bônus de dano de âncora. O patch de 05/11 não lista mudança para o Demolidor. O bundle oficial vigente oferece Comprehensive Defense e Devilish Affair; Blind Verdict ainda aparece em wiki/ficha como legado, não como opção atual. Valores de wiki.gg e guias de maio que divergem do estado oficial foram preservados apenas como histórico; vídeo segue pendente de transcrição. Releitura em 25/11/2026 na ficha vigente da temporada (window.__HERO_DATA__) completou os números do Infernal Fury: Devil\'s Chain 40 de dano (65 na esfera de 2m no fim do alcance), conversão de 0,7 e 25 de vida bônus por acerto; Devil\'s Throw 25 por projétil e 50 de vida bônus; a ativação concede 100 de vida bônus com decaimento de 30/s após 5s. A página de 2025 registrada em official-daredevil fica como snapshot; a ficha é a referência numérica. Releitura em 05/12/2026 completou os campos de movimento e alcance: Justice Jab alcança 4,5 m, o gancho de Devil\'s Latch viaja a 180 m/s, Sonic Pursuit concede 2,1 m/s de velocidade até 10 m do alvo, caindo para 0,9 m/s a 40 m, e Righteous Cross avança até 6 m causando 50 de dano. Releitura em 13/12/2026: Devil\'s Throw baixou de 30 para 25 por projétil e perdeu o Slow — agora habilita Righteous Cross por 5 s; o Slow de 25% por 1,5 s ficou só no Team-Up Devilish Affair.',
   coreRead: [
     'Marque com Sonic Pursuit ([key:F]) e planeje o engage: o alvo pode ser selecionado a até 40m, mas o dash só alcança 12m; a marca concede 10% de redução de dano e 2,1 m/s de velocidade até 10 m do alvo, caindo para 0,9 m/s a 40 m.',
     'Devil\'s Throw aplica Slow e ricocheteia até 4 vezes; sem outros alvos disponíveis, pode ricochetear até 2 vezes. Use para espalhar pressão em grupos, sem depender de um ricochete no chão para garantir dano duplicado.',
@@ -144,7 +144,7 @@ export const daredevil: HeroGuide = {
           input: 'E',
           ability: 'Infernal Fury → Devil\'s Chain / Devil\'s Throw',
           label: 'Converta 60 Fury',
-          why: 'Infernal Fury exige 60 Fury. Devil\'s Chain cobre um campo de 8m de comprimento, 4m de largura e 4m de altura, causa 40 de dano e sobe para 65 na esfera de 2m no fim do alcance, convertendo 0,7 do dano em vida bônus (25 por acerto); Devil\'s Throw causa 30 de dano por projétil, concede 50 de vida bônus, aplica Slow de 20% e pode ricochetear até 4 vezes (até 2 sem outros alvos).',
+          why: 'Infernal Fury exige 60 Fury. Devil\'s Chain cobre um campo de 8m de comprimento, 4m de largura e 4m de altura, causa 40 de dano e sobe para 65 na esfera de 2m no fim do alcance, convertendo 0,7 do dano em vida bônus (25 por acerto); Devil\'s Throw causa 25 de dano por projétil, concede 50 de vida bônus, habilita Righteous Cross por 5 s e pode ricochetear até 4 vezes (até 2 sem outros alvos).',
           swapWhen: 'Prefira Chain para pressionar um alvo; escolha Throw quando ricochetes e Slow puderem atingir mais de um inimigo.',
           sourceIds: ['official-daredevil'],
         },
@@ -161,7 +161,7 @@ export const daredevil: HeroGuide = {
         'Contra composições de projéteis, sincronize Objection! ([key:RMB]) com o disparo inimigo; sua janela é de 1,2s, então não a gaste antes da ameaça.',
         'Contra duelistas móveis, não persiga após o primeiro combo falhar. Reposicione e espere o dash de Sonic Pursuit voltar, em vez de aguardar uma marca que não tem cooldown próprio.',
         'Contra suportes atrás da frontline, use Blind Ascent para criar ângulo lateral e Devil\'s Latch para aproximar; evite cruzar o centro sem saída.',
-        'Com a Viúva Negra aliada, Devilish Affair oferece dano em cone e Slow; escolha essa opção quando o controle de avanço valer mais que a defesa de Comprehensive Defense.',
+        'Com a Viúva Negra aliada, Devilish Affair oferece dano em cone e Slow de 25% por 1,5 s; escolha essa opção quando o controle de avanço valer mais que a defesa de Comprehensive Defense.',
       ],
       ultimates: [
         {
@@ -179,7 +179,7 @@ export const daredevil: HeroGuide = {
           'Sonic Pursuit ([key:F]) marca a até 40m; o dash é uma segunda ativação, alcança até 12m, tem 15s de cooldown, cega por 1s e concede 60 Fury.',
           'Derrotar o alvo de Sonic Pursuit renova o cooldown do dash. Não confunda a distância da marca com o alcance da investida.',
           'Devil\'s Latch ([key:Shift]) alcança até 25m, tem 12s de cooldown, concede 30 Fury e habilita Righteous Cross por 5s; o projétil viaja a 180 m/s e o Righteous Cross avança 6m com 50 de dano.',
-          'Infernal Fury ([key:E]) exige 60 Fury. Use Chain para pressão em alvo único ou Throw para aplicar Slow e ricochetear entre alvos.',
+          'Infernal Fury ([key:E]) exige 60 Fury. Use Chain para pressão em alvo único ou Throw para ricochetear e habilitar Righteous Cross em até 5 s.',
         ],
         drills: [
           'Treino 1: pratique a marca de Sonic Pursuit ([key:F]) a 40m e confirme que o dash só conecta dentro de 12m.',
@@ -210,7 +210,7 @@ export const daredevil: HeroGuide = {
           title: 'Devil\'s Throw para controlar grupos',
           steps: [
             'Use contra inimigos no mesmo campo de ricochete ou quando Slow puder conter um alvo.',
-            'O projétil causa 30 de dano, aplica Slow de 20% e pode ricochetear até 4 vezes; sem outros alvos, o limite é 2.',
+            'O projétil causa 25 de dano, habilita Righteous Cross por 5 s e pode ricochetear até 4 vezes; sem outros alvos, o limite é 2.',
             'Não conte com ricochete no chão como hit duplicado garantido; pressione o grupo com sua equipe.',
           ],
         },
@@ -260,7 +260,7 @@ export const daredevil: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'Vida 150 + 150 de escudo regenerativo e movimento de 6 m/s.',
-        'Infernal Fury: 60 Fury para ativar, 100 de vida bônus com decaimento de 30/s a partir de 5s. Devil\'s Chain: campo de 8m por 4m por 4m, 40 de dano (65 na esfera de 2m no fim), conversão de 0,7 e 25 de vida bônus por acerto. Devil\'s Throw: 30 por projétil, 50 de vida bônus, Slow de 20% e até 4 ricochetes.',
+        'Infernal Fury: 60 Fury para ativar, 100 de vida bônus com decaimento de 30/s a partir de 5s. Devil\'s Chain: campo de 8m por 4m por 4m, 40 de dano (65 na esfera de 2m no fim), conversão de 0,7 e 25 de vida bônus por acerto. Devil\'s Throw: 25 por projétil, 50 de vida bônus, Righteous Cross habilitado por 5 s e até 4 ricochetes.',
         'Objection! 1,2s e 12s; Devil\'s Latch 12s com 25m e +30 Fury; Sonic Pursuit marca a 40m, dash de 12m/15s, 10% de redução e +60 Fury; Let the Devil Out 50/s chegando a 85/s no máximo e 3400 de energia.',
         'Campos de alcance relidos em 05/12/2026: Justice Jab 4,5m; gancho de Devil\'s Latch a 180 m/s; Righteous Cross avança 6m com 50 de dano; Sonic Pursuit dá 2,1 m/s até 10m do alvo, caindo para 0,9 m/s a 40m.',
       ],

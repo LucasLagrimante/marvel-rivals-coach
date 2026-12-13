@@ -391,7 +391,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 13.7,
       "y": -17.1
     },
-    "lastVerified": "2026-12-05",
+    "lastVerified": "2026-12-13",
     "hook": "Marque com Sonic Pursuit ([key:F]) e planeje o engage: o alvo pode ser selecionado a até 40m, mas o dash só alcança 12m; a marca concede 10% de redução de dano e 2,1 m/s de velocidade até 10 m do alvo, caindo para 0,9 m/s a 40 m.",
     "sourceCount": 13,
     "nicknames": {
@@ -506,7 +506,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 4,
       "y": -12
     },
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-13",
     "hook": "Primal Bite aplica Bleed em cada mordida: 1,2% da vida máxima por 4s, com dois ticks por segundo, e a mordida bate 75 a até 4m. O estado dura mais que o intervalo entre golpes, então o sangramento que habilita o agarrão vem da rotina de ataques, não de uma habilidade extra.",
     "sourceCount": 15,
     "nicknames": {
@@ -1227,7 +1227,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 2
     },
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-13",
     "hook": "Pare de usar paredes como escudo automático: coloque-as atrás do alvo para cortar cura e rota de fuga, e desperte-as com dano aliado.",
     "sourceCount": 14,
     "nicknames": {
@@ -2272,7 +2272,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-13",
     "hook": "Cada acerto do Psionic Crossbow corta 0,3 s de todas as recargas: uma rajada completa de 4 dardos devolve 1,2 s, e acertar é o motor do dano dela.",
     "sourceCount": 11,
     "nicknames": {
