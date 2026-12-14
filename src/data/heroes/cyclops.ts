@@ -28,9 +28,9 @@ export const cyclops: HeroGuide = {
     surfaceRgb: '26, 5, 5',
   },
   roles: ['duelist'],
-  lastVerified: '2026-12-10',
+  lastVerified: '2026-12-14',
   confidenceSummary:
-    'Kit e números atuais foram confrontados com a página oficial de habilidades, o balance post Version 20261009 e o bundle oficial de Team-Up. No 10.5, Optic Blast passou de 22 para 23 de dano por hit-check, a redução da recarga de Ricochet Force por hit passou de 0,25 para 0,3 s, Ruby Rage passou de 3700 para 3400 de energia e Kinetic Kin com Gambit passou de 6 para 8 s. Propulsion Burst e Optic Ascent têm 15 s; Ricochet Force tem 2 cargas de 15 s cada. Patch 20261015 não lista alterações de gameplay para Cyclops. Valores numéricos anteriores em guias e bases foram marcados como snapshots históricos e não representam o patch vigente. A ficha vigente (/heroes/0fiivwpc3axbz/) foi lida em 29/11/2026: confirma os números do 20261009 e traz os que o guia não tinha — Concussive Beam com 100 de energia, 25/s de consumo e 10/s de recuperação; Ricochet Force com rastreamento de 12m e +10% por refração adicional (até +20%); Propulsion Burst de 11 a 22m com slow de 35% por 2s; Optic Ascent de 12m com +35% de movimento por 2s; e Ruby Rage com 75 + 20% da vida máxima no primeiro campo e 75 + 40% no segundo, 1,1s entre eles. Releitura em 10/12/2026 separou as duas reduções de recarga que a ficha imprime: 0,3s por hit-check do Optic Blast (três checks a cada 0,6s) e 0,15s por tick do Concussive Beam (um tick a cada 0,083s) — o guia atribuía 0,3s às duas habilidades.',
+    'Kit e números atuais foram confrontados com a página oficial de habilidades, o balance post Version 20261009 e o bundle oficial de Team-Up. No 10.5, Optic Blast passou de 22 para 23 de dano por hit-check, a redução da recarga de Ricochet Force por hit passou de 0,25 para 0,3 s, Ruby Rage passou de 3700 para 3400 de energia e Kinetic Kin com Gambit passou de 6 para 8 s. Propulsion Burst e Optic Ascent têm 15 s; Ricochet Force tem 2 cargas de 15 s cada. Patch 20261015 não lista alterações de gameplay para Cyclops. Valores numéricos anteriores em guias e bases foram marcados como snapshots históricos e não representam o patch vigente. A ficha vigente (/heroes/0fiivwpc3axbz/) foi lida em 29/11/2026: confirma os números do 20261009 e traz os que o guia não tinha — Concussive Beam com 100 de energia, 25/s de consumo e 10/s de recuperação; Ricochet Force com rastreamento de 12m e +10% por refração adicional (até +20%); Propulsion Burst de 11 a 22m com slow de 35% por 2s; Optic Ascent de 12m com +35% de movimento por 2s; e Ruby Rage com 75 + 20% da vida máxima no primeiro campo e 75 + 40% no segundo, 1,1s entre eles. Releitura em 10/12/2026 separou as duas reduções de recarga que a ficha imprime: 0,3s por hit-check do Optic Blast (três checks a cada 0,6s) e 0,15s por tick do Concussive Beam (um tick a cada 0,083s) — o guia atribuía 0,3s às duas habilidades. Releitura em 14/12/2026: a ficha passou a imprimir no Kinetic Kin os bônus de cadência do efeito base (+12% Optic Blast, +8% Concussive Beam), +40% de movimento e +5 m/s de salto, e o burn do Slim and Red a 5 por acerto, 2 vezes por segundo, por 3 s (era 7 por acerto).',
   coreRead: [
     'Ricochet Force ([key:E]) é o finalizador: auto-rastreia inimigos atrás de cobertura e devolve Bonus Health. Carregue-o disparando os primários — quem usa [key:E] no engage está jogando o kit ao contrário.',
     'Ricochet Force ([key:E]) é o finalizador, não o abridor. O feixe ricocheteia no terreno e rastreia automaticamente inimigos próximos sem precisar de mira. Com dano direto de 75, cada uso concede Bonus Health ao Ciclope. Com 2 cargas e cooldown de 15s por carga (base de 2s entre usos), o ciclo correto é: desgastar com primário — cada Optic Blast causa 23 por hit-check e reduz a recarga em 0,3 s — então confirmar o alvo pressionado com [key:E], nunca abrir o engage com ela.',
@@ -42,7 +42,7 @@ export const cyclops: HeroGuide = {
       'Kinetic Kin oferece mobilidade; ao selecionar o Team-Up com Gambit, sua duração agora é 8 s. Slim and Red prioriza ignite e conversão em burst quando Phoenix está no time. Escolha pelo parceiro e pela necessidade da composição.',
     recommended: 'Kinetic Kin',
     recommendedReason:
-      'O estado aprimorado aumenta velocidade e altura do salto; com Gambit no time, dura 8 s e aumenta a cadência de Optic Blast e Concussive Beam. A recomendação de Gamelevate e as medições de sinergia disponíveis são snapshots anteriores ao 10.5, não prova de superioridade atual. Escolha pela composição e pelo parceiro disponível.',
+      'O estado aprimorado dá +40% de velocidade de movimento, +5 m/s de salto e +12%/+8% de cadência de Optic Blast/Concussive Beam, com 15 s de recarga; com Gambit no time, dura 8 s. A recomendação de Gamelevate e as medições de sinergia disponíveis são snapshots anteriores ao 10.5, não prova de superioridade atual. Escolha pela composição e pelo parceiro disponível.',
     options: [
       {
         name: 'Slim and Red',
@@ -50,7 +50,7 @@ export const cyclops: HeroGuide = {
         partnerRole: 'Duelista',
         input: 'E',
         baseEffect:
-          'Acertar Ricochet Force invoca a Phoenix Force e ignita o alvo, causando queimadura contínua por um período. Acertar um alvo em chamas com Optic Blast ou Concussive Beam detona instantaneamente uma porcentagem do burn restante como um único burst.',
+          'Acertar Ricochet Force invoca a Phoenix Force e ignita o alvo, causando queimadura de 5 de dano por acerto, 2 vezes por segundo, por 3 s. Acertar um alvo em chamas com Optic Blast ou Concussive Beam detona instantaneamente uma porcentagem do burn restante como um único burst.',
         enhancedEffect: 'Com Phoenix no time, as detonações de Spark reduzem o cooldown do Ricochet Force.',
         bestFor:
           'Comps de poke com Phoenix: dano ao longo do tempo em alvos que recuam e execução de queimados que tentam curar.',
@@ -65,9 +65,9 @@ export const cyclops: HeroGuide = {
         partnerRole: 'Estrategista',
         input: 'C',
         baseEffect:
-          'Libera a energia cinética armazenada e entra em estado aprimorado por um período: velocidade de movimento e altura de salto significativamente maiores.',
+          'Libera a energia cinética armazenada e entra em estado aprimorado por 8 s: +40% de velocidade de movimento, +5 m/s de velocidade de salto e +12% de cadência no Optic Blast e +8% no Concussive Beam (ficha de 14/12/2026). Sem Gambit, esses bônus valem por menos tempo; com ele, a janela vai a 8 s.',
         enhancedEffect:
-          'Com Gambit no time, durante o estado aprimorado a cadência de ataque do Optic Blast e do Concussive Beam aumenta.',
+          'Com Gambit no time, a janela aprimorada dura 8 s; os bônus de cadência (+12% Optic Blast, +8% Concussive Beam) já vêm no efeito base.',
         bestFor:
           'Mobilidade solo para buscar ângulos e escapar de dive; com Gambit, a janela aprimorada dura 8 s. Recarga de 15 s.',
         easySetup:

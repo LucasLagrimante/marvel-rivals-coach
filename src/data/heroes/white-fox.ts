@@ -21,9 +21,9 @@ export const whiteFox: HeroGuide = {
     surfaceRgb: '15, 14, 12',
   },
   roles: ['strategist'],
-  lastVerified: '2026-12-09',
+  lastVerified: '2026-12-14',
   confidenceSummary:
-    'White Fox é um Strategist de 275 de vida, o mais baixo da categoria, e o kit inteiro gira em torno de um único recurso: Spirit Tail. Os números vêm da página oficial de habilidades e dos balance posts que tocaram o herói em 2026, com o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) prevalecendo: o Spectral Surge PERDEU a invulnerabilidade de 0,4s que dava aos aliados e teve o raio de Charm reduzido de 0,6 para 0,4 metros; o escudo do Spirit Sanctuary caiu de 200 para 100 de vida; a Fox Form Awakening passou a durar 8s base com +2s por cauda (máximo 12s, era 9s), o Claw Strike subiu de 35 para 40 de dano e o Predatory Pounce caiu de 6s para 4s; e a Kumiho Unleashed agora PODE receber cura dos aliados, com 1000 de vida (era 1200). Divergências históricas registradas: a wiki.gg traz 10s de cooldown no Spirit Sanctuary contra os 15s do balance post de 10/07/2026, a ficha oficial foi relida em 26/11/2026 e confirma 1000 de vida na Kumiho Form (o 900 vinha do snapshot de março e já está superado), agora com os números da ultimate publicados: 4300 de energia, cura contínua de 85/s num raio de 10 m e Blessed by the Nine aplicado aos aliados por 3 s no cast. Releitura em 05/12/2026 corrigiu o bloco do LMB: os 65 de dano e cura, o cooldown de 6s e os 60 m/s que estavam atribuídos ao Yeowoo Guseul eram do Spectral Surge — a ficha imprime 40 de dano direto e 25 no quique, cura de 55 e 40, 120 m/s (80 no quique), 35 m de alcance e 0,45 s por rodada. Releitura em 09/12/2026: a Fox Form Awakening baixou a cura por golpe de 40 para 25 e subiu o campo contínuo de 25/s para 40/s, mudança que hoje aparece só na ficha (o balance 20261211 não cita cura). O post Version 20261211 (publicado em 08/12/2026, ainda não vigente e não refletido na ficha) anuncia cooldown da Fox Form de 15 s para 12 s, alcance máximo do Yeowoo Guseul de 35 m para 40 m, velocidade do quique de 80 para 100 m/s e Claw Strike de 4 m para 5 m. Nenhuma taxa de vitória nem taxa de escolha foi registrada.',
+    'White Fox é um Strategist de 275 de vida, o mais baixo da categoria, e o kit inteiro gira em torno de um único recurso: Spirit Tail. Os números vêm da página oficial de habilidades e dos balance posts que tocaram o herói em 2026, com o patch mais recente (Version 20261113, Temporada 11, publicado em 10/11/2026) prevalecendo: o Spectral Surge PERDEU a invulnerabilidade de 0,4s que dava aos aliados e teve o raio de Charm reduzido de 0,6 para 0,4 metros; o escudo do Spirit Sanctuary caiu de 200 para 100 de vida; a Fox Form Awakening passou a durar 8s base com +2s por cauda (máximo 12s, era 9s), o Claw Strike subiu de 35 para 40 de dano e o Predatory Pounce caiu de 6s para 4s; e a Kumiho Unleashed agora PODE receber cura dos aliados, com 1000 de vida (era 1200). Divergências históricas registradas: a wiki.gg traz 10s de cooldown no Spirit Sanctuary contra os 15s do balance post de 10/07/2026, a ficha oficial foi relida em 26/11/2026 e confirma 1000 de vida na Kumiho Form (o 900 vinha do snapshot de março e já está superado), agora com os números da ultimate publicados: 4300 de energia, cura contínua de 85/s num raio de 10 m e Blessed by the Nine aplicado aos aliados por 3 s no cast. Releitura em 05/12/2026 corrigiu o bloco do LMB: os 65 de dano e cura, o cooldown de 6s e os 60 m/s que estavam atribuídos ao Yeowoo Guseul eram do Spectral Surge — a ficha imprime 40 de dano direto e 25 no quique, cura de 55 e 40, 120 m/s (100 no quique), 40 m de alcance e 0,45 s por rodada. Releitura em 09/12/2026: a Fox Form Awakening baixou a cura por golpe de 40 para 25 e subiu o campo contínuo de 25/s para 40/s, mudança que hoje aparece só na ficha (o balance 20261211 não cita cura). Releitura em 14/12/2026: o patch Version 20261211 (publicado em 08/12/2026) já está vigente e refletido na ficha — Fox Form Awakening com 12 s de recarga (eram 15 s), Yeowoo Guseul com 40 m de alcance máximo e 100 m/s no quique (eram 35 m e 80 m/s) e Claw Strike com 5 m de alcance (eram 4 m). Nenhuma taxa de vitória nem taxa de escolha foi registrada.',
   coreRead: [
     'Spirit Tail é o recurso que alimenta todo o kit: o LMB gera, o Spectral Surge gasta 1 carga por uso e a Fox Form Awakening drena continuamente. Ficar sem Spirit Tail é ficar sem kit.',
     'O Spectral Surge deixou de dar invulnerabilidade no patch 20261113: hoje ele cura, fere e aplica Charm de 0,4s em raio de 0,4m (era 0,6m). Sem imunidade, salvar um aliado de ultimate depende de cura antecipada, do Charm ou do escudo do Spirit Sanctuary.',
@@ -79,7 +79,7 @@ export const whiteFox: HeroGuide = {
       input: 'LMB',
       heading: 'O projétil que alimenta o kit inteiro',
       facts: [
-        'Yeowoo Guseul lança uma Fox Marble que quica no terreno ou em heróis e depois persegue o herói mais próximo. Fere inimigos, cura aliados e restaura Spirit Tail. A ficha imprime 120 m/s de velocidade (80 m/s em cada quique), alcance máximo de 35 m com 6 m por quique, dano de 40 no acerto direto e 25 no quique, cura de 55 no direto e 40 no quique, e cadência de 0,45 s por rodada.',
+        'Yeowoo Guseul lança uma Fox Marble que quica no terreno ou em heróis e depois persegue o herói mais próximo. Fere inimigos, cura aliados e restaura Spirit Tail. A ficha imprime 120 m/s de velocidade (100 m/s em cada quique), alcance máximo de 40 m com 6 m por quique, dano de 40 no acerto direto e 25 no quique, cura de 55 no direto e 40 no quique, e cadência de 0,45 s por rodada.',
         'O balance da Season 10 aumentou a cura no acerto direto de 50 para 55 e no quique de 35 para 40. É o único patch recente que tocou o dano ou a cura do LMB, e a direção foi de buff.',
         'Spirit Tail é o recurso central: gerado pelo LMB, consumido pelo Spectral Surge (1 carga por 120 de uso) e drenado continuamente pela Fox Form Awakening. Ficar sem Spirit Tail é ficar sem metade do kit.',
       ],
@@ -87,7 +87,7 @@ export const whiteFox: HeroGuide = {
         { label: 'Dano', value: '40 direto / 25 quique' },
         { label: 'Cura', value: '55 direto / 40 quique' },
         { label: 'Cadência', value: '0,45s' },
-        { label: 'Alcance', value: '35m (6m por quique)' },
+        { label: 'Alcance', value: '40m (6m por quique)' },
       ],
     },
     {
@@ -96,7 +96,7 @@ export const whiteFox: HeroGuide = {
       heading: 'Cura, Charm e a forma que drena recurso',
       facts: [
         'Spectral Surge consome 1 Spirit Tail e envia uma raposa espectral adiante. Cura os aliados que atravessa, fere os inimigos e aplica Charm de 0,4 segundos, forçando-os a andar na direção da White Fox. Desde o patch 20261113 não concede mais invulnerabilidade, e o raio de Charm caiu de 0,6 para 0,4 metros.',
-        'Fox Form Awakening entra no estado Awakened, transforma as Spirit Tails em caudas físicas, drena Spirit Tail e cura aliados próximos. Cooldown 15 segundos (o balance 20261211 anuncia 12 s, ainda não vigente). Cura no golpe 25 por acerto (era 40) e campo ao redor 40 por segundo (era 25/s), valores da ficha de 09/12/2026. Duração: 8 segundos base com +2s por cauda, até 12 segundos (patch 20261113; antes 7s base, +1s por cauda, máximo 9s). Nessa forma o Claw Strike causa 40 de dano (era 35) e o Predatory Pounce tem 4s de recarga (era 6s).',
+        'Fox Form Awakening entra no estado Awakened, transforma as Spirit Tails em caudas físicas, drena Spirit Tail e cura aliados próximos. Cooldown 12 segundos (eram 15 s até o patch 20261211). Cura no golpe 25 por acerto (era 40) e campo ao redor 40 por segundo (era 25/s), valores da ficha de 09/12/2026. Duração: 8 segundos base com +2s por cauda, até 12 segundos (patch 20261113; antes 7s base, +1s por cauda, máximo 9s). Nessa forma o Claw Strike causa 40 de dano (era 35) e alcança 5 m (era 4 m), e o Predatory Pounce tem 4s de recarga (era 6s).',
         'Tail Sweep no estado Awakened varre as caudas para frente e lança inimigos para cima. Cooldown 3 segundos, alcance 5 metros, 50 de dano. É a única ferramenta de CC do estado Awakened.',
       ],
       meter: [
@@ -133,7 +133,7 @@ export const whiteFox: HeroGuide = {
           rank: 3,
           ability: 'Yeowoo Guseul',
           label: 'Recarga do LMB',
-          baseEffect: 'Cadência de 0,45 s por rodada, 35 m de alcance e 6 m por quique.',
+          baseEffect: 'Cadência de 0,45 s por rodada, 40 m de alcance e 6 m por quique.',
           upgradeEffect: 'Reduz o cooldown do Yeowoo Guseul.',
           why: 'É a habilidade que gera Spirit Tail, então reduzir o cooldown é aumentar a frequência de recarga do recurso.',
           swapWhen: 'Troque quando o time precisar de mais cura contínua e menos controle de Charm.',
@@ -271,9 +271,9 @@ export const whiteFox: HeroGuide = {
       published: '2026-12-08',
       confidence: 'alta',
       takeaways: [
-        'Anunciado para a versão 20261211, ainda não vigente em 09/12/2026: Yeowoo Guseul com alcance máximo de 35 m para 40 m e velocidade do quique de 80 m/s para 100 m/s, Fox Form Awakening de 15 s para 12 s de cooldown e Claw Strike de 4 m para 5 m de alcance.',
+        'Version 20261211, vigente em 14/12/2026: Yeowoo Guseul com alcance máximo de 40 m e velocidade de quique de 100 m/s, Fox Form Awakening de 12 s de cooldown e Claw Strike de 5 m de alcance — os quatro campos já aparecem na ficha.',
         'O post não altera cura nem dano da White Fox; a queda da cura por golpe para 25 e o campo de 40/s vêm da ficha oficial de 09/12/2026, não deste balance.',
-        'A ficha de 09/12/2026 ainda imprime 35 m, 80 m/s, 15 s e 4 m nos quatro campos citados: publicar os valores do post antes da entrada em vigor deixaria o guia à frente do jogo.',
+        'A ficha de 14/12/2026 imprime os quatro valores do post (40 m, 100 m/s, 12 s e 5 m), com os quais o guia passa a trabalhar.',
       ],
     },
     {
@@ -388,7 +388,7 @@ export const whiteFox: HeroGuide = {
       kind: 'official',
       label: 'Oficiais (habilidades, balance posts e Team-Up)',
       count: 7,
-      status: 'Ficha vigente relida em 09/12/2026 (Fox Form Awakening com 25 de cura por golpe e campo de 40/s), página legada de habilidades mantida como snapshot, página de Team-Up e balance posts 20260612, 20260710, 20261113 e 20261211 lidos; o patch 20261113 (Temporada 11) define invulnerabilidade, escudo, duração da forma e vida da Kumiho, e o 20261211 anuncia cooldown e alcances ainda não refletidos na ficha.',
+      status: 'Ficha vigente relida em 09/12/2026 (Fox Form Awakening com 25 de cura por golpe e campo de 40/s), página legada de habilidades mantida como snapshot, página de Team-Up e balance posts 20260612, 20260710, 20261113 e 20261211 lidos; o patch 20261113 (Temporada 11) define invulnerabilidade, escudo, duração da forma e vida da Kumiho, e o 20261211 (12 s de recarga, 40 m, 100 m/s e 5 m) já está refletido na ficha relida em 14/12/2026.',
     },
     {
       kind: 'database',

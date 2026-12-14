@@ -622,7 +622,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
     "bannerUrl": "heroes/banners/cyclops.png",
     "selectionPortraitUrl": "heroes/select/cyclops.png",
     "selectionHoverUrl": "heroes/select/cyclops_champion.gif",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-14",
     "hook": "Ricochet Force ([key:E]) é o finalizador: auto-rastreia inimigos atrás de cobertura e devolve Bonus Health. Carregue-o disparando os primários — quem usa [key:E] no engage está jogando o kit ao contrário.",
     "sourceCount": 18,
     "nicknames": {
@@ -1887,7 +1887,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -7.5
     },
-    "lastVerified": "2026-11-15",
+    "lastVerified": "2026-12-14",
     "hook": "Reed não é um Duelist de tiro: é um frontliner que estica o braço. O valor dele é sobreviver à frente e cobrar o preço em área.",
     "sourceCount": 14,
     "nicknames": {
@@ -2700,7 +2700,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-17",
+    "lastVerified": "2026-12-14",
     "hook": "Troca de arma é o macete central: Adjudication e Deliverance recarregam a arma no holster automaticamente. Alterne entre as duas para manter dano contínuo sem parar para recarregar.",
     "sourceCount": 10,
     "nicknames": {
@@ -2972,7 +2972,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 10
     },
-    "lastVerified": "2026-12-09",
+    "lastVerified": "2026-12-14",
     "hook": "Spirit Tail é o recurso que alimenta todo o kit: o LMB gera, o Spectral Surge gasta 1 carga por uso e a Fox Form Awakening drena continuamente. Ficar sem Spirit Tail é ficar sem kit.",
     "sourceCount": 10,
     "nicknames": {
