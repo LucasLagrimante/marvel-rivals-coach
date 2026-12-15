@@ -21,14 +21,14 @@ export const theThing: HeroGuide = {
     surfaceRgb: '26, 18, 8',
   },
   roles: ['vanguard'],
-  lastVerified: '2026-11-18',
+  lastVerified: '2026-12-15',
   confidenceSummary:
-    'Números e teclas reconferidos em 18/11/2026 na ficha oficial do herói: 725 HP, 6 m/s; Rocky Jab em sequência dupla de 40 por golpe (0,33s entre golpes, 1s entre séries); Stone Haymaker 55 + 8% da vida máxima, 8m de alcance e Vida Bônus até 150; Yancy Street Charge com 12s de recarga, 5s de duração e 200 de Vida Bônus; Clobberin\' Time com 2800 de energia, 100 de dano, 2,5s de stun e alcance de até 18m. O guia tratava Embattled Leap e Battle Blitz como uma única habilidade na tecla E: são duas, com Embattled Leap no E (20% de redução de dano para si e para aliados a 5m do pouso por 3s) e Battle Blitz no F (20% de Vulnerabilidade por 3s), ambas com 20m de alcance, 3s de recarga base e duas cargas de 10s. A redução de 25% publicada antes era da wiki e não bate com a ficha. Team-Ups conferidos no bundle oficial vivo: Two in One (Human Torch, C) e Unbreakable Forces (Invisible Woman, C).',
+    'Números e teclas reconferidos em 18/11/2026 na ficha oficial do herói: 725 HP, 6 m/s; Rocky Jab em sequência dupla de 40 por golpe (0,33s entre golpes, 1s entre séries); Stone Haymaker 55 + 8% da vida máxima, 8m de alcance e Vida Bônus até 150; Yancy Street Charge com 12s de recarga, 5s de duração e 200 de Vida Bônus; Clobberin\' Time com 3100 de energia, 100 de dano, 2,5s de stun e alcance de até 18m. O guia tratava Embattled Leap e Battle Blitz como uma única habilidade na tecla E: são duas, com Embattled Leap no E (20% de redução de dano para si e para aliados a 5m do pouso por 3s) e Battle Blitz no F (20% de Vulnerabilidade por 3s), ambas com 20m de alcance, 3s de recarga base e duas cargas de 10s. A redução de 25% publicada antes era da wiki e não bate com a ficha. Team-Ups conferidos no bundle oficial vivo: Two in One (Human Torch, C) e Unbreakable Forces (Invisible Woman, C). Releitura da ficha em 15/12/2026: o Clobberin\' Time passou a imprimir 3100 de energia (era 2800).',
   coreRead: [
     'Unyielding Will (Passiva) é o diferencial: imune a knockback, launch-up e displacement — mas NÃO a freeze. Luna Snow ainda o congela. Use a imunidade para manter posição em fights de ponto.',
     'Stone Haymaker ([key:RMB]) é o transformador: 55 + 8% HP máx do alvo, avança 3m ao atacar, ganha até 150 de HP bônus. Acertar inimigo voador o faz cair ao chão — abra para burst.',
     'Yancy Street Charge ([key:Shift]) dura 5s, cria a zona que impede mobilidade inimiga, recarrega em 12s e dá 200 de Vida Bônus durante a carga. Ótimo para chokepoints e payload.',
-    'Clobberin\' Time ([key:Q]) é o ultimate de teamfight: fissura que avança até 18m pelo chão, 100 de dano, stun de 2,5s e 2800 de energia. Ative quando 3+ inimigos estiverem agrupados.',
+    'Clobberin\' Time ([key:Q]) é o ultimate de teamfight: fissura que avança até 18m pelo chão, 100 de dano, stun de 2,5s e 3100 de energia. Ative quando 3+ inimigos estiverem agrupados.',
   ],
   teamUps: {
     summary:
@@ -106,7 +106,7 @@ export const theThing: HeroGuide = {
         'The Thing opera como um brawler de linha de frente: avance, crie espaço com Yancy Street Charge, e sustente dano com Rocky Jab e Stone Haymaker. Use Embattled Leap para proteger aliados e Battle Blitz para iniciar engajamentos.',
         'Yancy Street Charge é o controle de área: dura 5s e a zona impede mobilidade inimiga. Use em chokepoints, payload e para punir inimigos que tentam escapar.',
         'Stone Haymaker é o transformador: 55 + 8% HP máx do alvo, avança 3m, ganha até 150 de HP bônus. Acertar inimigo voador o faz cair — abra para burst.',
-        'Clobberin\' Time é o ultimate de teamfight: fissura que avança até 18m, 100 de dano, stun de 2,5s e 2800 de energia. Ative quando 3+ inimigos estiverem agrupados.',
+        'Clobberin\' Time é o ultimate de teamfight: fissura que avança até 18m, 100 de dano, stun de 2,5s e 3100 de energia. Ative quando 3+ inimigos estiverem agrupados.',
       ],
       priorityKicker: 'Sequência',
       priorityTitle: 'Prioridade de habilidades',
@@ -154,7 +154,7 @@ export const theThing: HeroGuide = {
           input: 'Q',
           ability: 'Clobberin\' Time',
           label: 'Ultimate de teamfight — stun em área',
-          why: '100 de dano, alcance de até 18m, stun de 2,5s e 2800 de energia. Fissura que avança pelo chão. Ative quando 3+ inimigos estiverem agrupados em objetivo ou teamfight.',
+          why: '100 de dano, alcance de até 18m, stun de 2,5s e 3100 de energia. Fissura que avança pelo chão. Ative quando 3+ inimigos estiverem agrupados em objetivo ou teamfight.',
           swapWhen: 'Se Clobberin\' Time está em CD, use Yancy Street Charge + Stone Haymaker para controle de área e burst.',
           sourceIds: ['wiki-the-thing'],
         },
@@ -182,7 +182,7 @@ export const theThing: HeroGuide = {
           'Yancy Street Charge ([key:Shift]) tem 12s de recarga e 5s de duração. Lança inimigos para cima e cria a zona que impede mobilidade enquanto está ativa. Ganha 200 de Vida Bônus durante a carga.',
           'Stone Haymaker ([key:RMB]) tem 55 + 8% HP máx do alvo, avança 3m, ganha até 150 de HP bônus. Acertar inimigo voador o faz cair ao chão.',
           'Rocky Jab ([key:LMB]) tem 40 de dano por golpe em sequência dupla (0,33s entre golpes, 1s entre séries), com 4m de alcance.',
-          'Clobberin\' Time ([key:Q]) tem 100 de dano, alcance de até 18m, stun de 2,5s e custa 2800 de energia.',
+          'Clobberin\' Time ([key:Q]) tem 100 de dano, alcance de até 18m, stun de 2,5s e custa 3100 de energia.',
         ],
         drills: [
           'Treino 1: no modo prática, use Yancy Street Charge em um dummy e confirme que a zona impede o uso de habilidades de mobilidade. Meça a duração da carga (5s).',
@@ -255,7 +255,7 @@ export const theThing: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'Ficha oficial consultada em 18/11/2026: 725 HP, 6 m/s. Rocky Jab com 40 por golpe em dupla sequência (0,33s entre golpes, 1s entre séries, 4m); Stone Haymaker 55 + 8% da vida máxima, 8m, Vida Bônus até 150 e queda de alvos voadores.',
-        'Yancy Street Charge: 12s de recarga, 5s de duração, 200 de Vida Bônus, 100% de bônus de movimento. Clobberin\' Time: 2800 de energia, 100 de dano, 2,5s de stun, fissura de até 18m.',
+        'Yancy Street Charge: 12s de recarga, 5s de duração, 200 de Vida Bônus, 100% de bônus de movimento. Clobberin\' Time: 3100 de energia, 100 de dano, 2,5s de stun, fissura de até 18m.',
         'Embattled Leap (E) e Battle Blitz (F) são habilidades distintas: 20m de alcance, 3s de recarga base e duas cargas de 10s cada; 20% de redução de dano (E) e 20% de Vulnerabilidade (F), ambos por 3s num raio de 5m do pouso.',
         'A ficha mostra 5s de duração no Yancy Street Charge, enquanto o balance 20260911 registrou a redução de 5s para 4s e a wiki ainda publica 4s: prevalece a ficha atual, e a divergência fica registrada.',
       ],

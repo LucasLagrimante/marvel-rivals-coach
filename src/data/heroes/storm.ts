@@ -21,14 +21,14 @@ export const storm: HeroGuide = {
     surfaceRgb: '10, 22, 40',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-18',
+  lastVerified: '2026-12-15',
   confidenceSummary:
-    'Números e teclas reconferidos em 18/11/2026 na ficha oficial do herói (HTML da página de heróis): Wind Blade 60 por rodada com queda de 15m a 30m (60%), Bolt Rush 80 com 8s, Weather Control no Shift (+16% de movimento para Storm e +8% para aliados no Tornado; +12% de dano para Storm e +8% para aliados no Thunder) e Goddess Boost no E. O guia publicava Weather Control no E, Goddess Boost no F, Thunder com +16,6% e Wind Blade de 50 sem queda — tudo defasado. Omega Hurricane custa 3400, dá 450 de Vida Bônus e 80 de dano por golpe em raio de 8m por 5s. Team-Ups conferidos no bundle oficial vivo: God of Thunder (Thor, LMB) e Jaws of Fate (Jeff the Land Shark, C). Batru de 31/10 segue como medição de dupla, não prova causal do Team-Up.',
+    'Números e teclas reconferidos em 18/11/2026 na ficha oficial do herói (HTML da página de heróis): Wind Blade 60 por rodada com queda de 15m a 30m (75%), Bolt Rush 80 com 8s, Weather Control no Shift (+16% de movimento para Storm e +8% para aliados no Tornado; +12% de dano para Storm e +8% para aliados no Thunder) e Goddess Boost no E. O guia publicava Weather Control no E, Goddess Boost no F, Thunder com +16,6% e Wind Blade de 50 sem queda — tudo defasado. Omega Hurricane custa 3400, dá 450 de Vida Bônus e 80 de dano por golpe em raio de 8m por 4,5s. Team-Ups conferidos no bundle oficial vivo: God of Thunder (Thor, LMB) e Jaws of Fate (Jeff the Land Shark, C). Batru de 31/10 segue como medição de dupla, não prova causal do Team-Up. Releitura da ficha em 15/12/2026: Wind Blade com queda a 75% em 30m (era 60%) e Omega Hurricane com 4,5s de tornado (era 5s).',
   coreRead: [
     'Weather Control ([key:Shift]) é o coração do kit: Tornado dá +16% de velocidade para Storm e +8% para aliados; Thunder dá +12% de dano para Storm e +8% para aliados. Alterne conforme a situação e nunca entre no combate sem o buff ativo.',
-    'Wind Blade ([key:LMB]) é o dano principal: 60 de dano por rodada, perfurante, com queda a partir de 15m (60% do dano em 30m). Use para pressionar à distância e finalizar alvos com HP baixo.',
+    'Wind Blade ([key:LMB]) é o dano principal: 60 de dano por rodada, perfurante, com queda a partir de 15m (75% do dano em 30m). Use para pressionar à distância e finalizar alvos com HP baixo.',
     'Bolt Rush ([key:RMB]) é o burst: 80 de dano numa coluna de 1m de raio por 40m de altura, com 8s de recarga. Combine com Thunder para maximizar o dano em alvos prioritários.',
-    'Omega Hurricane ([key:Q]) é o ultimate de team fight: 3400 de energia, 5s de ciclone, 80 de dano por golpe em raio de 8m e 450 de Vida Bônus para Storm. Use em objetivos ou para virar briga em desvantagem numérica.',
+    'Omega Hurricane ([key:Q]) é o ultimate de team fight: 3400 de energia, 4,5s de ciclone, 80 de dano por golpe em raio de 8m e 450 de Vida Bônus para Storm. Use em objetivos ou para virar briga em desvantagem numérica.',
   ],
   teamUps: {
     summary:
@@ -92,7 +92,7 @@ export const storm: HeroGuide = {
       name: 'Wind Blade',
       input: 'LMB',
       facts: [
-        '60 de dano por rodada, perfurante, com queda a partir de 15m: 60% do dano em 30m.',
+        '60 de dano por rodada, perfurante, com queda a partir de 15m: 75% do dano em 30m.',
         '12 munição, 2 rodadas por segundo, projétil a 150 m/s. Recarga automática.',
         'Não atravessa deployables (barreiras, escudos).',
         'Com God of Thunder, vira hitscan com detonação ao atingir.',
@@ -135,7 +135,7 @@ export const storm: HeroGuide = {
           input: 'LMB',
           ability: 'Wind Blade',
           label: 'Dano principal — pressão à distância',
-          why: '60 de dano por rodada, perfurante, com queda a partir de 15m (60% em 30m). É a fonte de dano primária — use para pressionar e finalizar.',
+          why: '60 de dano por rodada, perfurante, com queda a partir de 15m (75% em 30m). É a fonte de dano primária — use para pressionar e finalizar.',
           swapWhen: 'Com God of Thunder, vira hitscan com detonação — ainda mais forte.',
           sourceIds: ['wiki-storm', 'rivalsmeta-storm'],
         },
@@ -162,7 +162,7 @@ export const storm: HeroGuide = {
           input: 'Q',
           ability: 'Omega Hurricane',
           label: 'Ultimate de team fight',
-          why: '3400 de energia: 5s de ciclone, 80 de dano por golpe em raio de 8m e 450 de Vida Bônus para Storm.',
+          why: '3400 de energia: 4,5s de ciclone, 80 de dano por golpe em raio de 8m e 450 de Vida Bônus para Storm.',
           swapWhen: 'Use em objetivos ou para virar briga em desvantagem numérica.',
           sourceIds: ['wiki-storm', 'rivalsmeta-storm'],
         },
@@ -181,7 +181,7 @@ export const storm: HeroGuide = {
           bestUse:
             'Contra 3+ inimigos agrupados em objetivo (ponto ou payload), ou para virar briga em desvantagem numérica.',
           execution:
-            'Ative com [key:Q] e mova-se em direção ao cluster inimigo. O ciclone puxa inimigos próximos e causa 80 de dano por golpe (2 golpes por segundo) em raio de 8m por 5s; Storm recebe 450 de Vida Bônus e o Weather Control fica desativado no período.',
+            'Ative com [key:Q] e mova-se em direção ao cluster inimigo. O ciclone puxa inimigos próximos e causa 80 de dano por golpe (2 golpes por segundo) em raio de 8m por 4,5s; Storm recebe 450 de Vida Bônus e o Weather Control fica desativado no período.',
           upgradeValue:
             'O ultimate desativa Weather Control durante seu uso — planeje o timing para não ficar sem buff de equipe.',
         },
@@ -276,9 +276,9 @@ export const storm: HeroGuide = {
       published: 'consulta em 2026-11-18',
       confidence: 'alta',
       takeaways: [
-        'Ficha oficial consultada em 18/11/2026: 250 HP, 6 m/s; Wind Blade 60 por rodada, 150 m/s, queda a partir de 15m até 60% em 30m, 12 munição e 2 rodadas por segundo.',
+        'Ficha oficial consultada em 18/11/2026 e relida em 15/12/2026: 250 HP, 6 m/s; Wind Blade 60 por rodada, 150 m/s, queda a partir de 15m até 75% em 30m, 12 munição e 2 rodadas por segundo.',
         'Bolt Rush 80 de dano em campo cilíndrico de 1m de raio por 40m de altura, 8s de recarga. Weather Control no Shift (Tornado +16%/+8% de movimento; Thunder +12%/+8% de dano) e Goddess Boost no E (8s de duração, 15s de recarga; aprimorado +40%/+20% e +25%/+15%).',
-        'Omega Hurricane: 3400 de energia, 5s de duração, 8m de raio, 80 de dano por golpe (2 golpes por segundo) e 450 de Vida Bônus. A ficha não publica cooldown para a troca de clima do Weather Control.',
+        'Omega Hurricane: 3400 de energia, 4,5s de duração (5s de seleção), 8m de raio, 80 de dano por golpe (2 golpes por segundo) e 450 de Vida Bônus. A ficha não publica cooldown para a troca de clima do Weather Control.',
         'Esta ficha contradiz os valores que o guia publicava (Wind Blade 50 sem queda, Bolt Rush 70/6s, Thunder +16,6%, Weather Control no E e Goddess Boost no F) e prevalece sobre eles.',
       ],
     },

@@ -795,7 +795,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -18
     },
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-15",
     "hook": "Carga não se perde no whiff: a Attack Charge só entra em conta quando o golpe ACERTA, então arremessar lança sem alvo na frente não custa nada. E o escudo ([key:RMB]) converte 35% do dano absorvido em carga — os 350 de escudo valem até ~120 de carga, então segurar [key:RMB] no fogo inimigo é a forma mais rápida de ficar com a lança carregada sem sair da luta.",
     "sourceCount": 18,
     "nicknames": {
@@ -1334,7 +1334,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-15",
     "hook": "O pulo carregado é a habilidade mais valiosa do Hulk: mantenha-o sempre pronto, porque ele é a forma de entrar, de derrubar voadores e de sair sem gastar ultimate.",
     "sourceCount": 15,
     "nicknames": {
@@ -2052,7 +2052,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-15",
     "hook": "Nightcrawler é um Strategist de 275 de vida cujos três teleportes produzem cura e não são só mobilidade: Swift Intervention ([key:Shift]) leva você até um aliado, Smoke Shift ([key:E]) marca o ponto e volta para ele no terceiro estágio, e Tandem Teleport ([key:F]) leva você até o aliado e traz o aliado de volta para o seu ponto original.",
     "sourceCount": 3,
     "nicknames": {
@@ -2592,7 +2592,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 7
     },
-    "lastVerified": "2026-11-18",
+    "lastVerified": "2026-12-15",
     "hook": "Weather Control ([key:Shift]) é o coração do kit: Tornado dá +16% de velocidade para Storm e +8% para aliados; Thunder dá +12% de dano para Storm e +8% para aliados. Alterne conforme a situação e nunca entre no combate sem o buff ativo.",
     "sourceCount": 10,
     "nicknames": {
@@ -2754,7 +2754,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-18",
+    "lastVerified": "2026-12-15",
     "hook": "Unyielding Will (Passiva) é o diferencial: imune a knockback, launch-up e displacement — mas NÃO a freeze. Luna Snow ainda o congela. Use a imunidade para manter posição em fights de ponto.",
     "sourceCount": 8,
     "nicknames": {
@@ -2808,7 +2808,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 14
     },
-    "lastVerified": "2026-12-11",
+    "lastVerified": "2026-12-15",
     "hook": "A janela de Mjölnir energizado dura 5s: depois de gastar Thorforce, acerte um Mjölnir Bash antes que expire para recuperar 1 carga. Dica prática: não gaste o próximo recurso antes de confirmar esse acerto — a habilidade seguinte reinicia a janela e pode desperdiçar o ciclo.",
     "sourceCount": 13,
     "nicknames": {
