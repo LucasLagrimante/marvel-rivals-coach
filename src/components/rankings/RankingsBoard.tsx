@@ -1,15 +1,14 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
-import type { CSSProperties, MouseEvent, PointerEvent as ReactPointerEvent } from 'react'
+import { useCallback, useState } from 'react'
+import type { CSSProperties, MouseEvent } from 'react'
 import { ChevronDown } from 'lucide-react'
 import { rankings } from '../../data/rankings'
 import { roleIcon, roleLabel } from '../../lib/roles'
 import { heroPath } from '../../lib/routes'
 import { getGuide } from '../../lib/guides'
+import { useHoverPreview } from '../../hooks/useHoverPreview'
 import { Chip } from '../ui/Chip'
 import type { RankingEntry, RoleKey } from '../../types'
 import './RankingsBoard.css'
-
-const HOVER_LINGER_MS = 900
 
 const DEFAULT_VISIBLE = 5
 const MEDALS = ['ouro', 'prata', 'bronze']
@@ -45,80 +44,22 @@ function RankingRow({
   const guide = entry.guideId ? getGuide(entry.guideId) : getGuide(entry.slug)
   const guideId = guide?.id
 
-  // Hover state — mesmo comportamento dos manuais
-  const [isMouseMode, setIsMouseMode] = useState<boolean | null>(null)
-  const [isHovering, setIsHovering] = useState(false)
-  const [hoverLoaded, setHoverLoaded] = useState(false)
+  // Hover/arm — mesmo comportamento dos manuais (useHoverPreview)
   const [armed, setArmed] = useState(false)
-  const lastInputWasTouch = useRef(false)
-  const lingerRef = useRef<number | null>(null)
-
-  const clearLinger = useCallback(() => {
-    if (lingerRef.current !== null) {
-      window.clearTimeout(lingerRef.current)
-      lingerRef.current = null
-    }
-  }, [])
-
-  useEffect(() => clearLinger, [clearLinger])
-
-  const startHover = useCallback(() => {
-    clearLinger()
-    setIsMouseMode(true)
-    setIsHovering(true)
-  }, [clearLinger])
-
-  const endHover = useCallback(() => {
-    clearLinger()
-    lingerRef.current = window.setTimeout(() => {
-      setIsHovering(false)
-      lingerRef.current = null
-    }, HOVER_LINGER_MS)
-  }, [clearLinger])
-
-  const handlePointerEnter = (event: ReactPointerEvent<HTMLAnchorElement>) => {
-    const isTouch = event.pointerType === 'touch' || event.pointerType === 'pen'
-    lastInputWasTouch.current = isTouch
-    if (isTouch) {
-      setIsMouseMode(false)
-      return
-    }
-    startHover()
-  }
-
-  const handlePointerLeave = (event: ReactPointerEvent<HTMLAnchorElement>) => {
-    if (event.pointerType === 'touch' || event.pointerType === 'pen') return
-    endHover()
-  }
-
-  const handlePointerDown = (event: ReactPointerEvent<HTMLAnchorElement>) => {
-    if (event.pointerType === 'touch' || event.pointerType === 'pen') {
-      lastInputWasTouch.current = true
-      setIsMouseMode(false)
-    }
-  }
-
-  const handleFocus = () => {
-    if (lastInputWasTouch.current) return
-    startHover()
-  }
+  const arm = useCallback(() => setArmed(true), [])
+  const hover = useHoverPreview({ heroId: guideId, armed, onArm: arm })
 
   const handleClick = (event: MouseEvent<HTMLAnchorElement>) => {
-    if (isMouseMode === false && !armed) {
-      event.preventDefault()
-      clearLinger()
-      setArmed(true)
-      return
-    }
+    if (!hover.handleClick(event)) return
     if (guideId) {
       onSelectHero(guideId, event, role)
     }
   }
 
   const animationArt = guide?.selectionHoverUrl
-  const showAnimation = Boolean(animationArt) && (isMouseMode === false ? armed : isHovering)
-  const showHoverLayer = showAnimation && hoverLoaded
-  const isArmed = isMouseMode === false && armed
+  const showAnimation = Boolean(animationArt) && hover.showAnimation
+  const showHoverLayer = showAnimation && hover.hoverLoaded
+  const isArmed = hover.isArmed
 
   const content = (
     <>
@@ -130,8 +71,8 @@ function RankingRow({
             className="ranking-portrait-hover"
             src={animationArt}
             alt=""
-            onLoad={() => setHoverLoaded(true)}
-            onError={() => setHoverLoaded(false)}
+            onLoad={() => hover.setHoverLoaded(true)}
+            onError={() => hover.setHoverLoaded(false)}
           />
         ) : null}
       </span>
@@ -169,11 +110,11 @@ function RankingRow({
         className={`ranking-row-body ${showAnimation ? 'is-hovering' : ''} ${showHoverLayer ? 'hover-ready' : ''} ${isArmed ? 'is-armed' : ''}`}
         href={heroPath(guideId)}
         onClick={handleClick}
-        onPointerEnter={handlePointerEnter}
-        onPointerLeave={handlePointerLeave}
-        onPointerDown={handlePointerDown}
-        onFocus={handleFocus}
-        onBlur={endHover}
+        onPointerEnter={hover.handlePointerEnter}
+        onPointerLeave={hover.handlePointerLeave}
+        onPointerDown={hover.handlePointerDown}
+        onFocus={hover.handleFocus}
+        onBlur={hover.handleBlur}
         title={`Abrir guia de ${entry.name}`}
       >
         {content}
