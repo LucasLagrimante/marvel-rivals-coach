@@ -224,5 +224,118 @@ class AuditOfficialRosterTests(unittest.TestCase):
         self.assertEqual(problems, [])
 
 
+class AuditGuideRecencyTests(unittest.TestCase):
+    def _write_guide(self, root: Path, slug: str, last_verified: str | None) -> None:
+        guides_dir = root / "src" / "data" / "heroes"
+        guides_dir.mkdir(parents=True, exist_ok=True)
+        body = "export const guide = {\n  roles: ['duelist'],\n"
+        if last_verified is not None:
+            body += f"  lastVerified: '{last_verified}',\n"
+        body += "}\n"
+        (guides_dir / f"{slug}.ts").write_text(body, encoding="utf-8")
+
+    def _write_rankings(self, root: Path, season_start: str) -> None:
+        path = root / "src" / "data" / "rankings.ts"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(
+            f"export const rankings = {{\n  seasonStart: '{season_start}',\n}}\n",
+            encoding="utf-8",
+        )
+
+    def test_guia_anterior_ao_season_start_e_sinalizado(self) -> None:
+        from tempfile import TemporaryDirectory
+        from daily_validators import audit_guide_recency
+
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self._write_guide(root, "gorr", "2026-11-01")
+
+            stale = audit_guide_recency(root, "2026-11-14")
+
+        self.assertEqual(stale, [{"slug": "gorr", "lastVerified": "2026-11-01", "daysBehind": 13}])
+
+    def test_guia_revalidado_na_temporada_nao_e_sinalizado(self) -> None:
+        from tempfile import TemporaryDirectory
+        from daily_validators import audit_guide_recency
+
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self._write_guide(root, "on-start", "2026-11-14")
+            self._write_guide(root, "inside-season", "2026-11-20")
+            self._write_guide(root, "today", "2026-12-17")
+
+            stale = audit_guide_recency(root, "2026-11-14")
+
+        self.assertEqual(stale, [])
+
+    def test_guia_sem_last_verified_tambem_e_sinalizado(self) -> None:
+        from tempfile import TemporaryDirectory
+        from daily_validators import audit_guide_recency
+
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self._write_guide(root, "sem-data", None)
+
+            stale = audit_guide_recency(root, "2026-11-14")
+
+        self.assertEqual(stale, [{"slug": "sem-data", "lastVerified": "", "daysBehind": None}])
+
+    def test_cli_retorna_3_quando_ha_guia_anterior_a_temporada(self) -> None:
+        import contextlib
+        import io
+        from tempfile import TemporaryDirectory
+        from daily_validators import main
+
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self._write_rankings(root, "2026-11-14")
+            self._write_guide(root, "gorr", "2026-11-01")
+            self._write_guide(root, "mantis", "2026-12-17")
+            output = io.StringIO()
+
+            with contextlib.redirect_stdout(output):
+                code = main(["recencia", "--root", str(root)])
+
+        self.assertEqual(code, 3)
+        self.assertIn("[PENDENTE]", output.getvalue())
+        self.assertIn("gorr", output.getvalue())
+        self.assertNotIn("mantis", output.getvalue())
+
+    def test_cli_retorna_0_quando_todos_os_guias_estao_na_temporada(self) -> None:
+        import contextlib
+        import io
+        from tempfile import TemporaryDirectory
+        from daily_validators import main
+
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            self._write_rankings(root, "2026-11-14")
+            self._write_guide(root, "mantis", "2026-12-17")
+            output = io.StringIO()
+
+            with contextlib.redirect_stdout(output):
+                code = main(["recencia", "--root", str(root)])
+
+        self.assertEqual(code, 0)
+        self.assertIn("[OK]", output.getvalue())
+
+    def test_cli_retorna_1_quando_ranking_nao_declara_season_start(self) -> None:
+        import contextlib
+        import io
+        from tempfile import TemporaryDirectory
+        from daily_validators import main
+
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            rankings = root / "src" / "data" / "rankings.ts"
+            rankings.parent.mkdir(parents=True, exist_ok=True)
+            rankings.write_text("export const rankings = {}\n", encoding="utf-8")
+
+            with contextlib.redirect_stderr(io.StringIO()):
+                code = main(["recencia", "--root", str(root)])
+
+        self.assertEqual(code, 1)
+
+
 if __name__ == "__main__":
     unittest.main()

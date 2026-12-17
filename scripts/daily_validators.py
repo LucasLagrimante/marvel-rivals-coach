@@ -5,6 +5,7 @@ import json
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Callable, Iterator
@@ -546,6 +547,65 @@ def audit_official_roster(
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
+GUIDE_LAST_VERIFIED_RE = re.compile(r"\blastVerified\s*:\s*['\"](\d{4}-\d{2}-\d{2})['\"]")
+SEASON_START_RE = re.compile(r"\bseasonStart\s*:\s*['\"](\d{4}-\d{2}-\d{2})['\"]")
+
+
+def read_season_start(rankings_path: Path) -> str:
+    """Lê seasonStart do rankings.ts gerado; falha explícita se ausente."""
+    text = rankings_path.read_text(encoding="utf-8")
+    match = SEASON_START_RE.search(text)
+    if not match:
+        raise RankingsParseError(f"seasonStart ausente em {rankings_path}")
+    return match.group(1)
+
+
+def guide_files(project_root: Path) -> list[Path]:
+    heroes_dir = project_root / "src" / "data" / "heroes"
+    return [path for path in sorted(heroes_dir.glob("*.ts")) if path.name != "index.ts"]
+
+
+def audit_guide_recency(project_root: Path, season_start: str) -> list[dict]:
+    """Lista guias cujo lastVerified antecede o início da temporada publicada."""
+    stale: list[dict] = []
+    for path in guide_files(project_root):
+        match = GUIDE_LAST_VERIFIED_RE.search(path.read_text(encoding="utf-8"))
+        if not match:
+            stale.append({"slug": path.stem, "lastVerified": "", "daysBehind": None})
+            continue
+        last_verified = match.group(1)
+        if last_verified >= season_start:
+            continue
+        stale.append({
+            "slug": path.stem,
+            "lastVerified": last_verified,
+            "daysBehind": (date.fromisoformat(season_start) - date.fromisoformat(last_verified)).days,
+        })
+    return stale
+
+
+def _audit_guide_recency_cli(root: Path) -> int:
+    try:
+        season_start = read_season_start(root / "src" / "data" / "rankings.ts")
+    except (OSError, RankingsParseError) as error:
+        print(f"[FALHA] ranking sem seasonStart legivel: {error}", file=sys.stderr)
+        return 1
+    guides = guide_files(root)
+    stale = audit_guide_recency(root, season_start)
+    if not stale:
+        print(f"[OK] guias na temporada {season_start}: {len(guides)} de {len(guides)} com lastVerified >= seasonStart")
+        return 0
+    print(f"[PENDENTE] {len(stale)} de {len(guides)} guias com lastVerified anterior ao inicio da temporada {season_start}")
+    for item in stale:
+        if item["daysBehind"] is None:
+            print(f"[PENDENTE]   {item['slug']}: sem lastVerified")
+        else:
+            print(
+                f"[PENDENTE]   {item['slug']}: lastVerified {item['lastVerified']} "
+                f"({item['daysBehind']} dias antes de {season_start})"
+            )
+    return 3
+
 
 def _validate_rankings_paths(paths: list[Path]) -> int:
     snapshots: list[tuple[Path, list[dict]]] = []
@@ -619,10 +679,17 @@ def main(argv: list[str] | None = None) -> int:
     rankings_parser = subparsers.add_parser("rankings", help="audita snapshot(s) e compara-os em ordem")
     rankings_parser.add_argument("snapshots", nargs="+", type=Path)
     subparsers.add_parser("roster", help="confere o roster oficial contra nomes/roles dos guias locais")
+    recency_parser = subparsers.add_parser(
+        "recencia",
+        help="lista guias com lastVerified anterior ao seasonStart do ranking (exit 3 = pendencia)",
+    )
+    recency_parser.add_argument("--root", type=Path, default=PROJECT_ROOT)
     arguments = parser.parse_args(argv)
 
     if arguments.command == "rankings":
         return _validate_rankings_paths(arguments.snapshots)
+    if arguments.command == "recencia":
+        return _audit_guide_recency_cli(arguments.root)
     return _validate_official_roster()
 
 
