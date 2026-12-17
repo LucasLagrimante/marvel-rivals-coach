@@ -75,6 +75,7 @@ if git rev-parse --verify --quiet "origin/$BRANCH" >/dev/null; then
 fi
 
 FAILURES=()
+PENDINGS=()
 run_step() {
   local name="$1"; shift
   say "--- $name ---"
@@ -82,6 +83,34 @@ run_step() {
   "$@" >> "$LOG" 2>&1 || rc=$?
   if [ "$rc" -eq 0 ]; then
     say "[OK] $name"
+    return 0
+  fi
+  say "[FALHOU rc=$rc] $name"
+  FAILURES+=("$name (rc=$rc)")
+  return "$rc"
+}
+
+# Passo que pode terminar como pendência explícita (rc=3): o achado aparece no
+# stdout/log e no resumo, mas não bloqueia o commit das demais checagens. Qualquer
+# outro rc continua sendo falha real.
+run_pending_step() {
+  local name="$1"; shift
+  say "--- $name ---"
+  local output="" rc=0 line=""
+  output="$("$@" 2>&1)" || rc=$?
+  printf '%s\n' "$output" >> "$LOG"
+  if [ "$rc" -eq 0 ]; then
+    say "[OK] $name"
+    return 0
+  fi
+  if [ "$rc" -eq 3 ]; then
+    say "[PENDENTE rc=3] $name"
+    printf '%s\n' "$output" | while IFS= read -r line; do
+      case "$line" in
+        \[PENDENTE\]*) say "$line" ;;
+      esac
+    done
+    PENDINGS+=("$name (rc=3)")
     return 0
   fi
   say "[FALHOU rc=$rc] $name"
@@ -99,6 +128,7 @@ else
   say "--- teamup-audit pulada (--skip-teamup-audit/--incremental) ---"
 fi
 run_step "validators-roster" python3 scripts/daily_validators.py roster || true
+run_pending_step "guides-recencia" python3 scripts/daily_validators.py recencia || true
 run_step "tests" python3 -m unittest discover -s tests -q || true
 run_step "eslint" npx eslint src || true
 run_step "build" npm run build || true
@@ -113,11 +143,17 @@ fi
 if [ "${#FAILURES[@]}" -gt 0 ]; then
   say "=== RESULTADO: FALHOU ==="
   printf ' - %s\n' "${FAILURES[@]}" | tee -a "$LOG"
+  if [ "${#PENDINGS[@]}" -gt 0 ]; then
+    printf ' ! pendencia: %s\n' "${PENDINGS[@]}" | tee -a "$LOG"
+  fi
   say "nada foi commitado nem enviado. Log: $LOG"
   exit 1
 fi
 
 say "=== RESULTADO: todas as checagens passaram ==="
+if [ "${#PENDINGS[@]}" -gt 0 ]; then
+  say "=== PENDENCIAS: ${PENDINGS[*]} (detalhes no log $LOG) ==="
+fi
 CHANGES="$(git status --porcelain)"
 if [ -z "$CHANGES" ] && [ "$FORCE_PUSH" -eq 0 ]; then
   say "sem mudanças para commitar. Log: $LOG"
