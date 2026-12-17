@@ -29,7 +29,7 @@ export const invisibleWoman: HeroGuide = {
     surfaceRgb: '7, 19, 27',
   },
   roles: ['strategist'],
-  lastVerified: '2026-12-12',
+  lastVerified: '2026-12-17',
   confidenceSummary:
     'Force Physics continua em 50 de dano e empurrão de 10m segundo o balance post de 15/05/2026. O balance post oficial de 11/09 reduziu a cura de retorno de Orb Projection de 45 para 40 e deu a Veiled Step uma janela inicial de 1s em que dano não quebra stealth; o patch de 29/10 corrigiu o bug que deixava outras habilidades manterem stealth após Veiled Step. Esses posts prevalecem sobre a ficha estática e relatos comunitários antigos. Revisão de 22/11/2026 contra a ficha oficial e o balance 20261113: Veiled Step agora tem 8s de recarga (era 6s), o slow do Psionic Vortex caiu para 40% no centro e subiu para 20% na borda (era 50%/0%), a cura de saída da Orb Projection é 50 (não 45), o Guardian Shield cura Sue em 20/s (não 15/s) e a Invisible Boundary cura 200/s com custo de 4300 de energia (não 180/s e 4500). Team-Ups e nomes conferidos no bundle oficial vivo em 02/11/2026. Releitura da ficha em 08/12/2026: o dano do campo do Psionic Vortex caiu de 35/s para 25/s, confirmado no __HERO_DATA__ por HTTP direto; o patch 20261203 nao cita a Mulher Invisivel, entao o valor entra pela ficha vigente, nao por balance post. O balance post Version 20261211 (08/12) nerfou os escudos: Guardian Shield de 200 para 150, recuperacao de 34 para 30/s e cooldown apos destruicao de 6s para 5s; o Flame Shield do United Siblings caiu de 300 para 225, com o aprimorado indo de 400 para 300, e o boost de projeteis de 20% para 12%; o First Family encurtou a reentrada em stealth de 1s para 0,6s.',
   coreRead: [
@@ -305,7 +305,7 @@ export const invisibleWoman: HeroGuide = {
         'Role oficial: Strategist; HP 275; velocidade 6 m/s.',
         'Orb Projection: [key:LMB], 30 de dano na ida, 15 na volta, cura 50/40, 0,5s por disparo, 150 m/s, 35m, 10 munições, sem crítico.',
         'Guardian Shield: [key:RMB], cura 50/s para aliados e 20/s para Sue, raio 3m, slow 35% por 3s, 150 HP, recuperação 30/s e 5s de cooldown se destruído — valores do balance 20261211 confirmados na ficha relida em 12/12/2026.',
-        'Psionic Vortex: [key:Shift], campo de 5m por 4s, 25/s na leitura de 08/12/2026 (a página de 2025 imprimia 35/s), 80 m/s, slow de 40% no centro e 20% na borda, 12s de cooldown.',
+        'Psionic Vortex: [key:Shift], campo de 5m por 4s, 25/s na leitura de 08/12/2026 (a página de 2025 imprimia 35/s), 40 m/s desde a releitura de 17/12/2026 (antes 80 m/s), slow de 40% no centro e 20% na borda, 12s de cooldown.',
         'Invisible Boundary: [key:Q], 200/s, 8s, 10m de raio, 40m de altura, slow de passagem 55% por 1s, slow interno de 20%, custo 4300.',
       ],
     },

@@ -448,7 +448,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -35,
       "y": -27
     },
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-17",
     "hook": "Inherited Instinct tem 3 níveis: cada um reduz 2s do cooldown base de 11s de Helix Advance (11/9/7/5s nos níveis 0–3). Cada dash dá 25 de overhealth, até 75; o máximo total é 325 HP — buffer temporário, não regeneração.",
     "sourceCount": 16,
     "nicknames": {
@@ -567,7 +567,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -8,
       "y": -44
     },
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-17",
     "hook": "Orb Projection é o guia inteiro em uma frase: mire no chão ou na parede atrás do alvo para encurtar a volta da esfera e fazer o mesmo disparo curar/dar dano duas vezes. Se a esfera só acerta na ida, você está jogando metade da personagem fora.",
     "sourceCount": 18,
     "nicknames": {
@@ -1777,7 +1777,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 6.7
     },
-    "lastVerified": "2026-11-25",
+    "lastVerified": "2026-12-17",
     "hook": "Congele cedo e segure o meio: Absolute Zero agora congela por 1,5s, então a janela é para sair do alcance — não para punir.",
     "sourceCount": 11,
     "nicknames": {
@@ -1831,7 +1831,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 16
     },
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-17",
     "hook": "Life Orb é a moeda real: cada um rende 4 segundos de recarga, mas desde o balance 20261113 o Allied Inspiration custa 2 orbes — buffar o time deixou de ser barato.",
     "sourceCount": 12,
     "nicknames": {
@@ -2435,7 +2435,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": -12.5,
       "y": 0
     },
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-17",
     "hook": "Chaos Mark é o coração do kit: cada dano em alvo marcado converte 25% em vida extra, até 50 de bônus.",
     "sourceCount": 9,
     "nicknames": {
@@ -2488,7 +2488,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-14",
+    "lastVerified": "2026-12-17",
     "hook": "Burst Acorn dá 95 de dano e cai para 57 no fim do falloff: jogue em choke curto e perto de cobertura, não como sniper.",
     "sourceCount": 7,
     "nicknames": {

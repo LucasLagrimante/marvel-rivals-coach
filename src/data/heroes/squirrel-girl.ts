@@ -25,7 +25,7 @@ export const squirrelGirl: HeroGuide = {
   coreRead: [
     'Burst Acorn dá 95 de dano e cai para 57 no fim do falloff: jogue em choke curto e perto de cobertura, não como sniper.',
     'Squirrel Blockade virou negação de área: 25 de impacto mais Acorn Rain (30/s por 2s e slow de 20%) fecham o canto, mas o Imprison de 0,8s não segura alvo para você matar sozinha.',
-    'Mammal Bond é janela de burst, não só recarga: 100% de velocidade de ataque por 5s, acorn a 150 m/s sem gravidade e 65% do dano, cerca de 30% mais DPS.',
+    'Mammal Bond é janela de burst, não só recarga: 100% de velocidade de ataque por 5s, acorn a 120 m/s sem gravidade e 65% do dano, cerca de 30% mais DPS.',
     'Unbeatable Squirrel Tsunami agora persegue o inimigo mais próximo depois de ricochetear, então corredor aberto deixou de ser problema.',
   ],
 
@@ -82,7 +82,7 @@ export const squirrelGirl: HeroGuide = {
         partnerRole: 'duelist',
         input: 'C',
         baseEffect:
-          'Spider-Man dá a Squirrel Girl uma bomba de teia: explosão ao tocar ambiente ou inimigo, 65 de dano em área esférica de 4m, slow de 35% por 3s e 20s de cooldown.',
+          'Spider-Man dá a Squirrel Girl uma bomba de teia: explosão ao tocar ambiente ou inimigo, 65 de dano em área esférica de 6m, slow de 35% por 3s e 20s de cooldown.',
         enhancedEffect:
           'Ao jogar com Spider-Man, ela recebe mais fluido de teia. Após lançar Webbed Acorn, o fluido cobre o chão junto com a explosão e deixa uma área pegajosa: o slow contínuo escala para atordoamento em quem permanece nela.',
         bestFor: 'Quando o time precisa de controle de área e utilidade além do seu dano de acorn.',
@@ -108,7 +108,7 @@ export const squirrelGirl: HeroGuide = {
       playstyle: [
         'Jogue no alcance do spell field de 3m: acerte o chão ao lado do alvo, não o alvo distante, porque no falloff máximo o acorn cai para 57.',
         'Use Squirrel Blockade para negar canto e objetivo, não como abertura de combo — o Imprison de 0,8s é setup para o time, não para sua execução.',
-        'Abra Mammal Bond antes de entrar no ângulo: 5s de 2,98 acorns por segundo a 150 m/s sem gravidade valem mais no começo do engage do que como recarga no fim.',
+        'Abra Mammal Bond antes de entrar no ângulo: 5s de 2,98 acorns por segundo a 120 m/s sem gravidade valem mais no começo do engage do que como recarga no fim.',
         'Ative Tail Bounce para entrar com 25 de vida bônus, não apenas para fugir; o bônus entra na ativação e some ao fim da janela.',
         'Solte a ultimate em corredor ou sala, mas sabendo que os esquilos passam a buscar o inimigo mais próximo após ricochetear.',
       ],
@@ -134,7 +134,7 @@ export const squirrelGirl: HeroGuide = {
           baseEffect:
             'Recarrega os Burst Acorns, permite usar uma habilidade sem cooldown e concede 100% de velocidade de ataque por 5s, com 12s de recarga.',
           upgradeEffect:
-            'Durante os 5s o acorn voa a 150 m/s sem gravidade e dá 65% do dano (61,75): 2,98 tiros por segundo, cerca de 184 de DPS, aproximadamente 30% acima do normal. O bônus continua mesmo depois de gastar a habilidade recarregada.',
+            'Durante os 5s o acorn voa a 120 m/s sem gravidade e dá 65% do dano (61,75): 2,98 tiros por segundo, cerca de 184 de DPS, aproximadamente 30% acima do normal. O bônus continua mesmo depois de gastar a habilidade recarregada.',
           why: 'É o único jeito de o acorn virar tiro reto e rápido o bastante para punir high ground e alvo em movimento a distância média.',
           swapWhen: 'Use quando o alvo já está sob slow ou preso, ou para punir quem se expôs em altura aberta. Guardar só para recarregar desperdiça a janela.',
           sourceIds: ['balance-20261113', 'official-abilities'],
@@ -182,7 +182,7 @@ export const squirrelGirl: HeroGuide = {
         'Contra dive (Venom, Wolverine, Spider-Man), guarde Tail Bounce e jogue perto de parede: o acorn em arco perde para alvo que sobe e desce rápido.',
         'Contra sniper (Hawkeye, Black Widow), não dispute a linha longa. Use ricochete e Acorn Rain no canto para onde ele precisa se reposicionar.',
         'Contra escudo empilhado (Doctor Strange, Magneto), ignore a promessa antiga de que o dano atravessa escudo: não há base oficial para isso. Negue a área atrás do escudo com Blockade e obrigue o time a sair.',
-        'Contra alvo aéreo ou em high ground, Mammal Bond a 150 m/s sem gravidade é a sua melhor resposta de dano, porque o tiro deixa de cair.',
+        'Contra alvo aéreo ou em high ground, Mammal Bond a 120 m/s sem gravidade é a sua melhor resposta de dano, porque o tiro deixa de cair.',
       ],
       ultimates: [
         {
@@ -223,7 +223,7 @@ export const squirrelGirl: HeroGuide = {
         {
           title: 'Janela de burst',
           steps: [
-            'Mammal Bond (100% de velocidade de ataque, 150 m/s sem gravidade)',
+            'Mammal Bond (100% de velocidade de ataque, 120 m/s sem gravidade)',
             'Burst Acorns retos a 2,98 por segundo',
             'Gaste a habilidade recarregada antes dos 5s acabarem: segundo Blockade ou Tail Bounce para sair',
           ],
@@ -240,7 +240,7 @@ export const squirrelGirl: HeroGuide = {
       mistakes: [
         'Tratar o Blockade como combo de morte: com 0,8s de Imprison e 25 de dano, você não mata sozinha nem alvo de 275 HP.',
         'Ficar na distância máxima: a 57 de dano por acorn, um alvo de 275 HP leva 5 tiros e a cura chega antes.',
-        'Guardar Mammal Bond só para recarregar: os 5s a 150 m/s sem gravidade são a melhor janela de dano do kit.',
+        'Guardar Mammal Bond só para recarregar: os 5s a 120 m/s sem gravidade são a melhor janela de dano do kit.',
         'Esperar sala fechada para a ultimate: os esquilos perseguem o inimigo mais próximo após ricochetear.',
         'Gastar Tail Bounce apenas como fuga: os 25 de vida bônus valem entrada de ângulo e trade.',
       ],
@@ -282,7 +282,7 @@ export const squirrelGirl: HeroGuide = {
         '275 de vida e 6 m/s de velocidade; função de Duelista.',
         'Burst Acorn: 95 de dano, falloff até 60% a 3m, 80 m/s, 1,49 por segundo, 12 de munição, sem crítico.',
         'Squirrel Blockade: cobrança de 1,5s, 60-90 m/s, 25 de dano, Imprison de 0,8s e 8s de cooldown.',
-        'Mammal Bond: 5s de duração e 12s de cooldown, com 100% de velocidade de ataque e 150 m/s sem gravidade.',
+        'Mammal Bond: 5s de duração e 12s de cooldown, com 100% de velocidade de ataque e 120 m/s sem gravidade (releitura 17/12/2026; a leitura de 12/10 e o balance 20261113 traziam 120 m/s).',
         'Tail Bounce: 9m de altura, 8s de cooldown e 25 de vida bônus.',
         'Unbeatable Squirrel Tsunami: 150 de dano, 10s, horda de 300 de HP a 9 m/s, 2800 de energia, esquilos que buscam o inimigo mais próximo após ricochetear.',
         'Squirrel Missile pela página de habilidades: 75 de dano e 20s de cooldown, contra 70 de dano e 15s na ficha do bundle.',
@@ -298,7 +298,7 @@ export const squirrelGirl: HeroGuide = {
       takeaways: [
         'Squirrel Missile (Iron Man, tecla C): míssil teleguiado, 70 de dano, 40 m/s, explosão de 8m e 15s de cooldown na ficha.',
         'Squirrel Missile, efeito aprimorado: usar Squirrel Blockade dispara o míssil simultaneamente.',
-        'ESU Alumnus (Spider-Man, tecla C): bomba de teia com 65 de dano, área de 4m, slow de 35% por 3s e 20s de cooldown.',
+        'ESU Alumnus (Spider-Man, tecla C): bomba de teia com 65 de dano, área de 6m, slow de 35% por 3s e 20s de cooldown.',
         'ESU Alumnus, efeito aprimorado: o fluido de teia deixa área pegajosa cujo slow escala para atordoamento.',
       ],
     },
@@ -370,5 +370,5 @@ export const squirrelGirl: HeroGuide = {
 
   confidenceSummary:
     'Os números vêm da ficha oficial do herói e do balance post Version 20261113 (Season 11), ambos de 2026: Burst Acorn 95 de dano com falloff a 60%, Blockade de 25 de dano com Imprison de 0,8s mais Acorn Rain, Mammal Bond com 12s, Tail Bounce com 25 de vida bônus. Divergências reais registradas: a wiki.gg e o Blitz.gg ainda ensinam 110 de dano, 50 de dano e 2s de stun e 15s de cooldown, todos pré-patch; o Squirrel Missile aparece como 70 de dano e 15s na ficha do bundle e como 75 e 20s na página de habilidades. Os win rates da Batru são snapshot de 2026-09-30, anterior ao patch. Pendente: nenhuma fonte de fórum ou de transcrição de vídeo sobre o kit pós-patch, e nenhuma medição de win rate posterior a 20261113.',
-  lastVerified: '2026-11-14',
+  lastVerified: '2026-12-17',
 }

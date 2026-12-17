@@ -21,7 +21,7 @@ export const elsaBloodstone: HeroGuide = {
     surfaceRgb: '26, 12, 2',
   },
   roles: ['duelist'],
-  lastVerified: '2026-12-02',
+  lastVerified: '2026-12-17',
   confidenceSummary:
     'Kit conferido na página oficial e nos balance posts de 20260320, 20260326, 20260612, 20260911 e 20261113; o post 20261009 não ajusta Elsa e as notas 20261029 não mudam sua mecânica. O patch 20261113 antecipou o início da queda de dano do Double-Barrel Blaster de 20 m para 10 m e removeu a carga extra de Smoky Snare do Prehistoric Trap, cujo efeito agora apenas reduz a recarga de 15 s para 12 s. O patch 20260612 fixa 1.111 de dano por nível de Instinct, mas a taxa diverge entre a página (0,009) e o patch (0,0009); o guia não a usa. Coaching de Screen Rant, Beebom e Mobalytics orienta execução; stats MetaBot de maio/2026 são históricos.',
   coreRead: [
@@ -60,7 +60,7 @@ export const elsaBloodstone: HeroGuide = {
         baseEffect:
           'Living Bullet vira munição especial que provoca (taunt) os alvos com o papo do Deadpool, aplica slow e causa dano em área ao longo do tempo. Após um timer, o projétil volta automaticamente, cura Elsa com base no dano causado e adiciona um bloco extra ao teto do Inherited Instinct.',
         enhancedEffect:
-          'Com Deadpool no time, ele quebra a quarta parede e aumenta significativamente a taxa de aquisição de Instinct da Elsa.',
+          'Com Deadpool no time, ele quebra a quarta parede e aumenta significativamente a taxa de aquisição de Instinct da Elsa: a ficha imprime 0,12 de Instinct por ponto de dano no aprimorado (base 0,09).',
         bestFor:
           'Padrão solo: sustain, provocação para peel e mais Instinct — acelera o recurso que liga o overhealth e mantém Elsa no frontline.',
         easySetup: 'Deadpool aliado. Sem ele o base ainda cura e sobe o teto do Instinct.',
@@ -75,7 +75,7 @@ export const elsaBloodstone: HeroGuide = {
       name: 'Inherited Instinct',
       input: 'Passiva',
       facts: [
-        'Inherited Instinct tem 3 níveis, cada um completado ao chegar a 100 pontos; o patch 20260612 reduziu o dano necessário por nível de 1.667 para 1.111. A taxa oficial é divergente (página: 0,009; patch: 0,0009), então não calcule o ganho por dano com ela.',
+        'Inherited Instinct tem 3 níveis, cada um completado ao chegar a 100 pontos; o patch 20260612 reduziu o dano necessário por nível de 1.667 para 1.111. A ficha vigente imprime 0,09 de Instinct por ponto de dano — 1.111 de dano por nível, coerente com o patch 20260612; a leitura anterior da página (0,009) estava 10× abaixo.',
         'Eliminações concedem 100 de Instinct; eliminar um alvo preso no Smoky Snare concede +200 adicionais.',
         'Cada nível reduz 2s do cooldown base de 11s do Helix Advance: níveis 0/1/2/3 = 11/9/7/5s. Não é um cooldown de 2s.',
         'Ao ser derrotada, Elsa perde 2 níveis (patch 20260320), não todos.',
@@ -240,7 +240,7 @@ export const elsaBloodstone: HeroGuide = {
       takeaways: [
         'Página oficial lista o kit e os valores base atuais; mudanças posteriores aparecem nos balance posts oficiais de março (20 e 26), junho e setembro.',
         'Confirma 250 HP, Monster-Piercer 12 + 0,8% da vida máxima por projétil (sem crítico), Helix Advance com cooldown de 11s e +25 de overhealth por dash (máx. 75).',
-        'Lista conversão dano/Instinct de 0,009; o patch de junho registra 0,0009. Essa divergência de 10× não é usada nos cálculos do guia.',
+        'A ficha vigente imprime 0,09 de Instinct por ponto de dano (1.111 de dano por nível, coerente com o patch 20260612); a leitura anterior da página trazia 0,009 e o post do patch, 0,0009.',
       ],
     },
     {
@@ -292,7 +292,7 @@ export const elsaBloodstone: HeroGuide = {
       published: '2026-06-09',
       confidence: 'alta',
       takeaways: [
-        'Reduziu o dano necessário por nível de Instinct de 1.667 para 1.111 e elevou o multiplicador do patch de 0,0006 para 0,0009.',
+        'Reduziu o dano necessário por nível de Instinct de 1.667 para 1.111 e elevou o multiplicador do patch de 0,0006 para 0,0009 — a ficha vigente imprime 0,09, na mesma escala de 1.111 de dano por nível.',
       ],
     },
     {

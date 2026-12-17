@@ -21,9 +21,9 @@ export const lunaSnow: HeroGuide = {
     surfaceRgb: '12, 10, 31',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-25',
+  lastVerified: '2026-12-17',
   confidenceSummary:
-    'Nomes de habilidade, teclas e os dois textos de Team-Up vieram do bundle oficial teamup_a35bb0a0.js (Temporada 10), não da ficha do herói no site, que ainda descreve o Winter’s Chill antigo. Valores de dano, cura, recarga e alcance agora vêm da ficha oficial da temporada, com a IGN e o OP.GG usados como conferência; a wiki.gg foi usada só para a mecânica de Smooth Skate e para o comportamento de cancelar o congelamento. Duas divergências registradas: a ficha oficial da temporada (window.__HERO_DATA__, relida em 25/11/2026) fecha a duração de Fate of Both Worlds em 10s e o custo em 4800 de energia — a wiki.gg já trazia 10s e a IGN/OP.GG publicam 12s e 5000, agora superados — e Light & Dark Ice em 24 de dano e 24 de cura por rodada (72 no total de cada), com queda para 70% em 40m, contra os 20/60 e os 60% da IGN; a cura de Share The Stage aparece como 35% na IGN e na wiki.gg, mas como 20%/40% no marvel-rivals.net, mantido 35%. O Cryo Heart foi corrigido para 35/s pelo balance da Temporada 10 (era 30/s na wiki.gg). Win rate de dupla veio do Batru na Temporada 10 e a preferência de comunidade do rivalsteamups.com.',
+    'Nomes de habilidade, teclas e os dois textos de Team-Up vieram do bundle oficial teamup_a35bb0a0.js (Temporada 10), não da ficha do herói no site, que ainda descreve o Winter’s Chill antigo. Valores de dano, cura, recarga e alcance agora vêm da ficha oficial da temporada, com a IGN e o OP.GG usados como conferência; a wiki.gg foi usada só para a mecânica de Smooth Skate e para o comportamento de cancelar o congelamento. Duas divergências registradas: a ficha oficial da temporada (window.__HERO_DATA__, relida em 25/11/2026) fecha a duração de Fate of Both Worlds em 10s e o custo em 4800 de energia — a wiki.gg já trazia 10s e a IGN/OP.GG publicam 12s e 5000, agora superados — e Light & Dark Ice em 24 de dano e 24 de cura por rodada (72 no total de cada), com queda para 70% em 40m, contra os 20/60 e os 60% da IGN; a cura de Share The Stage aparece como 35% na IGN e na wiki.gg, mas como 20%/40% no marvel-rivals.net, mantido 35%. O Cryo Heart foi corrigido para 35/s pelo balance da Temporada 10 (era 30/s na wiki.gg). Win rate de dupla veio do Batru na Temporada 10 e a preferência de comunidade do rivalsteamups.com. Releitura da ficha em 17/12/2026: Light & Dark Ice com queda para 75% em 40m (era 70%) e Ice Arts curando 85 por rodada (era 75).',
   coreRead: [
     'Congele cedo e segure o meio: Absolute Zero agora congela por 1,5s, então a janela é para sair do alcance — não para punir.',
     'O congelamento é cancelável — e é isso que o torna defesa, não controle.',
@@ -119,7 +119,7 @@ export const lunaSnow: HeroGuide = {
       verdict:
         'Luna continua sendo a Strategist mais completa do jogo, mas o dado de contexto importa: 47,8% de win rate na Temporada 10 é tier D entre as Estrategistas. Ela não perde porque o kit é fraco, perde porque exige mira e posicionamento constantes. Quem escolhe ela sabe que está trocando estabilidade por teto de dano e controle.',
       playstyle: [
-        'Fique a meia distância, nunca na retaguarda. O disparo base são três tiros de 24 de dano e 24 de cura cada (72 no total de cada), e o dano cai a partir de 20m até 70% em 40m — atirar de muito longe vira curativo sem dano.',
+        'Fique a meia distância, nunca na retaguarda. O disparo base são três tiros de 24 de dano e 24 de cura cada (72 no total de cada), e o dano cai a partir de 20m até 75% em 40m — atirar de muito longe vira curativo sem dano.',
         'Congele antes de curar. Absolute Zero cria 1,5s em que ninguém te alcança e o time inteiro recupera o espaço que perdeu (era 2,7s antes da Season 11).',
         'Use Ice Arts quando o problema é sustainably dano, e Absolute Zero quando o problema é uma pessoa. Ice Arts não dá headshot, então nunca é a escolha de dano crítico.',
         'Smooth Skate liga após meio segundo de movimento contínuo e leva a 9,6 por segundo — o pulo mais alto do kit. Use para reposicionar, não para Ladrilhar fuga: não há dash, e o flanker te alcança se vir a direção.',
@@ -176,12 +176,12 @@ export const lunaSnow: HeroGuide = {
           ability: 'Ice Arts',
           label: 'Feixe que atravessa a linha',
           baseEffect:
-            'Troca o disparo triplo por um único feixe perfurante com hitbox maior, durante 6 segundos. Causa 50 de dano e cura 75 por acerto, mas não acerta headshot e tem cadência menor.',
+            'Troca o disparo triplo por um único feixe perfurante com hitbox maior, durante 6 segundos. Causa 50 de dano e cura 85 por acerto, mas não acerta headshot e tem cadência menor.',
           upgradeEffect:
             'Com o aprimorado, a duração do feixe se estende e a janela para manter o time junto na área aumenta.',
           fightNote:
             'Use em corredor e em ponto de captura, não contra o duelist isolado. O feixe só vale quando atravessa mais de um inimigo ou cura mais de um aliado.',
-          why: 'Cura 75 por acerto contra 20 do disparo triplo — é o triplo do sustain por janela, desde que a mira atravesse a briga.',
+          why: 'Cura 85 por acerto contra 24 do disparo triplo — 3,5× o sustain por janela, desde que a mira atravesse a briga.',
           swapWhen:
             'Troque para Absolute Zero quando houver um alvo único que está prestes a te alcançar, ou quando o recuo de dano estiver caro demais.',
           sourceIds: ['wiki-luna', 'ign-luna'],
@@ -258,7 +258,7 @@ export const lunaSnow: HeroGuide = {
         'Segurar o congelamento para atacar dentro dele. Atacar o congelado nos últimos 2,2 segundos quebra o controle e ainda entrega sua posição para o flanker.',
         'Usar Ice Arts contra alvo único. Sem headshot e com cadência menor, o feixe desperdiça a janela contra um inimigo só.',
         'Colocar Idol Aura no duelist quando o time ainda não tem tanque. Sem alguém recebendo dano constante, o bônus não tem em que aparecer.',
-        'Ficar na retaguarda. O dano cai a partir de 20m e chega a 70% em 40m: de longe a Luna vira curativo puro e perde a metade do valor do kit.',
+        'Ficar na retaguarda. O dano cai a partir de 20m e chega a 75% em 40m: de longe a Luna vira curativo puro e perde a metade do valor do kit.',
       ],
       evidence: [
         'Números de Light & Dark Ice, Ice Arts, Absolute Zero, Spirit Fox Accord e Fate of Both Worlds: ficha oficial da temporada (window.__HERO_DATA__, relida em 25/11/2026), com IGN e OP.GG como conferência.',
@@ -295,9 +295,9 @@ export const lunaSnow: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'Vida 275 e movimento 6 m/s.',
-        'Light & Dark Ice: 24 de dano e 24 de cura por rodada (72 no total de cada), queda de 20m a 70% em 40m, 30 de munição e três tiros em 0,5s.',
+        'Light & Dark Ice: 24 de dano e 24 de cura por rodada (72 no total de cada), queda de 20m a 75% em 40m, 30 de munição e três tiros em 0,5s.',
         'Fate of Both Worlds: 250/s de cura, 40% de bônus de dano, 200 de cura única ao aliado, 250 de escudo, 10s de duração e 4800 de energia.',
-        'Ice Arts 50 de dano e 75 de cura por rodada, 6s de duração e 15s de recarga; Absolute Zero 50 de dano, 1,5s de congelamento e 12s de recarga; Spirit Fox Accord 45 de dano, 80 de cura e 20s de recarga.',
+        'Ice Arts 50 de dano e 85 de cura por rodada, 6s de duração e 15s de recarga; Absolute Zero 50 de dano, 1,5s de congelamento e 12s de recarga; Spirit Fox Accord 45 de dano, 80 de cura e 20s de recarga.',
       ],
     },
     {
