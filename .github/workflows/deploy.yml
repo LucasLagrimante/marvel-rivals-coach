@@ -15,6 +15,12 @@ jobs:
       - run: npm ci
       - name: Gate de auditoria (critical/high bloqueiam deploy)
         run: npm audit --audit-level=high
+      - name: Gate Python (contratos de headers, sw, dados e deploy)
+        run: python3 -m unittest discover -s tests -q
+      - name: Gate índice de heróis (.generated.ts em sincronia)
+        run: npm run heroes:index:check
+      - name: Gate UI (vitest)
+        run: npm test
       - run: npm run build
       - run: npm install -g wrangler@4.171.1
       - name: Deploy no Cloudflare Pages

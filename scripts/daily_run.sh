@@ -130,6 +130,8 @@ fi
 run_step "validators-roster" python3 scripts/daily_validators.py roster || true
 run_pending_step "guides-recencia" python3 scripts/daily_validators.py recencia || true
 run_step "tests" python3 -m unittest discover -s tests -q || true
+run_step "vitest" npm test || true
+run_step "heroes-index" npm run heroes:index:check || true
 run_step "eslint" npx eslint src || true
 run_step "build" npm run build || true
 
