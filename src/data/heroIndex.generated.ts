@@ -1501,7 +1501,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -18
     },
-    "lastVerified": "2026-11-30",
+    "lastVerified": "2026-12-18",
     "hook": "Repulsor Blast e Unibeam dividem um único pool de 100 de munição: cada tiro de uma mão gasta 10 e o canhão duplo gasta 16. Você tem cerca de 6 segundos de pressão contínua antes do reserva zerar — o que significa que o Hyper-Velocity é o botão de recarregar, não um gasto.",
     "sourceCount": 15,
     "nicknames": {
@@ -1887,7 +1887,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -7.5
     },
-    "lastVerified": "2026-12-14",
+    "lastVerified": "2026-12-18",
     "hook": "Reed não é um Duelist de tiro: é um frontliner que estica o braço. O valor dele é sobreviver à frente e cobrar o preço em área.",
     "sourceCount": 14,
     "nicknames": {
@@ -1943,7 +1943,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -9.5
     },
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-18",
     "hook": "Derrube um Ankh fora da linha de visão do inimigo e atire nele: é isso que transforma a mira do Moon Knight em quase automática.",
     "sourceCount": 10,
     "nicknames": {
@@ -2540,7 +2540,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-11-14",
+    "lastVerified": "2026-12-18",
     "hook": "O kit de Star-Lord é munição: 50 balas a 40 tiros por segundo queimam em 1,25 segundo, então o Stellar Shift é o recarregador de combate.",
     "sourceCount": 8,
     "nicknames": {

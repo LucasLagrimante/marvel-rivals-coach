@@ -21,8 +21,8 @@ export const starLord: HeroGuide = {
     surfaceRgb: '15, 15, 26',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-14',
-  confidenceSummary: 'Todos os números vêm da ficha oficial de habilidades (bundle 20261012) e do balance post Version 20261113 (Season 11), que é a fonte de referência deste guia. Corrigimos quatro números que circulavam errados em guias e wikis antigas: a vida não é 250 puro e sim 150 de vida mais 125 de escudo regenerativo; o voo de Rocket Propulsion não dura 7 segundos e sim 6 segundos contínuos com 1800 de energia; Stellar Shift não concede 25 de vida bônus (esse efeito não existe na ficha); e Blaster Barrage não tem 225 de dano garantido, e sim 8 por acerto a cada 0,1s. O custo de energia da ultimate caiu de 4300 (valor da Season 9) para 3100 na ficha atual. Divergência registrada: o bullet do Cosmic Soul no balance post escreve Team-Up com Human Torch, enquanto o parágrafo do mesmo post e o bundle oficial apontam Adam Warlock (Star-Soul), e os valores 25s e 105s batem com a ficha do Star-Soul. Pendências: não há win rate pós-patch medido (os números de Counterwatch e MetaBot são snapshot pré-patch), e fórum e vídeo seguem sem fonte verificada.',
+  lastVerified: '2026-12-18',
+  confidenceSummary: 'Releitura em 18/12/2026: o falloff das Element Guns termina em 20 m (60%), não 25 m. Todos os números vêm da ficha oficial de habilidades (bundle 20261012) e do balance post Version 20261113 (Season 11), que é a fonte de referência deste guia. Corrigimos quatro números que circulavam errados em guias e wikis antigas: a vida não é 250 puro e sim 150 de vida mais 125 de escudo regenerativo; o voo de Rocket Propulsion não dura 7 segundos e sim 6 segundos contínuos com 1800 de energia; Stellar Shift não concede 25 de vida bônus (esse efeito não existe na ficha); e Blaster Barrage não tem 225 de dano garantido, e sim 8 por acerto a cada 0,1s. O custo de energia da ultimate caiu de 4300 (valor da Season 9) para 3100 na ficha atual. Divergência registrada: o bullet do Cosmic Soul no balance post escreve Team-Up com Human Torch, enquanto o parágrafo do mesmo post e o bundle oficial apontam Adam Warlock (Star-Soul), e os valores 25s e 105s batem com a ficha do Star-Soul. Pendências: não há win rate pós-patch medido (os números de Counterwatch e MetaBot são snapshot pré-patch), e fórum e vídeo seguem sem fonte verificada.',
   coreRead: [
     'O kit de Star-Lord é munição: 50 balas a 40 tiros por segundo queimam em 1,25 segundo, então o Stellar Shift é o recarregador de combate.',
     'Element Guns perdem precisão após 2 e após 5 tiros seguidos (spread de 0,15 m e depois 0,24 m a 10 m). O padrão certo é rajada de 4 a 5 tiros, pausa curta e nova rajada.',
@@ -250,7 +250,7 @@ export const starLord: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'Vida de 150 mais 125 de escudo regenerativo, velocidade de movimento de 6 m/s.',
-        'Element Guns: 6,5 de dano por tiro, 40 tiros por segundo, 50 de munição, acerto crítico permitido, falloff de 10 m caindo para 60 por cento em 25 m.',
+        'Element Guns: 6,5 de dano por tiro, 40 tiros por segundo, 50 de munição, acerto crítico permitido, falloff de 10 m caindo para 60 por cento em 20 m.',
         'Spread a 10 m: após 2 tiros seguidos sobe para 0,15 m e após 5 tiros para 0,24 m.',
         'Galactic Legend: 3100 de energia, 8 segundos, 50 de munição, 40 tiros por segundo, 6,5 por tiro, sem crítico, falloff de 25 m a 75 por cento em 40 m, 20 por cento de velocidade, 70 por cento de redução de recarga, trava de mira até 40 m.',
         'Rocket Propulsion: energia máxima 1800, consumo de 300 por segundo, recuperação de 120 por segundo, impulso de 100 por cento.',

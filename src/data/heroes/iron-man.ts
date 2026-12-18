@@ -21,13 +21,13 @@ export const ironMan: HeroGuide = {
     surfaceRgb: '22, 6, 7',
   },
   roles: ['duelist'],
-  lastVerified: '2026-11-30',
+  lastVerified: '2026-12-18',
   confidenceSummary:
-    'Os valores base vêm da página oficial de habilidades, mas ela conserva texto legado para Micro-Missile e para o anel do Thunder Overdrive. Prevalece o balance post oficial Version 20261009 (06/10/2026): Micro-Missile auto-rastreia, no lançamento, inimigos próximos fora do Overdrive e inimigos à frente durante Armor Overdrive; causa 10 por míssil e permite até 5 locks por alvo nos dois estados. A velocidade de 60 m/s aplica-se explicitamente ao modo fora do Overdrive. O post não informa quantidade total de mísseis, raio de aquisição ou cooldown. Também atualiza o anel do Unibeam para 80/s e o aprimorado com Thor para 90/s. IGN, Liquipedia, Mobalytics e wiki.gg preservam valores pré-patch; estão identificados como históricos/stale, não como estado atual. O balance post de 11/07/2026 e a página de habilidades são anteriores e não substituem os valores de 20261009. Revisão de 30/11/2026: a ficha oficial vigente (heroes/2dtihs4hzomix) foi lida por inteiro e é ela que publica os 16/18 mísseis da Micro-Missile, as recargas de 8s/6s, o raio de 2m e os 60 m/s nos dois estados — campos que o balance post não trazia. O guia também foi consolidado em dois sistemas, porque o layout renderiza só os dois primeiros.',
+    'Os valores base vêm da página oficial de habilidades, mas ela conserva texto legado para Micro-Missile e para o anel do Thunder Overdrive. Prevalece o balance post oficial Version 20261009 (06/10/2026): Micro-Missile auto-rastreia, no lançamento, inimigos próximos fora do Overdrive e inimigos à frente durante Armor Overdrive; causa 10 por míssil e permite até 5 locks por alvo nos dois estados. A velocidade de 60 m/s aplica-se explicitamente ao modo fora do Overdrive. O post não informa quantidade total de mísseis, raio de aquisição ou cooldown. Também atualiza o anel do Unibeam para 80/s e o aprimorado com Thor para 90/s. IGN, Liquipedia, Mobalytics e wiki.gg preservam valores pré-patch; estão identificados como históricos/stale, não como estado atual. O balance post de 11/07/2026 e a página de habilidades são anteriores e não substituem os valores de 20261009. Revisão de 30/11/2026: a ficha oficial vigente (heroes/2dtihs4hzomix) foi lida por inteiro e é ela que publica os 16/18 mísseis da Micro-Missile, as recargas de 8s/6s, o raio de 2m e os 60 m/s nos dois estados — campos que o balance post não trazia. O guia também foi consolidado em dois sistemas, porque o layout renderiza só os dois primeiros. Releitura em 18/12/2026: a ficha imprime BONUS HEALTH 50, up to 100 no Armor Overdrive (era 100 fixo) — a base é 50 e o teto é 100, sem o texto detalhar o gatilho do acúmulo; o guia passou a citar 50 com teto de 100.',
   coreRead: [
     'Repulsor Blast e Unibeam dividem um único pool de 100 de munição: cada tiro de uma mão gasta 10 e o canhão duplo gasta 16. Você tem cerca de 6 segundos de pressão contínua antes do reserva zerar — o que significa que o Hyper-Velocity é o botão de recarregar, não um gasto.',
     'O tiro de duas mãos é o terceiro da sequência automática, não uma mira separada. A sequência de 1, 1, 2 (35, 35 e 50 direto) é o ritmo que maximiza o dano por segundo; parar de atirar reinicia o contador e você fica preso no tiro fraco de 35.',
-    'Armor Overdrive dá 100 de bonus health, munição infinita, Hyper-Velocity sem limite de energia e estende a si mesmo 2s a cada eliminação. Até 20s de duração acumulada em uma janela base de 10 segundos (duas eliminações acrescentam 4s) é o que a armadura realmente entrega.',
+    'Armor Overdrive dá 50 de bonus health (até 100), munição infinita, Hyper-Velocity sem limite de energia e estende a si mesmo 2s a cada eliminação. Até 20s de duração acumulada em uma janela base de 10 segundos (duas eliminações acrescentam 4s) é o que a armadura realmente entrega.',
   ],
   teamUps: {
     summary:
@@ -94,7 +94,7 @@ export const ironMan: HeroGuide = {
       input: 'E',
       heading: 'A janela de 10s é onde o jogo inteiro acontece',
       facts: [
-        'Duração de 10s, cooldown de 20s e 100 de bonus health. O Overdrive é a única fonte de sobrevivência do kit — 250 de vida base não segura troca longa sem ele.',
+        'Duração de 10s, cooldown de 20s e 50 de bonus health (até 100). O Overdrive é a única fonte de sobrevivência do kit — 250 de vida base não segura troca longa sem ele.',
         'Cada eliminação enquanto o Overdrive está ativo estende a duração em 2s. É a extensão por eliminação que transforma o botão em um recurso acumulável: duas eliminações dentro da janela são 4s a mais de Overdrive com munição infinita.',
         'Dentro do Overdrive o Micro-Missile Barrage rastreia inimigos à frente no lançamento e dispara 18 mísseis com 6s de recarga; fora dele, rastreia inimigos próximos, com 16 mísseis e 8s de recarga. Cada míssil causa 10 em raio de 2m, a 60 m/s nos dois estados, e cada alvo recebe até 5 locks.',
         'Dano dentro do Overdrive: Repulsor Blast de 45 direto e 60 de campo em 5m; Unibeam de 180/s com 25m de alcance. Fora dele, o Repulsor fica em 35 e o Unibeam em 140/s — a diferença real é o campo de 5m e a munição infinita, não o número do acerto direto.',
@@ -127,7 +127,7 @@ export const ironMan: HeroGuide = {
       playstyle: [
         'A munição compartilhada é o que organiza a briga inteira. Antes do contato você tem cerca de 6s de Repulsor; esse é o tempo de poke, não de dano. O dano de verdade começa quando a munição zera e o Overdrive te dá munição infinita dentro dos 5m do canhão duplo ou dos 25m do Unibeam. Planeje a troca em duas fases: seca o pool de longe, guarde a munição para o Overdrive e entra no feixe.',
         'O ritmo de tiro importa mais do que o dano de um único disparo. O terceiro disparo é sempre o canhão duplo, com 50 direto e 50 de campo em 5m a 80 m/s, contra 35 e 45 do tiro de uma mão. Atire em sequência automática e você mantém o ciclo 1-1-2; soltar o botão reinicia o contador e você fica preso no tiro de 35. O Unibeam de 180/s dentro do Overdrive é superior a qualquer sequência de repulsores — ele só funciona a menos de 25m e te deixa lento.',
-        'O Overdrive é o botão de sobrevivência, não de burst. Os 100 de bonus health são o que segura uma troca de frente contra um Vanguard, e cada eliminação dentro da janela estende 2s. A ordem correta é ativá-lo antes de entrar no alcance, não quando já está levando dano: com o bônus já aplicado, o Unibeam de 180/s vira damage de verdade; ativado tarde, ele queima 20s de cooldown e devolve só a munição infinita.',
+        'O Overdrive é o botão de sobrevivência, não de burst. Os 50 de bonus health (até 100) são o que segura uma troca de frente contra um Vanguard, e cada eliminação dentro da janela estende 2s. A ordem correta é ativá-lo antes de entrar no alcance, não quando já está levando dano: com o bônus já aplicado, o Unibeam de 180/s vira damage de verdade; ativado tarde, ele queima 20s de cooldown e devolve só a munição infinita.',
         'A Micro-Missile Barrage agora rastreia alvos automaticamente ao lançamento, não dispara fixamente para baixo nem segue o crosshair. Fora do Overdrive, adquire inimigos próximos; no Overdrive, inimigos à sua frente. Cada alvo pode receber até 5 locks. A ficha oficial vigente publica 16 mísseis com 8s de recarga fora do Overdrive e 18 mísseis com 6s dentro dele, a 10 de dano por míssil em raio de 2m — 160 e 180 de dano potencial se todos acertarem.',
       ],
       priorityKicker: 'Sequência',
@@ -139,9 +139,9 @@ export const ironMan: HeroGuide = {
           rank: 1,
           input: 'E',
           ability: 'Armor Overdrive',
-          label: '100 de bonus health, munição infinita e +2s por eliminação',
-          why: '10s de duração, 20s de cooldown e 100 de bonus health. Dentro da janela o Repulsor sobe para 45/60 em 5m, o Unibeam para 180/s e o Hyper-Velocity fica sem limite de energia. A Micro-Missile rastreia inimigos à frente no lançamento e causa 10 por míssil, com até 5 locks por alvo; o post não publica velocidade do modo Overdrive. Cada eliminação estende 2s, então duas eliminações dentro da janela já valem mais do que a metade do cooldown.',
-          swapWhen: 'Ative antes de cruzar o ângulo do inimigo, com o alvo ainda a mais de 25m. Nunca como reação a estar levando dano: aí os 100 de bonus health chegam tarde e o cooldown de 20s foi gasto sem retorno. Com o Thor no time, o cooldown cai 5s e a janela cabe duas vezes na mesma briga.',
+          label: '50 de bonus health (até 100), munição infinita e +2s por eliminação',
+          why: '10s de duração, 20s de cooldown e 50 de bonus health (até 100). Dentro da janela o Repulsor sobe para 45/60 em 5m, o Unibeam para 180/s e o Hyper-Velocity fica sem limite de energia. A Micro-Missile rastreia inimigos à frente no lançamento e causa 10 por míssil, com até 5 locks por alvo; o post não publica velocidade do modo Overdrive. Cada eliminação estende 2s, então duas eliminações dentro da janela já valem mais do que a metade do cooldown.',
+          swapWhen: 'Ative antes de cruzar o ângulo do inimigo, com o alvo ainda a mais de 25m. Nunca como reação a estar levando dano: aí os 50 de bonus health (até 100) chegam tarde e o cooldown de 20s foi gasto sem retorno. Com o Thor no time, o cooldown cai 5s e a janela cabe duas vezes na mesma briga.',
           sourceIds: ['official-abilities-iron-man', 'balance-20260710', 'balance-20261009', 'mobalytics-iron-man'],
         },
         {
@@ -190,9 +190,9 @@ export const ironMan: HeroGuide = {
       ],
       adaptations: [
         'Contra alvos aéreos (Storm, Human Torch, Namor, Ultron em voo): o Unibeam de 25m é a sua resposta de longe, mas o ângulo muda — o feixe é horizontal, então subir acima do alvo o torna inútil. Suba até a altura dele e dispare de lado, ou use a Micro-Missile fora do Overdrive, quando houver inimigos próximos, aproveitando o rastreamento automático.',
-        'Contra hitscan de longo alcance (Black Widow, Hela, Punisher, Hawkeye): você tem 250 de vida e nenhum escudo fora do Overdrive. A resposta não é recuar — é nunca ficar parado no ar. Use a animação de cancelamento do voo: entrar no Overdrive e sair em 2s de Hyper-Velocity com 100 de bonus health é o que faz você sobreviver à segunda rajada. Contra esses heróis, o dano de longe é a única jogada segura.',
+        'Contra hitscan de longo alcance (Black Widow, Hela, Punisher, Hawkeye): você tem 250 de vida e nenhum escudo fora do Overdrive. A resposta não é recuar — é nunca ficar parado no ar. Use a animação de cancelamento do voo: entrar no Overdrive e sair em 2s de Hyper-Velocity com 50 de bonus health (até 100) é o que faz você sobreviver à segunda rajada. Contra esses heróis, o dano de longe é a única jogada segura.',
         'Contra Peni Parker: as minas e o Arachno-Mech criam exatamente as áreas que o seu kit não atravessa. O Repulsor de 5m não empurra e a barreira do mech absorve o projétil. A resposta é o teto: suba acima do Arachno-Mech, use o voo para reposicionar e use a Micro-Missile com alvos próximos para aproveitar o rastreamento automático.',
-        'Contra Hulk e Groot: o Armor Overdrive é obrigatório, não opcional. Com 100 de bonus health você aguenta o primeiro golpe e o Unibeam de 180/s é o que transforma a briga — mas a janela é de 10s e só estende por eliminação. Contra esses dois, o Plano é entrar, queimar a janela inteira, sair e voltar, em vez de tentar matar dentro de um ciclo só.',
+        'Contra Hulk e Groot: o Armor Overdrive é obrigatório, não opcional. Com 50 de bonus health (até 100) você aguenta o primeiro golpe e o Unibeam de 180/s é o que transforma a briga — mas a janela é de 10s e só estende por eliminação. Contra esses dois, o Plano é entrar, queimar a janela inteira, sair e voltar, em vez de tentar matar dentro de um ciclo só.',
         'Com Thor no time (Thunder Overdrive): o cooldown do Overdrive cai 5s e o anel do Unibeam causa 80/s e, com Thor, 90/s no aprimoramento (patch Version 20261009). O anel é a leitura tática: o feixe deixa de ser uma linha e vira um cone, o que significa que você não precisa de mira cirúrgica em alvo que está se aproximando.',
         'Com Hulk no time (Gamma Charge): o Overdrive vira Gamma Overdrive, ganha um Gamma Shield de 75 de vida por até 2s e o Unibeam vai para 20 por acerto 10 vezes por segundo. Aqui o plano muda: use o escudo para entrar no Overdrive na frente do Vanguard, e guarde a ultimate — com o Hulk, a Invincible Pulse Cannon gera a Gamma Pulse Cannon, com a radiação aumentando o dano enquanto o projétil voa.',
         'Em mapa com teto baixo ou túnel longo: a Micro-Missile permite pressão além do antigo disparo fixo para baixo, rastreando inimigos próximos ao lançamento ou à frente durante o Overdrive. A ficha oficial publica 60 m/s nos dois estados, 16 mísseis fora do Overdrive e 18 dentro.',
@@ -218,7 +218,7 @@ export const ironMan: HeroGuide = {
           'Hyper-Velocity ([key:Shift]): boost de 100%, 120 de energia máxima, 15/s de custo e 10/s de recuperação. Sem o Overdrive, a energia enche em 12s. Com o Overdrive, é infinita — é o estado em que o herói realmente persegue.',
           'O canhão duplo é automático: basta manter o disparo para que o terceiro tiro saia com 50 direto e 50 de campo em 5m a 80 m/s. Soltar o botão reinicia a sequência.',
           'Micro-Missile Barrage agora rastreia automaticamente inimigos próximos ao lançamento; no Armor Overdrive, rastreia inimigos à sua frente. O limite é 5 locks por alvo (balance-20261009).',
-          'O Overdrive reseta a munição e dá 100 de bonus health. Cada eliminação dentro dos 10s estende a duração em 2s — o botão escala com o seu dano, não com o tempo.',
+          'O Overdrive reseta a munição e dá 50 de bonus health (até 100). Cada eliminação dentro dos 10s estende a duração em 2s — o botão escala com o seu dano, não com o tempo.',
         ],
         drills: [
           'Treino 1: no modo prática, dispare Repulsor Blast em sequência contínua e conte os tiros até a munição zerar. Você precisa ver o canhão duplo aparecer no terceiro disparo e a barra de munição cair mais rápido que o esperado.',
@@ -242,7 +242,7 @@ export const ironMan: HeroGuide = {
         {
           title: 'Extensão de Overdrive por eliminação',
           steps: [
-            'Entre com o Overdrive ativo, com 100 de bonus health, e ignore o alvo mais frágil até achar o que está fora do cluster.',
+            'Entre com o Overdrive ativo, com 50 de bonus health (até 100), e ignore o alvo mais frágil até achar o que está fora do cluster.',
             'Segure o Unibeam de 180/s: é o dano mais alto que você tem e a munição é infinita dentro da janela.',
             'Cada eliminação estende a janela em 2s. Uma eliminação aos 8s é o que transforma 10s de Overdrive em 20s de Overdrive na mesma briga.',
             'Use a Micro-Missile Barrage ([key:F]) no meio do cluster dentro do Overdrive: os mísseis rastreiam inimigos à sua frente — são 18 projéteis com 6s de recarga nesse estado, 10 de dano cada e até 5 locks por alvo.',
@@ -262,7 +262,7 @@ export const ironMan: HeroGuide = {
       ],
       mistakes: [
         'Gastar a munição toda de longe no Repulsor fraco e chegar na briga com o pool vazio. São cerca de 6 segundos de munição e ela nunca recarrega: se você queimou no poke, a única fonte de dano que sobrou é o Overdrive, e ele tem 20s de cooldown.',
-        'Ativar o Overdrive no meio da troca em vez de antes. Os 100 de bonus health são o que segura o primeiro golpe; ativado depois do impacto, ele vira só munição infinita e 20s de cooldown queimados.',
+        'Ativar o Overdrive no meio da troca em vez de antes. Os 50 de bonus health (até 100) são o que segura o primeiro golpe; ativado depois do impacto, ele vira só munição infinita e 20s de cooldown queimados.',
         'Canalizar o Unibeam fora do Overdrive com a munição acabando. São 10 de munição por segundo e 140/s: o feixe morre antes de você eliminar, e você fica lento, no ar, com 250 de vida.',
         'Tratar a Micro-Missile como disparo fixo para baixo ou como projétil direcionado pelo crosshair. Após o patch Version 20261009, há rastreamento automático: alvos próximos ao lançamento fora do Overdrive e inimigos à frente durante o Overdrive.',
         'Deixar o Overdrive expirar sem eliminar ninguém. A extensão de 2s por eliminação é a única forma de o botão virar recurso acumulável; uma janela de 10s que termina sem abate é um cooldown de 20s jogado fora.',
@@ -303,7 +303,7 @@ export const ironMan: HeroGuide = {
         'Repulsor Blast (Armor Overdrive) ([key:LMB]): munição infinita, 45 direto, 60 de spell field em 5m, 80 m/s, 1,33/s.',
         'Unibeam ([key:RMB]): canalizado, 25m de comprimento, 140 de dano por segundo, 10 de munição por segundo, munição 100. Unibeam (Armor Overdrive): 180/s com munição infinita.',
         'Hyper-Velocity ([key:Shift]): boost de movimento de 100%, energia máxima de 120, custo de 15/s, recuperação de 10/s. Hyper-Velocity (Armor Overdrive): energia máxima infinita.',
-        'Armor Overdrive ([key:E]): duração de 10s, bonus health de 100, cooldown de 20s, e cada eliminação enquanto a habilidade está ativa estende a duração em 2s.',
+        'Armor Overdrive ([key:E]): duração de 10s, bonus health de 50, até 100, cooldown de 20s, e cada eliminação enquanto a habilidade está ativa estende a duração em 2s.',
         'Micro-Missile Barrage: os valores e a mecânica desta página são legados; para o estado atual valem o balance-20261009 e a ficha vigente (official-iron-man-sheet), que publica 16/18 mísseis, 8s/6s de recarga, raio de 2m e 60 m/s nos dois estados.',
         'Invincible Pulse Cannon ([key:Q]): custo de energia de 3400, projétil a 25 m/s, campo dispersivo de 15m de comprimento por 5m de largura e 5m de altura com 300/s, explosão de 1000 em raio de 10m, falloff de 5% em 10m.',
         'Voo é passiva: [key:Space] sobe, [key:C] desce. A página descreve o herói como um dos heróis voadores do jogo.',
@@ -324,7 +324,7 @@ export const ironMan: HeroGuide = {
         'Repulsor Blast: 100 de munição, 10 por tiro de uma mão (35 direto, 45 de campo em 3m, 60 m/s, 1,67/s) e 16 no canhão duplo (50 direto, 50 de campo em 5m, 80 m/s, 1,39/s); no Armor Overdrive, munição infinita, 45 direto, 60 de campo em 5m, 80 m/s, 1,33/s.',
         'Unibeam: 25m, 140/s e 10 de munição por segundo fora do Overdrive; 180/s com munição infinita dentro dele.',
         'Micro-Missile Barrage: 16 mísseis com 8s de recarga fora do Overdrive e 18 mísseis com 6s dentro, 10 de dano por míssil em raio de 2m, 60 m/s nos dois estados — os campos de quantidade e recarga que o balance post 20261009 não publicava.',
-        'Hyper-Velocity: boost de 100%, 120 de energia, 15/s de custo, 10/s de recuperação; no Overdrive a energia é infinita. Armor Overdrive: 10s, 100 de bonus health, 20s de cooldown, +2s por eliminação.',
+        'Hyper-Velocity: boost de 100%, 120 de energia, 15/s de custo, 10/s de recuperação; no Overdrive a energia é infinita. Armor Overdrive: 10s, 50 de bonus health (até 100), 20s de cooldown, +2s por eliminação.',
         'Invincible Pulse Cannon: 3400 de energia, 25 m/s, campo dispersivo de 15m x 5m x 5m com 300/s, explosão de 1000 em raio de 10m e falloff de 5% em 10m.',
         'Team-Ups: GAMMA CHARGE (Hulk) e THUNDER OVERDRIVE (Thor), os dois na tecla E — a ficha normaliza a tecla, o bundle confirma.',
       ],
@@ -338,7 +338,7 @@ export const ironMan: HeroGuide = {
       confidence: 'media',
       takeaways: [
         'Confirma a lista completa de habilidades e o comportamento de dois detalhes que a página oficial resume em uma linha: o voo passivo (JUMP sobe, CROUCH desce) e o canhão duplo a cada terceiro disparo.',
-        'STALE em quase todos os números: Unibeam de 120/s (atual 140/s), Repulsor Blast de 55 direto e 35 de campo (atual 35 e 45), Micro-Missile com valores legados substituídos pelo patch Version 20261009, e a descrição do Armor Overdrive com "resets ammo" mas sem os 100 de bonus health nem a extensão de 2s por eliminação.',
+        'STALE em quase todos os números: Unibeam de 120/s (atual 140/s), Repulsor Blast de 55 direto e 35 de campo (atual 35 e 45), Micro-Missile com valores legados substituídos pelo patch Version 20261009, e a descrição do Armor Overdrive com "resets ammo" mas sem os 50 de bonus health (até 100) nem a extensão de 2s por eliminação.',
         'A página ainda traz o Gamma Overdrive como o Team-Up do herói, com o texto antigo que descreve o Hulk carregando o Doutor Estranho e o Iron Man de radiação gama. A Season 10 usa Gamma Charge (Hulk) e Thunder Overdrive (Thor) — a lista de duas opções vem do bundle oficial, não desta página.',
         'Vida confirmada em 250, igual à página oficial. A wiki.gg não traz escudo regenerativo para o herói.',
       ],
@@ -463,7 +463,7 @@ export const ironMan: HeroGuide = {
         'O herói rende mais dentro do alcance do Unibeam, e essa proximidade é exatamente o que o torna vulnerável: a tensão do posicionamento é o problema central do kit.',
         'Hyper-Velocity: usar a velocidade para reposicionar enquanto a munição recarrega ou você é curado, e para desviar errando a mira no ar — o texto recomenda "flicking around your crosshair", ou seja, pilotar de forma imprevisível quando estiver com a vida baixa.',
         'Armor Overdrive dá impulsores infinitos ao Hyper-Velocity dentro da janela, permitindo usá-los a qualquer momento.',
-        'Números desatualizados: a página ainda traz 190/s no Overdrive (o valor atual é 180/s), 50 de bonus health (o oficial é 100) e a spell field do tiro duplo em 65 (o oficial é 50). Serviu para decisão e tática, não para número.',
+        'Números desatualizados: a página ainda traz 190/s no Overdrive (o valor atual é 180/s) e a spell field do tiro duplo em 65 (o oficial é 50). O bonus health de 50 que ela publica coincide com a ficha de 18/12/2026, que imprime 50, até 100. Serviu para decisão e tática, não para número.',
       ],
     },
     {
@@ -519,7 +519,7 @@ export const ironMan: HeroGuide = {
       takeaways: [
         'Confirma o mapeamento de teclas por plataforma: Repulsor Blast em Left-Click (R2 no PS5, RT no Xbox), Unibeam em Right-Click (R1/RB), Hyper-Velocity em Shift (Circle/B), Armor Overdrive em E (Triangle/Y), Micro-Missile Barrage em F (X/A) e Invincible Pulse Cannon em Q (L3+R3 no PS5, L+R no Xbox).',
         'Publica a tabela de Unibeam com 140/s, 190/s no Armor Overdrive e 220/s no Gamma Overdrive, e o custo de energia da ultimate em 2800 — os dois valores estão pré-patch em relação ao balance de 10/07/2026 (180/s) e à página oficial (3400).',
-        'Publica bonus health de 50 no Armor Overdrive, contra os 100 da página oficial atual.',
+        'Publica bonus health de 50 no Armor Overdrive, que coincide com a base do 50, até 100 da ficha de 18/12/2026.',
         'Serve como fonte de confirmação de tecla e de contexto histórico; nenhum número dela foi adotado.',
       ],
     },

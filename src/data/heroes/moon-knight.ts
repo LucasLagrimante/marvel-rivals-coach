@@ -21,9 +21,9 @@ export const moonKnight: HeroGuide = {
     surfaceRgb: '13, 11, 18',
   },
   roles: ['duelist'],
-  lastVerified: '2026-12-06',
+  lastVerified: '2026-12-18',
   confidenceSummary:
-    'Ficha vigente relida em 06/12/2026 via __HERO_DATA__: o Crescent Dart é projétil a 150 m/s, com 0,05s entre os três tiros da rajada e 0,57s entre rajadas, e a Hand of Khonshu custa 3100 de energia. O ricochete da ficha imprime -20% por salto no Crescent Dart e -30% no Moon Blade, enquanto o balance de 07/08/2026 anunciou 20% para os dois — por precedência de fonte o guia usa o valor de cada habilidade na ficha e mantém o conflito registrado. Vida (275), dano, recarga, alcance e todos os números de habilidade vieram da página oficial de habilidades renderizada no navegador em 04/10/2026, que é a fonte mais atual do projeto. Três números têm divergência registrada: o Moon Blade aparece com 70 de dano na página oficial contra 80 na wiki.gg e na IGN, e a wiki.gg ainda traz -30% de perda por ricochete onde o balance de 07/08/2026 levou para -20% — o valor do oficial foi mantido; o Moonlight Hook tem 12s de recarga no oficial contra 15s na wiki.gg, e a wiki.gg ficou com o valor antigo; a Hand of Khonshu tem 18 garras em 4,5s no oficial contra 100 de dano por garra e 5 garras por segundo na wiki.gg, também defasada. Os textos dos dois Team-Ups e as teclas foram revalidados no bundle oficial dinâmico em 06/11/2026; a ficha do herói ainda descreve o Full Moon antigo com Cloak & Dagger. Win rate individual e de dupla vieram do Batru na Temporada 10; o ranking interno (48,0% e tier D) diverge do Batru (45,62%) porque são fontes e janelas diferentes. A mecânica fina de Ankh (posicionamento, ricochete entre Âncoras, cancelamento do ataque primário pelo Moon Blade) veio do Rivalstips.',
+    'Releitura em 18/12/2026 na ficha vigente: o Luminous Moon imprime Phased de 0,35s no efeito base (era 0,25s) e o aprimorado não estende mais a duração do Phased — só aumenta o dash, o raio e a cura. Ficha vigente relida em 06/12/2026 via __HERO_DATA__: o Crescent Dart é projétil a 150 m/s, com 0,05s entre os três tiros da rajada e 0,57s entre rajadas, e a Hand of Khonshu custa 3100 de energia. O ricochete da ficha imprime -20% por salto no Crescent Dart e -30% no Moon Blade, enquanto o balance de 07/08/2026 anunciou 20% para os dois — por precedência de fonte o guia usa o valor de cada habilidade na ficha e mantém o conflito registrado. Vida (275), dano, recarga, alcance e todos os números de habilidade vieram da página oficial de habilidades renderizada no navegador em 04/10/2026, que é a fonte mais atual do projeto. Três números têm divergência registrada: o Moon Blade aparece com 70 de dano na página oficial contra 80 na wiki.gg e na IGN, e a wiki.gg ainda traz -30% de perda por ricochete onde o balance de 07/08/2026 levou para -20% — o valor do oficial foi mantido; o Moonlight Hook tem 12s de recarga no oficial contra 15s na wiki.gg, e a wiki.gg ficou com o valor antigo; a Hand of Khonshu tem 18 garras em 4,5s no oficial contra 100 de dano por garra e 5 garras por segundo na wiki.gg, também defasada. Os textos dos dois Team-Ups e as teclas foram revalidados no bundle oficial dinâmico em 06/11/2026; a ficha do herói ainda descreve o Full Moon antigo com Cloak & Dagger. Win rate individual e de dupla vieram do Batru na Temporada 10; o ranking interno (48,0% e tier D) diverge do Batru (45,62%) porque são fontes e janelas diferentes. A mecânica fina de Ankh (posicionamento, ricochete entre Âncoras, cancelamento do ataque primário pelo Moon Blade) veio do Rivalstips.',
   coreRead: [
     'Derrube um Ankh fora da linha de visão do inimigo e atire nele: é isso que transforma a mira do Moon Knight em quase automática.',
     'Moon Blade cancela a animação do [key:LMB]. Use sempre [key:LMB] e depois [key:RMB], nessa ordem, ou você perde DPS.',
@@ -45,7 +45,7 @@ export const moonKnight: HeroGuide = {
         baseEffect:
           'Entra no estado Phased e avança em dash. Ao terminar, emite uma Onda de Cura de Energia Luminosa que cura o Moon Knight e os aliados por perto.',
         enhancedEffect:
-          'Ao formar dupla com Cloak & Dagger, a duração do estado Phased é estendida, a distância do dash aumenta e a Onda de Cura de Energia Luminosa passa a ter raio maior e cura mais forte.',
+          'Ao formar dupla com Cloak & Dagger, a distância do dash aumenta e a Onda de Cura de Energia Luminosa passa a ter raio maior e cura mais forte; a duração do estado Phased não é mais estendida — a ficha vigente imprime 0,35s no base e no aprimorado.',
         bestFor:
           'Duelar contra flanker e entrar em ponto fechado. A cura de 55 no fim do dash é o que permite usar [key:F] ou o dash para fechar distância e sair vivo, e no aprimorado vira 65 de cura mais 3 segundos de 20 de vida por segundo depois de sair do Phased. Vale sozinho, sem a Cloak & Dagger no time.',
         easySetup:
@@ -289,7 +289,7 @@ export const moonKnight: HeroGuide = {
         'Rising Leap (Espaço): pulo duplo com 6s de recarga.',
         'Moon Blade ([key:RMB]): 70 de dano, 25 de vida extra por inimigo com teto de 76, 3 ricochetes, -30% por ricochete na ficha vigente, 6s de recarga, 2 cargas.',
         'Hand of Khonshu ([key:Q]): custo de 3100 de energia, campo de 8m, 150 de dano por garra, 4 garras por segundo, 18 garras, 4,5s de duração.',
-        'Luminous Moon ([key:C]): recarga de 12s, dash de 0,35s a 50 por segundo, Phased de 0,25s, cura de 55 em raio de 5m; no aprimorado, Phased de 0,35s, cura de 65 em 8m mais 3s de 20 de vida por segundo.',
+        'Luminous Moon ([key:C]): recarga de 12s, dash de 0,35s a 50 por segundo, Phased de 0,35s, cura de 55 em raio de 5m; no aprimorado o Phased segue 0,35s e a cura vai a 65 em 8m mais 3s de 20 de vida por segundo.',
       ],
     },
     {
@@ -302,7 +302,7 @@ export const moonKnight: HeroGuide = {
       confidence: 'alta',
       takeaways: [
         'O Moon Knight aparece no bundle com enName "MOON KNIGHT" e duas opções na ordem: pos0 LUMINOUS MOON e pos1 BLOOD MOON.',
-        'Luminous Moon: "Enter Phased state and dash forward. Upon concluding, emit a Light Energy Healing Wave that heals Moon Knight and nearby allies." Aprimorado: "When teaming up with Cloak & Dagger, the Phased state duration is extended, the dash distance increases, and the Light Energy Healing Wave boasts a larger radius and stronger healing output." Key_en: "C".',
+        'Luminous Moon: "Enter Phased state and dash forward. Upon concluding, emit a Light Energy Healing Wave that heals Moon Knight and nearby allies." Aprimorado (bundle de 06/11/2026): "When teaming up with Cloak & Dagger, the Phased state duration is extended, the dash distance increases, and the Light Energy Healing Wave boasts a larger radius and stronger healing output." A ficha de 18/12/2026 já não traz a extensão do Phased: imprime Phased de 0,35s no base e no aprimorado, e o texto aprimorado ficou "the dash distance increases, and the Light Energy Healing Wave boasts a larger radius and stronger healing output." Key_en: "C".',
         'Blood Moon: "Deploy an Ankh Trap. Upon triggering, an Ankh materializes at the location, while summoning a single Talon of Khonshu to Launch enemies toward the trap’s center." Aprimorado: "When teaming up with Elsa Bloodstone, triggering the trap summons multiple Talons of Khonshu to bombard the area." Key_en: "C".',
         'As duas teclas são Key_en "C" — preenchimento de slot de Team-Up, não troca de ataque.',
         'Divergência com a ficha do herói: a ficha descreve Full Moon (Cloak & Dagger, com regeneration de 25 por segundo em esfera escura) e Moon God’s Chosen (Blade), que não são as duas opções da temporada atual.',
