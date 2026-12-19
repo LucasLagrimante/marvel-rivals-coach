@@ -1015,7 +1015,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": -13
     },
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-19",
     "hook": "Escudo é rota, não bunker: use Leading Dash para atravessar a linha de frente e chegar ao estrategista; a vitória vem de separar o alvo, não de trocar dano parado.",
     "sourceCount": 10,
     "nicknames": {
@@ -2052,7 +2052,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-12-15",
+    "lastVerified": "2026-12-19",
     "hook": "Nightcrawler é um Strategist de 275 de vida cujos três teleportes produzem cura e não são só mobilidade: Swift Intervention ([key:Shift]) leva você até um aliado, Smoke Shift ([key:E]) marca o ponto e volta para ele no terceiro estágio, e Tandem Teleport ([key:F]) leva você até o aliado e traz o aliado de volta para o seu ponto original.",
     "sourceCount": 3,
     "nicknames": {
@@ -2700,7 +2700,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 0
     },
-    "lastVerified": "2026-12-14",
+    "lastVerified": "2026-12-19",
     "hook": "Troca de arma é o macete central: Adjudication e Deliverance recarregam a arma no holster automaticamente. Alterne entre as duas para manter dano contínuo sem parar para recarregar.",
     "sourceCount": 10,
     "nicknames": {
@@ -2862,7 +2862,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "x": 0,
       "y": 2
     },
-    "lastVerified": "2026-11-14",
+    "lastVerified": "2026-12-19",
     "hook": "O Firewall deixou de ser escudo de pré-fight: a vida bônus nos aliados caiu para 25 e decai a 40/s depois de 3s.",
     "sourceCount": 10,
     "nicknames": {
@@ -2875,7 +2875,7 @@ export const heroIndexRecords: HeroIndexRecord[] = [
       "Imperative: Firewall",
       "Dynamic Flight",
       "Rage of Ultron",
-      "Rage of Ultron contra composição de vida bônus",
+      "Rage of Ultron em grupo inimigo",
       "Rage of Ultron em ponto ou payload",
       "Rage of Ultron como recurso de emergência"
     ],

@@ -21,14 +21,14 @@ export const ultron: HeroGuide = {
     surfaceRgb: '15, 15, 26',
   },
   roles: ['strategist'],
-  lastVerified: '2026-11-14',
+  lastVerified: '2026-12-19',
   confidenceSummary:
-    'Todos os números deste guia foram lidos na ficha oficial de habilidades do Ultron (bundle 20261012) e conferidos contra o balance post Version 20261113, que é a fonte de número da Season 11: 250 de vida, 6 m/s, Encephalo-Ray com 6 munições, 6 tiros de 12 em 0,5s e segundo disparo de 75 em campo cilíndrico, queda começando em 20m e chegando a 75% aos 30m, Imperative: Patch com 25m de alcance, 40/s no alvo marcado, 35/s nos demais, raio de 8m, 2 drones e 5s de tolerância fora de visão, Imperative: Firewall com 12s de recarga, 40 de vida bônus no Ultron e 25 nos aliados, bônus decaindo a 40/s depois de 3s, +10% de velocidade e +10% de dano no aliado marcado, Dynamic Flight com 12m de dash, 6s de estado Accelerated, +40% de velocidade e +50 de vida bônus própria em 8s de recarga, e Rage of Ultron com 4300 de energia, 9s, feixes de 18 (Ultron) e 12 (drones), cura de 40 por feixe, 50/s de auto-cura, Unstoppable e 125% de dano contra vida bônus. O patch 20261113 cortou a vida bônus do Firewall nos aliados de 40 para 25 e a velocidade de 20% para 10%, mantendo o bônus de dano. Divergências registradas em vez de escondidas: (1) os guias escritos e a wiki ainda publicam Patch em 45/s e 30/s, Firewall em 40/40 e alcance de fixação de 30m ou 35m — são valores de Season 10 e anteriores, mantidos aqui apenas como histórico rotulado; (2) o bloco de Team-Up do bundle e a ficha de habilidades discordam na Nano-Ray: o bloco de dupla informa 70/s de cura, 20s de recarga e 8s de duração, a ficha informa 85/s de cura, 30s de recarga e 8s de duração, e este guia usa a ficha como referência marcando a diferença; (3) no SP//DR Sync a cura nos aliados não marcados aparece como 15/s no bloco de dupla contra 35/s do Patch normal, o que é coerente com a versão de área da habilidade, mas não é confirmado em texto oficial. Segue pendente qualquer medição de win rate pós-20261113: as estatísticas de Batru, Counterwatch e Rivals Meta citadas em conversas sobre o herói são snapshots de Season 10 e não foram atualizadas.',
+    'Todos os números deste guia foram lidos na ficha oficial de habilidades do Ultron (bundle 20261012) e conferidos contra o balance post Version 20261113, que é a fonte de número da Season 11: 250 de vida, 6 m/s, Encephalo-Ray com 6 munições, 6 tiros de 12 em 0,5s e segundo disparo de 75 em campo cilíndrico, queda começando em 20m e chegando a 75% aos 30m, Imperative: Patch com 25m de alcance, 40/s no alvo marcado, 35/s nos demais, raio de 8m, 2 drones e 5s de tolerância fora de visão, Imperative: Firewall com 12s de recarga, 40 de vida bônus no Ultron e 25 nos aliados, bônus decaindo a 40/s depois de 3s, +10% de velocidade e +10% de dano no aliado marcado, Dynamic Flight com 12m de dash, 6s de estado Accelerated, +40% de velocidade e +50 de vida bônus própria em 8s de recarga, e Rage of Ultron com 4300 de energia, 9s, feixes de 18 (Ultron) e 12 (drones), cura de 40 por feixe, 50/s de auto-cura, Unstoppable e, desde a releitura de 19/12/2026, apenas 2 de dano adicional à vida bônus por acerto — a ficha trocou o antigo 125% de dano contra vida bônus. O patch 20261113 cortou a vida bônus do Firewall nos aliados de 40 para 25 e a velocidade de 20% para 10%, mantendo o bônus de dano. Divergências registradas em vez de escondidas: (1) os guias escritos e a wiki ainda publicam Patch em 45/s e 30/s, Firewall em 40/40 e alcance de fixação de 30m ou 35m — são valores de Season 10 e anteriores, mantidos aqui apenas como histórico rotulado; (2) o bloco de Team-Up do bundle e a ficha de habilidades discordam na Nano-Ray: o bloco de dupla informa 70/s de cura, 20s de recarga e 8s de duração, a ficha informa 85/s de cura, 30s de recarga e 8s de duração, e este guia usa a ficha como referência marcando a diferença; (3) no SP//DR Sync a cura nos aliados não marcados aparece como 15/s no bloco de dupla contra 35/s do Patch normal, o que é coerente com a versão de área da habilidade, mas não é confirmado em texto oficial. Segue pendente qualquer medição de win rate pós-20261113: as estatísticas de Batru, Counterwatch e Rivals Meta citadas em conversas sobre o herói são snapshots de Season 10 e não foram atualizadas.',
   coreRead: [
     'O Firewall deixou de ser escudo de pré-fight: a vida bônus nos aliados caiu para 25 e decai a 40/s depois de 3s.',
     'Imperative: Patch é a cura estável: 40/s no alvo marcado e 35/s nos demais, em 2 drones de 8m por 25m de alcance.',
     'Firewall vale pelo buff: o aliado marcado ganha +10% de velocidade e +10% de dano, então solte quando ele entra no engage.',
-    'Rage of Ultron faz 125% de dano contra vida bônus e é Unstoppable: é quebra de escudo, não só ultimate de cura.',
+    'Rage of Ultron é Unstoppable por 9s e soma 2 de dano por acerto à vida bônus: o valor está na canalização com cura de 40 por feixe, não em derreter escudo.',
     'Encephalo-Ray tem 6 munições de 1,58s: primeiro disparo são 6 tiros de 12 em 0,5s, o segundo é 75 em campo cilíndrico.',
   ],
   teamUps: {
@@ -107,16 +107,16 @@ export const ultron: HeroGuide = {
       nickname: 'AI Suprema',
       health: '250 HP',
       difficulty: 'Média (3/5): execução simples, mas a escolha de alvo do Patch e o timing do Firewall decidem a cura',
-      job: 'Mantenha dois drones de Patch em quem está trocando tiro, solte o Firewall no instante do engage para buffar o DPS marcado, cause dano de linha reta com a Encephalo-Ray e reserve a Rage of Ultron para quebrar vida bônus e segurar objetivo.',
+      job: 'Mantenha dois drones de Patch em quem está trocando tiro, solte o Firewall no instante do engage para buffar o DPS marcado, cause dano de linha reta com a Encephalo-Ray e reserve a Rage of Ultron para o Unstoppable e a cura por feixe em objetivo.',
       verdict:
-        'Escolha Ultron quando o time precisa de cura em área contínua em duas frentes ao mesmo tempo e o seu posicionamento aéreo consegue manter linha reta sobre a briga. Ele é o curandeiro que menos depende de mira precisa e o que mais depende de leitura de alvo: 2 drones de 8m cobrem tanque e DPS simultaneamente, mas o kit não tem cura instantânea de emergência. Evite contra dive duplo que ignora a cura e vai direto no corpo: 250 de vida e um dash de 12m não sustentam dois agressores coordenados. Também evite quando o time inimigo joga em linha de escudo fechada e o seu time não consegue abrir ângulo para a Rage.',
+        'Escolha Ultron quando o time precisa de cura em área contínua em duas frentes ao mesmo tempo e o seu posicionamento aéreo consegue manter linha reta sobre a briga. Ele é o curandeiro que menos depende de mira precisa e o que mais depende de leitura de alvo: 2 drones de 8m cobrem tanque e DPS simultaneamente, mas o kit não tem cura instantânea de emergência. Evite contra dive duplo que ignora a cura e vai direto no corpo: 250 de vida e um dash de 12m não sustentam dois agressores coordenados. Também evite quando o time inimigo joga em linha de escudo fechada: a Rage não derruba escudo (a ficha só soma 2 de dano por acerto à vida bônus).',
       playstyle: [
         'A ordem de prioridade mudou com o patch 20261113 e isso inverte o hábito da Season 10: o Patch é a cura estável e o Firewall é o buff pontual. Quem aprendeu a abrir a briga com Firewall para empilhar vida bônus está gastando 12s de recarga em 25 de vida que decai a 40 por segundo depois de 3s.',
         'O valor real do Firewall hoje é o aliado marcado: +10% de dano e +10% de velocidade. Isso se solta no instante em que o DPS entra, não antes — o buff dura enquanto o escudo está nele, então antecipar é jogar o bônus fora no deslocamento.',
         'Dois drones de Patch não são dois curandeiros: são dois pontos de cura de 8m de raio. Colocar um no tanque que segura a linha e outro no DPS que flanqueia cobre a briga inteira, e é a razão pela qual o Ultron sobrevive a composições de dano em área que os curandeiros de alvo único não aguentam.',
         'A tolerância de 5s fora de visão é a ferramenta mais subestimada do kit: marque o flanqueador antes de ele virar a esquina e o drone continua curando durante todo o flanco. Marcar depois que ele já saiu de vista é perder a marcação.',
         'Encephalo-Ray é arma de dois castings, e o segundo é o que importa: 75 em campo cilíndrico contra 6 tiros de 12. O erro clássico é esvaziar a arma em alvo distante, onde a queda de 20m já cortou 25% do dano, em vez de guardar o segundo disparo para o corpo a corpo na linha.',
-        'Rage of Ultron não é ultimate de cura, é abertura de escudo: 125% de dano contra vida bônus e Unstoppable por 9s. Contra Doctor Strange, Peni Parker e Magneto, o uso certo é entrar para derreter a vida bônus que eles empilham, e a cura própria de 50/s junto com a cura de 40 por feixe é o que permite ficar de pé fazendo isso.',
+        'Rage of Ultron não é ultimate de cura, é canalização com Unstoppable: 18 de dano e 40 de cura por feixe, em 5 rodadas de 5 feixes por 9s. A ficha vigente imprime só 2 de dano adicional à vida bônus por acerto, não os antigos 125%, então não conte com ela para derreter escudo: o que a justifica é atravessar 9s sem ser interrompido, com a auto-cura de 50/s e a cura de 40 por feixe mantendo o time de pé.',
         'O voo do Ultron é constante e sem cooldown, mas o Dynamic Flight não é voo: é dash de 12m com 8s de recarga e 6s de estado Accelerated com +40% de velocidade e +50 de vida bônus própria. Trate o dash como reposicionamento com escudo embutido, não como fuga de emergência.',
       ],
       priorityKicker: 'Ordem de decisão do Ultron',
@@ -196,22 +196,22 @@ export const ultron: HeroGuide = {
           rank: 5,
           input: 'Q',
           ability: 'Rage of Ultron',
-          label: 'Quebra de vida bônus, não ultimate de cura',
+          label: 'Canalização Unstoppable, não ultimate de cura',
           baseEffect:
             'Projétil de 120 m/s que gera campo de 3m no impacto. 5 rodadas de 5 feixes, 0,2s entre feixes e 0,5s entre rodadas, dano de 18 no Ultron e 12 nos drones, cura de 40 por feixe, 9s de duração e 4300 de energia.',
           upgradeEffect:
-            'Durante os 9s o Ultron fica Unstoppable e causa 125% de dano contra vida bônus; a auto-cura é de 50/s e a queda de dano dos feixes começa em 1,5m e chega a 50% aos 3m.',
+            'Durante os 9s o Ultron fica Unstoppable e cada acerto soma 2 de dano à vida bônus; a auto-cura é de 50/s e a queda de dano dos feixes começa em 1,5m e chega a 50% aos 3m.',
           fightNote:
             'A queda de 50% aos 3m é forte: atirar de longe rende pouco, então a Rage exige aproximação, não posicionamento de sniper.',
           why:
-            'O Unstoppable tira o Ultron do controle de multidão e o 125% contra vida bônus faz dele a resposta direta a composições de escudo — no mesmo patch 20261113 o Shield of the Seraphim do Doctor Strange caiu de 850 para 800, e Peni Parker e Magneto continuam populares. Usar a ultimate só para curar 40 por feixe é subutilizar 4300 de energia quando ela serve para derreter a linha que o time não consegue furar.',
+            'O Unstoppable é o que justifica os 4300 de energia: são 9s em que o Ultron não é interrompido enquanto os feixes curam 40 por aliado e ferem 18 nos inimigos. A ficha de 17/12/2026 cortou o efeito contra vida bônus de 125% para 2 de dano adicional por acerto, então a Rage não é mais resposta a escudo — o Shield of the Seraphim do Doctor Strange caiu de 850 para 800 no patch 20261113, mas quem paga essa conta hoje é o dano normal do time.',
           swapWhen:
-            'Se o time inimigo não empilha vida bônus e a briga é de flanco, guarde a Rage: 9s de Unstoppable em campo aberto sem alvo agrupado vira 4300 de energia sem troca.',
+            'Se a briga é de flanco e o time inimigo está espalhado, guarde a Rage: 9s de Unstoppable em campo aberto sem alvo agrupado vira 4300 de energia sem troca.',
           sourceIds: ['official-abilities', 'balance-20261113', 'balance-20260612'],
         },
       ],
       adaptations: [
-        'Contra composições de escudo (Doctor Strange, Magneto, Peni Parker): a Rage of Ultron é a abertura, não a salvação. Com 125% de dano contra vida bônus e Unstoppable, ela derrete o escudo que o time não consegue quebrar por dano normal — e o corte de 850 para 800 no Shield of the Seraphim neste mesmo patch deixa a conta ainda melhor.',
+        'Contra composições de escudo (Doctor Strange, Magneto, Peni Parker): a Rage of Ultron não é a resposta. Com só 2 de dano adicional à vida bônus por acerto, ela não derruba escudo; entre com ela pelo Unstoppable e pelos 40 de cura por feixe, e cobre a quebra do Seraphim (850 para 800 no patch 20261113) com a Encephalo-Ray do time.',
         'Contra dive duplo (Wolverine, Black Panther, Blade): não conte com o dash de 12m, ele não resolve dois agressores. Posicione-se sobre o tanque do seu time, mantenha o Patch no aliado que está sendo focado e use o Firewall pelo buff de dano no seu DPS, aceitando que a vida bônus de 25 é pequena.',
         'Contra dano em área (Iron Man, Storm, Human Torch): o Ultron é um dos poucos curandeiros que cura em raio sem exigir agrupamento do time, porque os drones ficam nos aliados. Espalhe os dois drones em alvos diferentes em vez de dobrar no tanque.',
         'Contra flanqueador único (Spider-Man, Psylocke): marque o aliado de retaguarda antes de ele mergulhar — a tolerância de 5s fora de visão mantém a cura ativa durante o flanco. É a jogada que o kit entrega de graça e quase ninguém usa.',
@@ -221,10 +221,10 @@ export const ultron: HeroGuide = {
       ],
       ultimates: [
         {
-          stance: 'Quebrar escudo',
-          name: 'Rage of Ultron contra composição de vida bônus',
+          stance: 'Briga agrupada',
+          name: 'Rage of Ultron em grupo inimigo',
           bestUse:
-            'Quando o time inimigo sustenta a linha com escudo e vida bônus (Doctor Strange, Magneto, Peni Parker) e o seu dano normal não passa. É o uso de maior teto: 125% de dano contra vida bônus por 9s.',
+            'Quando o time inimigo está agrupado a até 3m de você e há briga para segurar: 18 de dano e 40 de cura por feixe em 5 rodadas de 5 feixes por 9s, sem ser interrompido.',
           execution:
             'Ative [key:Q] já posicionado sobre o escudo, porque a queda de dano dos feixes começa em 1,5m e chega a 50% aos 3m — a ultimate recompensa distância curta. Confirme que o Patch está nos dois aliados antes de entrar: os 9s de Unstoppable não impedem que o time morra enquanto você está ocupado.',
           upgradeValue:
@@ -264,7 +264,7 @@ export const ultron: HeroGuide = {
           'Treine o ciclo de altura: suba com o voo passivo, ative Dynamic Flight para cruzar 12m na diagonal e confirme o estado Accelerated de 6s. Repita até o movimento virar automático, porque 8s de recarga punem hesitação.',
           'Treine marcar um alvo com Patch, deixá-lo sair de visão por 4s e confirmar que a cura continua. Esse é o teste real da tolerância de 5s e o que permite acompanhar flanco.',
           'Treine soltar o Firewall no instante em que o DPS entra, com o Patch nele, e confirme o bônus de dano e velocidade. O mesmo teste feito 4s antes mostra a vida bônus já decaindo — é a diferença que o patch 20261113 criou.',
-          'Treine a Rage de perto: aproxime até 3m de um alvo com vida bônus e compare o dano com o mesmo disparo a 8m. A queda de 50% aos 3m é o que define se a ultimate quebra a linha ou só arranha.',
+          'Treine a Rage de perto: aproxime até 3m de um alvo e compare o dano com o mesmo disparo a 8m. A queda de 50% aos 3m é o que define se a ultimate segura a briga ou só arranha.',
         ],
       },
       patterns: [
@@ -314,7 +314,7 @@ export const ultron: HeroGuide = {
         'Tratar o Firewall como escudo de time: o valor atual está no aliado marcado (+10% de dano e velocidade), e soltar sem Patch ativo é gastar 12s de recarga por quase nada.',
         'Deixar um drone de Patch parado em aliado que recuou: 40/s de cura jogados fora enquanto o time luta sem cobertura.',
         'Esvaziar a Encephalo-Ray em alvo a mais de 20m: a queda de dano já cortou 25% e o segundo casting de 75 foi desperdiçado longe.',
-        'Usar a Rage of Ultron como cura: 4300 de energia por 40 por feixe é o uso de menor retorno, quando 125% contra vida bônus e Unstoppable quebram escudo.',
+        'Usar a Rage of Ultron como cura: 4300 de energia por 40 por feixe é o uso de menor retorno; o que a paga é o Unstoppable e o dano de 18 por feixe em 3m, não o bônus de 2 contra vida bônus.',
         'Ativar a Rage a distância: a queda de 50% aos 3m faz da ultimate um botão de curto alcance, não de sniper.',
         'Entrar com Dynamic Flight: 8s de recarga e 250 de vida significam ficar sem saída no meio do time inimigo.',
       ],
@@ -349,7 +349,7 @@ export const ultron: HeroGuide = {
         'Imperative: Patch: 25m de alcance, 40/s no alvo marcado, 35/s nos demais, raio de 8m, 2 drones, 30m de visão máxima e 5s de tolerância fora de visão.',
         'Imperative: Firewall: 12s, 40 de vida bônus no Ultron e 25 nos aliados, queda a 40/s depois de 3s, +10% de velocidade e +10% de dano no aliado marcado, auto-cura de 20/s por 3s.',
         'Dynamic Flight: 12m de dash, 6s de Accelerated com +40% de velocidade e +50 de vida bônus própria, 8s de recarga.',
-        'Rage of Ultron: 4300 de energia, 9s, 5 rodadas de 5 feixes com 0,2s entre feixes, 18 de dano no Ultron e 12 nos drones, cura de 40 por feixe, queda a 50% aos 3m, 50/s de auto-cura, Unstoppable e 125% contra vida bônus.',
+        'Rage of Ultron: 4300 de energia, 9s, 5 rodadas de 5 feixes com 0,2s entre feixes, 18 de dano no Ultron e 12 nos drones, cura de 40 por feixe, queda a 50% aos 3m, 50/s de auto-cura, Unstoppable e 2 de dano adicional à vida bônus por acerto (a ficha imprimia 125% de dano contra vida bônus até 15/12/2026).',
         'Nano-Ray (Stark Protocol): canal de 2,5m de raio e comprimento infinito, 70/s de dano e 85/s de cura, 8s de duração e 30s de recarga — divergente do bloco de Team-Up, que informa 70/s de cura e 20s.',
       ],
     },
@@ -364,7 +364,7 @@ export const ultron: HeroGuide = {
         'Texto verbatim: Reduce the Bonus Health granted to allies by Imperative: Firewall from 40 to 25 — a vida bônus do Firewall nos aliados caiu de 40 para 25.',
         'Texto verbatim: Reduce the Movement Speed boost granted to selected allies by Imperative: Firewall from 20% to 10% — a velocidade no aliado marcado caiu de 20% para 10%, e o bônus de dano de 10% continua.',
         'Consequência para o herói: o Firewall deixa de ser escudo de pré-fight e passa a ser buff de engage, e o Patch se consolida como a cura estável do kit.',
-        'No mesmo patch o Shield of the Seraphim do Doctor Strange caiu de 850 para 800, o que aumenta o valor do 125% de dano contra vida bônus da Rage of Ultron.',
+        'No mesmo patch o Shield of the Seraphim do Doctor Strange caiu de 850 para 800; a Rage of Ultron não recebeu número novo contra vida bônus nesse patch, e a ficha de 17/12/2026 imprime apenas 2 de dano adicional por acerto.',
       ],
     },
     {
